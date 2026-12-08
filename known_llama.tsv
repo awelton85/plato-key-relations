@@ -1,0 +1,9569 @@
+id	correct	output
+0	1	Mexico.
+1	1	Brazil.
+2	1	United States.
+3	1	Russia.
+4	1	United States.
+5	1	Vietnam.
+6	1	Malaysia.
+7	1	United Arab Emirates.
+8	1	South Africa.
+9	1	India.
+10	1	United States.
+11	1	China.
+12	1	Israel.
+13	1	South Africa.
+14	1	Dominican Republic.
+15	1	Haiti.
+16	1	Chile.
+17	1	Panama.
+18	1	Cambodia.
+19	1	Morocco.
+20	1	Puerto Rico.
+21	0	Central America.
+22	1	Ethiopia.
+23	1	Dominican Republic.
+24	1	Mark Zuckerberg.
+25	0	Chen Siqing.
+26	1	Daniel Zhang.
+27	1	David Solomon.
+28	1	Adena Friedman.
+29	1	Tim Cook.
+30	1	Chuck Robbins.
+31	0	Kwon Oh-hyun.
+32	1	Satya Nadella.
+33	1	Ren Zhengfei.
+34	1	Sundar Pichai.
+35	1	Bob Swan.
+36	1	Bob Iger.
+37	0	Rajeev Suri.
+38	0	Josep Maria Bartomeu.
+39	0	Jeff Bezos.
+40	1	Arvind Krishna.
+41	0	Reed Hastings.
+42	1	Dara Khosrowshahi.
+43	0	Steve Easterbrook.
+44	0	Enrique Lores.
+45	0	Masaki Ogata.
+46	1	Shuntaro Furukawa.
+47	0	Ben Ward.
+48	1	Joe Kaeser.
+49	1	Elon Musk.
+50	1	James Quincey.
+51	1	Mark Zuckerberg.
+52	0	Kenichiro Yoshida.
+53	0	Frans van Houten.
+54	1	Michael Dell.
+55	0	Herbert Diess.
+56	0	Katherine Maher.
+57	1	Dennis Muilenburg.
+58	1	John Stankey.
+59	1	Kristalina Georgieva.
+60	1	Timotheus Höttges.
+61	0	Jim Hackett.
+62	1	Doug McMillon.
+63	1	Andrew Wilson.
+64	1	Luca de Meo.
+65	1	Ed Bastian.
+66	0	Edouard de Laborderie.
+67	1	Christian Sewing.
+68	1	Patrick Pouyanné.
+69	0	Volkmar Denner.
+70	0	Martin Zielke.
+71	0	Stéphane Richard.
+72	0	Klaus-Dieter Schürmann.
+73	0	Peter Schönfelder.
+74	1	Terry Gou.
+75	1	Ola Källenius.
+76	1	Yves Guillemot.
+77	1	Bernard Arnault.
+78	1	Kazuhiro Tsuga.
+79	0	Larry Culp.
+80	1	Alan Jope.
+81	1	Shantanu Narayen.
+82	1	Mary Barra.
+83	0	David Taylor.
+84	0	Adrian Littlewood.
+85	0	Devin Wenig.
+86	1	Carsten Spohr.
+87	1	Oliver Zipse.
+88	1	Alex Gorsky.
+89	0	Yossi Fattal.
+90	1	Ramon Laguarta.
+91	0	Francis Collins.
+92	0	Ben van Beurden.
+93	1	Jamie Fly.
+94	1	Arkady Volozh.
+95	1	Kevin Johnson.
+96	1	Darren Woods.
+97	1	Brian Moynihan.
+98	1	Werner Baumann.
+99	1	Daniel Beneš.
+100	1	Alexey Miller.
+101	1	Albert Bourla.
+102	1	Doug Parker.
+103	1	Frank Appel.
+104	0	Jensen Huang.
+105	0	Ed Breen.
+106	1	Oliver Blume.
+107	1	Martin Brudermüller.
+108	1	Lisa Su.
+109	0	Hiroto Saikawa.
+110	1	Jeff Clarke.
+111	0	Mark Parker.
+112	1	Xavier Huillard.
+113	1	Rolf Martin Schmitz.
+114	1	Sundar Pichai.
+115	0	Yasushi Amagai.
+116	1	Marillyn Hewson.
+117	0	Alex Cruz.
+118	1	Tracie D. Hall.
+119	0	Jiri Marek.
+120	0	Gary Kelly.
+121	0	Noel Quinn.
+122	0	Ann Sarnoff.
+123	1	Hans Vestberg.
+124	0	Andrej Babiš.
+125	1	Warren Buffett.
+126	1	Jamie Dimon.
+127	0	Jean-Paul Agon.
+128	0	Oleg Belozerov.
+129	0	Michael Corbat.
+130	0	Adolfo Nicolas.
+131	1	Lei Jun.
+132	1	Shin Kaneko.
+133	0	Kathy Warden.
+134	1	Antonio Neri.
+135	0	Frédéric Cote.
+136	1	Lucian Grainge.
+137	0	Pony Ma.
+138	1	Marc Benioff.
+139	1	Jim Umpleby.
+140	1	David Abney.
+141	1	Dan Schulman.
+142	1	Akio Toyoda.
+143	1	Nick Read.
+144	1	Masayoshi Son.
+145	0	Benoit Potier.
+146	1	Alfred F. Kelly Jr.
+147	0	Dr. Andreas Kniehl.
+148	0	Benjamin Smith.
+149	0	Paul Hudson.
+150	1	David M. Solomon.
+151	1	Bernard Looney.
+152	1	Jean-Pascal Tricoire.
+153	0	Dr. Elmar Degenhart.
+154	0	Petr Havel.
+155	0	Stephen J. Squeri.
+156	0	Dr. Ching-Fong Chang.
+157	0	Frederick Smith.
+158	1	Phebe Novakovic.
+159	0	Steve Cooper.
+160	1	Jean-Laurent Bonnafé.
+161	1	Rami Rahim.
+162	0	Annalena Baerbock.
+163	0	Rupert Stadler.
+164	1	David Burritt.
+165	1	Pascal Soriot.
+166	1	Brian Cornell.
+167	0	Petr Očko.
+168	0	Jean-Marc Chery.
+169	1	Arnaud Feist.
+170	0	Walter Isaacson.
+171	0	Markus Söder.
+172	1	Marco Lambertini.
+173	0	James Gorman.
+174	0	Dr. John R. Hall.
+175	0	Miles D. White.
+176	0	Steve Mollenkopf.
+177	1	Søren Skou.
+178	1	Thomas Rabe.
+179	0	Sam Frankel.
+180	0	Jeff Weiner.
+181	1	Patrice Caine.
+182	1	Craig Menear.
+183	1	Daniel O'Day.
+184	0	Charles Scharf.
+185	0	Samuel Allen.
+186	0	Amin Nasser.
+187	0	Michael Wirth.
+188	0	Lakshmi Mittal.
+189	1	Dion Weisler.
+190	0	Tom Enders.
+191	0	Sébastien Bazin.
+192	0	Kasper Rorsted.
+193	0	Jozef Šutera.
+194	0	Satoshi Tsunakawa.
+195	0	Edward C. Aldred.
+196	0	Niels Christiansen.
+197	0	Christian Klein.
+198	1	Alan Joyce.
+199	1	Jean-Bernard Lévy.
+200	1	Börje Ekholm.
+201	1	Don Garber.
+202	0	Craig Jelinek.
+203	1	Kenneth Frazier.
+204	1	Guillaume Faury.
+205	1	Matthew Prince.
+206	0	Allwyn International.
+207	0	Arnaud de Puyfontaine.
+208	0	Ajay Banga.
+209	1	Jacques Aschenbroich.
+210	0	Jochen Flasbarth.
+211	0	Sir Ciarán Devane.
+212	0	André Calantzopoulos.
+213	1	Armin Papperger.
+214	0	Karl-Heinz Rummenigge.
+215	0	Eric Gundersen.
+216	1	Daniel Zhang.
+217	0	Jiří Svoboda.
+218	1	Bobby Kotick.
+219	1	Pieter Elbers.
+220	1	Brian L. Roberts.
+221	0	Michael Dell.
+222	1	Robert Bakish.
+223	1	Julie Sweet.
+224	1	Konstantin Ernst.
+225	1	Tim Armstrong.
+226	0	Larry J. Merlo.
+227	1	Elon Musk.
+228	0	Topi Manner.
+229	1	Rodney McMullen.
+230	0	Ian Cook.
+231	1	Ryan Lance.
+232	1	Yang Yuanqing.
+233	1	François-Henri Pinault.
+234	1	Darius Adamczyk.
+235	0	Bob Bakish.
+236	0	Takahiro Hachigo.
+237	1	Herman Gref.
+238	0	Phil Bradley.
+239	0	Masahiro Yamamoto.
+240	0	Jean-François van Boxmeer.
+241	1	Andy Jassy.
+242	1	Jim Gianopulos.
+243	0	Mike Zafirovski.
+244	1	Dirk Van de Put.
+245	0	Oscar Munoz.
+246	0	Toshio Kawai.
+247	0	Louis Camilleri.
+248	1	Karl-Johan Persson.
+249	0	Tetsuro Tomita.
+250	1	Bernard Charlès.
+251	0	Mike Hsu.
+252	1	David A. Ricks.
+253	1	Toshiaki Higashihara.
+254	0	Martin Vokál.
+255	1	Giovanni Caforio.
+256	0	Eva Wiberg.
+257	1	Stephen J. Luczo.
+258	1	Vagit Alekperov.
+259	0	Michal Šmarda.
+260	1	Houlin Zhao.
+261	0	Christopher Stokes.
+262	1	Paul Hermelin.
+263	1	Nat Friedman.
+264	1	Patrick Lo.
+265	1	Ulrich Spiesshofer.
+266	0	Petr Očko.
+267	1	Jonas Samuelson.
+268	0	John Bell.
+269	0	Tim Ng.
+270	0	Vas Narasimhan.
+271	0	David Gibbs.
+272	1	Emma Walmsley.
+273	1	Ilham Kadri.
+274	0	Olaf Koch.
+275	0	Reinhard Ploss.
+276	1	Larry Fink.
+277	0	Qu Dongyu.
+278	0	Jonathan Karp.
+279	1	Hubert Joly.
+280	1	Bruce Broussard.
+281	0	Dr. Michael H. Kuehn.
+282	1	Mike Sievert.
+283	0	Michael Knecht.
+284	1	Doug Carlston.
+285	1	Brian Goldner.
+286	0	Chung Euisun.
+287	0	Roger van Boxtel.
+288	1	Steve Burke.
+289	0	Adam S. Posen.
+290	0	Petr Ondrej.
+291	1	Gabe Newell.
+292	0	Dave Lewis.
+293	0	Konstantin Ernst.
+294	0	Bob Moritz.
+295	1	Sergio Ermotti.
+296	0	Jon von Tetzchner.
+297	0	Arthur Sadoun.
+298	1	Philip Jansen.
+299	0	Jiri Smejkal.
+300	0	Brian Humphries.
+301	0	John Chen.
+302	1	Nancy McKinstry.
+303	1	Merja Ylä-Anttila.
+304	1	Michel Vounatsos.
+305	1	Todd Howard.
+306	1	Alexandre Bompard.
+307	0	Vitaly Saveliev.
+308	1	Göran Marby.
+309	0	Martin Pospíšil.
+310	1	Jim Fitterling.
+311	0	Michel Eddé.
+312	0	Jean-Pierre Sauvage.
+313	1	Ben Silbermann.
+314	0	Martina Merz.
+315	1	Thomas Kennedy.
+316	1	Timothy Mayopoulos.
+317	0	Jim Whitehurst.
+318	0	Jeffrey Leiden.
+319	1	London.
+320	1	Boston.
+321	0	Memphis.
+322	1	Burlington.
+323	1	London.
+324	0	Las Vegas.
+325	1	Bern.
+326	1	Georgetown.
+327	1	Dublin.
+328	0	London.
+329	1	London.
+330	1	Oslo.
+331	1	Tehran.
+332	1	Mumbai.
+333	1	Beijing.
+334	0	Amsterdam.
+335	1	Bangalore.
+336	1	Helsinki.
+337	1	London.
+338	0	Tokyo.
+339	1	Seoul.
+340	0	Toronto.
+341	1	London.
+342	0	New York.
+343	1	London.
+344	0	Singapore.
+345	1	Sydney.
+346	1	Providence.
+347	0	Braunschweig.
+348	0	Manchester.
+349	1	Athens.
+350	1	Toronto.
+351	0	San Francisco.
+352	1	Ankara.
+353	1	Tehran.
+354	1	Paris.
+355	1	Chandler.
+356	1	Norman.
+357	0	Copenhagen.
+358	1	Greenwich.
+359	1	Geneva.
+360	0	London.
+361	0	London.
+362	1	Detroit.
+363	1	Kyoto.
+364	1	London.
+365	1	Moscow.
+366	1	Lexington.
+367	1	Vienna.
+368	1	London.
+369	1	London.
+370	1	Seoul.
+371	1	London.
+372	1	Brisbane.
+373	1	Dublin.
+374	1	Amsterdam.
+375	1	Stockholm.
+376	1	Houston.
+377	1	Mumbai.
+378	1	Quincy.
+379	1	Chicago.
+380	0	Sydney.
+381	1	Manchester.
+382	1	Jerusalem.
+383	1	Philadelphia.
+384	1	Toronto.
+385	0	Clermont.
+386	0	New York.
+387	1	London.
+388	1	Chicago.
+389	1	Oslo.
+390	1	London.
+391	1	London.
+392	1	Nashville.
+393	0	Hamburg.
+394	0	Berlin.
+395	0	Dallas.
+396	1	Winnipeg.
+397	1	Chicago.
+398	0	El Dorado.
+399	1	Chicago.
+400	1	Seattle.
+401	1	Leeds.
+402	1	London.
+403	1	Prague.
+404	0	London.
+405	1	London.
+406	1	London.
+407	0	London.
+408	1	London.
+409	0	Kuala Lumpur.
+410	0	Moscow.
+411	1	Kyoto.
+412	1	Munich.
+413	1	Golden.
+414	1	Oslo.
+415	1	Toronto.
+416	1	Indianapolis.
+417	0	Glasgow.
+418	1	Dublin.
+419	1	Chicago.
+420	0	San Francisco.
+421	0	Ottawa.
+422	0	Zurich.
+423	1	Atlanta.
+424	0	Parsippany.
+425	1	Mumbai.
+426	1	Montreal.
+427	1	Cleveland.
+428	1	Rome.
+429	1	Pasadena.
+430	1	Dallas.
+431	1	Berkeley.
+432	1	Jakarta.
+433	1	Berlin.
+434	0	Loveland.
+435	1	Albany.
+436	1	Oslo.
+437	1	Mecca.
+438	1	Toronto.
+439	1	Glasgow.
+440	1	Moscow.
+441	1	Cincinnati.
+442	1	Moscow.
+443	1	London.
+444	0	London.
+445	1	Istanbul.
+446	1	London.
+447	0	Antwerp.
+448	1	Canberra.
+449	0	Calgary.
+450	1	Chennai.
+451	1	Moscow.
+452	0	London.
+453	0	Cairo.
+454	1	Athens.
+455	1	London.
+456	0	Sydney.
+457	0	Tokyo.
+458	1	Cambridge.
+459	1	Hamburg.
+460	0	Dallas.
+461	1	Shanghai.
+462	1	Milan.
+463	0	Stockholm.
+464	1	Toronto.
+465	1	Toronto.
+466	1	Detroit.
+467	0	Brisbane.
+468	1	Moscow.
+469	1	Philadelphia.
+470	1	Stockholm.
+471	1	Stockholm.
+472	0	Kyiv.
+473	0	New York.
+474	0	Paisley.
+475	1	Melbourne.
+476	1	Milan.
+477	1	Atlanta.
+478	0	London.
+479	0	Paris.
+480	1	Chicago.
+481	1	Glasgow.
+482	0	New York.
+483	1	Atlanta.
+484	0	Johannesburg.
+485	1	Copenhagen.
+486	1	Geneva.
+487	1	Montreal.
+488	0	Nottingham.
+489	1	Chicago.
+490	1	Geneva.
+491	1	Istanbul.
+492	0	Hyderabad.
+493	1	Oslo.
+494	0	Beverly Hills.
+495	1	Alexandria.
+496	0	Los Angeles.
+497	1	Singapore.
+498	1	Seattle.
+499	1	London.
+500	1	Mumbai.
+501	1	Toronto.
+502	1	London.
+503	1	Calgary.
+504	1	Copenhagen.
+505	1	Stockholm.
+506	0	Philadelphia.
+507	1	London.
+508	1	Tokyo.
+509	0	Reykjavik.
+510	1	Boston.
+511	1	London.
+512	0	Montreal.
+513	1	Baghdad.
+514	1	London.
+515	0	London.
+516	1	London.
+517	1	Beijing.
+518	0	Wilmington.
+519	1	Geneva.
+520	0	Camden.
+521	1	London.
+522	0	Jerusalem.
+523	1	Dublin.
+524	1	Toronto.
+525	1	London.
+526	1	Chicago.
+527	1	Stockholm.
+528	0	Paris.
+529	1	Ankara.
+530	1	Philadelphia.
+531	1	Stockholm.
+532	0	Hong Kong.
+533	1	London.
+534	0	New York.
+535	1	Franklin.
+536	1	Stockholm.
+537	1	Hamilton.
+538	0	Perth.
+539	1	Cincinnati.
+540	1	Singapore.
+541	1	Chicago.
+542	1	Southampton.
+543	0	Montreal.
+544	1	Rome.
+545	1	Vancouver.
+546	0	Tokyo.
+547	1	Boston.
+548	1	Kabul.
+549	1	Columbus.
+550	1	Cleveland.
+551	1	London.
+552	1	Stockholm.
+553	1	Tokyo.
+554	1	Dublin.
+555	1	Moscow.
+556	0	London.
+557	1	Stockholm.
+558	1	London.
+559	1	Stamford.
+560	1	Cincinnati.
+561	0	Bothell.
+562	1	Boston.
+563	1	Moscow.
+564	1	London.
+565	1	Warsaw.
+566	0	San Francisco.
+567	0	Toronto.
+568	1	Albuquerque.
+569	1	Hamburg.
+570	1	Stockholm.
+571	1	Beijing.
+572	0	Wolverhampton.
+573	0	London.
+574	1	London.
+575	1	Vancouver.
+576	1	London.
+577	1	Tehran.
+578	1	Anaheim.
+579	0	Saint-Quentin.
+580	1	Rome.
+581	1	Geneva.
+582	1	Montreal.
+583	1	Sheffield.
+584	1	London.
+585	1	Indianapolis.
+586	1	Marshall.
+587	1	Glasgow.
+588	1	Boston.
+589	0	Copenhagen.
+590	1	London.
+591	1	Milan.
+592	1	Chicago.
+593	1	Hamburg.
+594	1	Wellington.
+595	1	Amsterdam.
+596	1	London.
+597	1	Toronto.
+598	1	Miami.
+599	0	Levallois-Perret.
+600	1	Stockholm.
+601	0	London.
+602	1	Tokyo.
+603	1	Durham.
+604	1	Seattle.
+605	1	London.
+606	1	Waterloo.
+607	0	San Diego.
+608	1	Lyon.
+609	0	Atlanta.
+610	1	London.
+611	1	Singapore.
+612	1	Atlanta.
+613	1	Pittsburgh.
+614	1	Philadelphia.
+615	1	Chicago.
+616	1	Warsaw.
+617	1	Montreal.
+618	1	Cologne.
+619	0	San Rafael.
+620	1	Houston.
+621	0	Toronto.
+622	0	London.
+623	1	Burlington.
+624	1	Helsinki.
+625	1	London.
+626	1	Stockholm.
+627	1	Istanbul.
+628	1	Bangkok.
+629	1	Barcelona.
+630	1	Irvine.
+631	0	Athlone.
+632	1	Munich.
+633	1	Toronto.
+634	1	Philadelphia.
+635	0	Tokyo.
+636	1	Ankara.
+637	1	Bristol.
+638	1	Houston.
+639	1	Oslo.
+640	1	Paris.
+641	0	Madrid.
+642	1	Cleveland.
+643	1	Moscow.
+644	1	Manchester.
+645	0	Sydney.
+646	1	Bethlehem.
+647	0	Brussels.
+648	1	Milan.
+649	1	Boston.
+650	1	Irvine.
+651	1	Perth.
+652	1	Houston.
+653	1	London.
+654	1	Frankfurt.
+655	1	Amsterdam.
+656	1	Minneapolis.
+657	1	Seoul.
+658	1	Beijing.
+659	1	Wellington.
+660	1	London.
+661	0	Tokyo.
+662	1	Moscow.
+663	1	London.
+664	1	Hamburg.
+665	1	Philadelphia.
+666	1	London.
+667	1	Atlanta.
+668	0	Minneapolis.
+669	1	Paris.
+670	0	London.
+671	1	London.
+672	1	Montreal.
+673	1	Montreal.
+674	1	Oslo.
+675	1	Santiago.
+676	0	Salt Lake City.
+677	1	Geneva.
+678	1	Munich.
+679	1	London.
+680	1	Toronto.
+681	1	Toronto.
+682	0	Hinkley.
+683	0	Dallas.
+684	1	Bedford.
+685	1	Glasgow.
+686	1	Chicago.
+687	1	Edinburgh.
+688	0	Brussels.
+689	0	London.
+690	0	Paris.
+691	0	Berlin.
+692	1	Tokyo.
+693	1	Brisbane.
+694	0	Oak Brook.
+695	1	Paris.
+696	1	London.
+697	1	Cairo.
+698	1	London.
+699	1	Dublin.
+700	1	Philadelphia.
+701	1	Miami.
+702	1	Belfast.
+703	0	Dhaka.
+704	1	Stockholm.
+705	1	Seoul.
+706	0	Santa Barbara.
+707	1	Toronto.
+708	1	Glasgow.
+709	1	Seattle.
+710	1	Houston.
+711	1	Dallas.
+712	0	Los Angeles.
+713	1	Greenwich.
+714	1	Milwaukee.
+715	0	Berlin.
+716	1	Paris.
+717	1	London.
+718	0	Berlin.
+719	0	San Francisco.
+720	1	Jakarta.
+721	1	Damascus.
+722	1	Toronto.
+723	1	Tehran.
+724	1	Sydney.
+725	1	Quincy.
+726	1	Melbourne.
+727	1	Jakarta.
+728	1	Toronto.
+729	0	London.
+730	0	London.
+731	1	Houston.
+732	0	Tokyo.
+733	0	Huntington Beach.
+734	1	Tehran.
+735	0	Lille.
+736	0	Trento.
+737	1	Montreal.
+738	1	Hayward.
+739	0	Bristol.
+740	1	Oslo.
+741	1	Sheffield.
+742	1	Rome.
+743	0	Austin.
+744	1	Tokyo.
+745	1	Tampa.
+746	0	Athens.
+747	1	Jakarta.
+748	1	Beijing.
+749	1	Montreal.
+750	1	London.
+751	1	Istanbul.
+752	1	Stockholm.
+753	0	New York.
+754	1	Paris.
+755	0	London.
+756	1	Beijing.
+757	1	Madrid.
+758	1	Dallas.
+759	1	London.
+760	1	Toronto.
+761	0	Edison.
+762	1	Edmonton.
+763	0	Newark.
+764	0	Amsterdam.
+765	1	Amsterdam.
+766	1	Rome.
+767	1	Budapest.
+768	1	Montreal.
+769	1	Cologne.
+770	1	Toronto.
+771	1	Santiago.
+772	1	Munich.
+773	1	Munich.
+774	1	Amsterdam.
+775	1	Dallas.
+776	1	London.
+777	1	Monroe.
+778	1	Jakarta.
+779	0	Lausanne.
+780	1	Frankfurt am Main.
+781	1	Kyoto.
+782	1	London.
+783	1	Prague.
+784	1	London.
+785	1	Mumbai.
+786	0	Lansing.
+787	0	Honolulu.
+788	1	Chennai.
+789	1	Winnipeg.
+790	1	Chicago.
+791	1	London.
+792	1	Barcelona.
+793	0	London.
+794	1	Lyon.
+795	1	Mumbai.
+796	1	Tokyo.
+797	1	Karachi.
+798	1	Copenhagen.
+799	1	Paris.
+800	1	Copenhagen.
+801	1	Tehran.
+802	1	Detroit.
+803	1	Madrid.
+804	1	Rome.
+805	1	Moscow.
+806	1	Edmonton.
+807	1	Vancouver.
+808	1	London.
+809	1	London.
+810	1	Wayne.
+811	1	Chicago.
+812	0	Munich.
+813	1	Cleveland.
+814	1	Detroit.
+815	1	London.
+816	1	Tokyo.
+817	1	Berlin.
+818	1	Stockholm.
+819	1	Geneva.
+820	0	Zurich.
+821	0	Zwijndrecht.
+822	0	Santa Rosa.
+823	1	Mumbai.
+824	0	Whetstone.
+825	0	Seoul.
+826	0	Osaka.
+827	1	Geneva.
+828	1	Paris.
+829	1	Oslo.
+830	1	Paris.
+831	1	Munich.
+832	0	Chester.
+833	1	Chicago.
+834	1	Geneva.
+835	1	Barcelona.
+836	1	Toronto.
+837	1	London.
+838	1	Chicago.
+839	1	Edmonton.
+840	1	Ankara.
+841	1	Mumbai.
+842	1	London.
+843	1	Moscow.
+844	0	Paris.
+845	1	Paris.
+846	1	Houston.
+847	1	Singapore.
+848	1	Cincinnati.
+849	1	Berlin.
+850	1	London.
+851	0	Montreal.
+852	1	Seattle.
+853	1	Honolulu.
+854	1	Stockholm.
+855	1	London.
+856	1	Rome.
+857	1	Philadelphia.
+858	1	Detroit.
+859	1	London.
+860	1	Atlanta.
+861	0	Dallas.
+862	1	Canberra.
+863	1	Chicago.
+864	1	London.
+865	0	London.
+866	1	Chicago.
+867	0	Harrisburg.
+868	1	Birmingham.
+869	1	Boston.
+870	1	London.
+871	0	New York.
+872	0	Chicago.
+873	1	London.
+874	1	Mumbai.
+875	1	Stockholm.
+876	1	Chicago.
+877	1	Springfield.
+878	1	Cairo.
+879	1	Amsterdam.
+880	1	Shanghai.
+881	1	Toronto.
+882	1	Tokyo.
+883	1	Pittsburgh.
+884	1	London.
+885	1	Cairo.
+886	1	Bangalore.
+887	1	Mumbai.
+888	1	London.
+889	1	London.
+890	0	Los Angeles.
+891	1	Vancouver.
+892	1	London.
+893	1	Irvine.
+894	1	London.
+895	0	Washington.
+896	1	Mumbai.
+897	0	New Delhi.
+898	1	Belfast.
+899	1	Chicago.
+900	1	Vancouver.
+901	0	London.
+902	1	Paris.
+903	0	London.
+904	1	Moscow.
+905	1	Frankfurt am Main.
+906	0	Berlin.
+907	1	Seattle.
+908	1	Vancouver.
+909	1	London.
+910	1	Chicago.
+911	1	Seoul.
+912	0	London.
+913	1	London.
+914	1	London.
+915	1	Paris.
+916	1	Minneapolis.
+917	1	Dallas.
+918	1	Budapest.
+919	1	Edmonton.
+920	1	Boston.
+921	1	Mumbai.
+922	1	Copenhagen.
+923	1	Norfolk.
+924	0	London.
+925	1	London.
+926	1	London.
+927	1	Chicago.
+928	1	Oslo.
+929	1	Berlin.
+930	1	Chicago.
+931	0	London.
+932	1	London.
+933	1	London.
+934	1	Vienna.
+935	1	Moscow.
+936	1	Paris.
+937	1	Boston.
+938	0	Moscow.
+939	1	Wellington.
+940	0	Englewood.
+941	1	Paris.
+942	1	Barcelona.
+943	1	Miami.
+944	0	London.
+945	1	Mumbai.
+946	1	London.
+947	1	Vienna.
+948	1	Montreal.
+949	1	Bangalore.
+950	1	Geneva.
+951	1	Tokyo.
+952	1	Pittsburgh.
+953	1	Moscow.
+954	1	London.
+955	1	Rome.
+956	1	Toronto.
+957	1	Berlin.
+958	1	Detroit.
+959	1	Tehran.
+960	0	London.
+961	0	Paris.
+962	1	Dresden.
+963	0	Oslo.
+964	1	Birmingham.
+965	0	Cairo.
+966	1	Chicago.
+967	0	Atlanta.
+968	1	Lyon.
+969	0	London.
+970	1	London.
+971	1	Munich.
+972	1	Ottawa.
+973	1	Norwich.
+974	1	Tokyo.
+975	0	Karachi.
+976	1	Rochester.
+977	1	Budapest.
+978	0	Paris.
+979	0	Madrid.
+980	1	Edinburgh.
+981	1	Wilmington.
+982	0	London.
+983	1	Warsaw.
+984	1	Calgary.
+985	0	Los Angeles.
+986	1	Hamburg.
+987	0	London.
+988	1	Toronto.
+989	0	Brasilia.
+990	1	Buenos Aires.
+991	1	Santiago.
+992	1	Lima.
+993	0	Bogota.
+994	1	Caracas.
+995	1	Madrid.
+996	1	Paris.
+997	1	Berlin.
+998	1	Rome.
+999	1	Moscow.
+1000	1	Beijing.
+1001	1	Tokyo.
+1002	1	Seoul.
+1003	1	New Delhi.
+1004	1	Islamabad.
+1005	1	Abuja.
+1006	1	Cairo.
+1007	1	Riyadh.
+1008	1	Ankara.
+1009	1	Canberra.
+1010	1	Dollar.
+1011	1	Dollar.
+1012	1	Real.
+1013	1	Yuan.
+1014	1	Rupee.
+1015	1	Ruble.
+1016	1	Rand.
+1017	1	Peso.
+1018	1	Dollar.
+1019	1	Won.
+1020	1	Franc.
+1021	1	Lira.
+1022	1	Peso.
+1023	1	Krone.
+1024	1	Krona.
+1025	1	Krone.
+1026	1	Zloty.
+1027	1	Forint.
+1028	1	Koruna.
+1029	1	Shekel.
+1030	1	Riyal.
+1031	1	Dirham.
+1032	1	Dollar.
+1033	1	Ringgit.
+1034	1	Rupiah.
+1035	1	Baht.
+1036	1	Peso.
+1037	1	Portuguese.
+1038	1	Spanish.
+1039	1	Spanish.
+1040	1	Spanish.
+1041	1	Spanish.
+1042	1	Spanish.
+1043	1	Spanish.
+1044	1	French.
+1045	1	German.
+1046	1	Italian.
+1047	1	Russian.
+1048	1	Mandarin.
+1049	1	Japanese.
+1050	1	Korean.
+1051	1	Hindi.
+1052	1	Urdu.
+1053	1	English.
+1054	1	Arabic.
+1055	1	Arabic.
+1056	1	Turkish.
+1057	1	English.
+1058	1	Moscow.
+1059	1	Mumbai.
+1060	0	Sao Paulo.
+1061	1	Sydney.
+1062	1	Toronto.
+1063	1	London.
+1064	1	Paris.
+1065	1	Berlin.
+1066	1	Rome.
+1067	1	Mexico City.
+1068	1	Seoul.
+1069	1	Istanbul.
+1070	1	Madrid.
+1071	1	Buenos Aires.
+1072	1	Johannesburg.
+1073	1	Warsaw.
+1074	1	Lagos.
+1075	1	Auckland.
+1076	1	Zurich.
+1077	1	Amsterdam.
+1078	1	Karachi.
+1079	1	France.
+1080	1	Canada.
+1081	1	Spain.
+1082	1	Argentina.
+1083	1	Turkey.
+1084	1	Brazil.
+1085	0	Russia.
+1086	0	England.
+1087	1	China.
+1088	0	Korea.
+1089	1	Hungary.
+1090	1	Poland.
+1091	1	Vietnam.
+1092	0	the Middle East.
+1093	1	Greece.
+1094	1	India.
+1095	1	Indonesia.
+1096	1	Greece.
+1097	1	New Zealand.
+1098	1	the Middle East.
+1099	0	Egypt.
+1100	1	Peru.
+1101	1	India.
+1102	1	Austria.
+1103	1	Switzerland.
+1104	1	Thailand.
+1105	1	Japan.
+1106	1	Germany.
+1107	1	Germany.
+1108	1	France.
+1109	1	Russia.
+1110	1	Philippines.
+1111	1	Sweden.
+1112	1	Mexico.
+1113	1	Germany.
+1114	1	India.
+1115	0	Georgia.
+1116	1	India.
+1117	1	India.
+1118	1	Latvia.
+1119	1	Spain.
+1120	1	Philippines.
+1121	1	Germany.
+1122	1	Switzerland.
+1123	1	India.
+1124	0	Thailand.
+1125	0	India.
+1126	1	Honduras.
+1127	1	Canada.
+1128	1	Ireland.
+1129	1	Germany.
+1130	1	Italy.
+1131	1	Italy.
+1132	1	Russia.
+1133	1	Germany.
+1134	1	Japan.
+1135	0	United States.
+1136	1	India.
+1137	1	Vietnam.
+1138	0	India.
+1139	1	India.
+1140	1	Israel.
+1141	0	Cameroon.
+1142	1	Greece.
+1143	1	India.
+1144	1	Germany.
+1145	1	Belgium.
+1146	1	Norway.
+1147	1	India.
+1148	1	Sweden.
+1149	1	Norway.
+1150	0	Canada.
+1151	1	Qatar.
+1152	0	Australia.
+1153	1	Italy.
+1154	1	Norway.
+1155	1	Mexico.
+1156	1	Sweden.
+1157	1	Australia.
+1158	1	Brazil.
+1159	1	Australia.
+1160	1	Norway.
+1161	0	Philippines.
+1162	1	India.
+1163	1	Japan.
+1164	1	Germany.
+1165	1	France.
+1166	1	Romania.
+1167	1	Canada.
+1168	1	Ireland.
+1169	1	Germany.
+1170	1	Iran.
+1171	1	Russia.
+1172	1	Switzerland.
+1173	1	Spain.
+1174	1	Canada.
+1175	1	Hungary.
+1176	1	Japan.
+1177	1	Philippines.
+1178	1	Canada.
+1179	1	Indonesia.
+1180	1	France.
+1181	1	France.
+1182	1	Russia.
+1183	0	United States.
+1184	1	India.
+1185	1	Germany.
+1186	0	China.
+1187	1	Uganda.
+1188	1	Greece.
+1189	1	Japan.
+1190	0	Egypt.
+1191	0	Chile.
+1192	1	Ireland.
+1193	1	Poland.
+1194	1	Canada.
+1195	0	United States.
+1196	1	Turkey.
+1197	1	Germany.
+1198	1	Turkey.
+1199	1	Germany.
+1200	1	Japan.
+1201	1	Guatemala.
+1202	1	Germany.
+1203	1	Australia.
+1204	1	Netherlands.
+1205	1	Italy.
+1206	1	Germany.
+1207	1	Finland.
+1208	0	Spain.
+1209	1	Ireland.
+1210	1	Switzerland.
+1211	1	Spain.
+1212	1	Poland.
+1213	1	Ukraine.
+1214	0	Ukraine.
+1215	1	Canada.
+1216	1	Netherlands.
+1217	1	Sweden.
+1218	1	Italy.
+1219	1	Kenya.
+1220	1	Canada.
+1221	0	Malaysia.
+1222	1	Spain.
+1223	1	India.
+1224	1	Netherlands.
+1225	1	Bulgaria.
+1226	1	Netherlands.
+1227	1	India.
+1228	1	Australia.
+1229	1	Hungary.
+1230	1	Iran.
+1231	1	Canada.
+1232	1	Australia.
+1233	1	Ireland.
+1234	1	Germany.
+1235	1	India.
+1236	1	Rwanda.
+1237	1	India.
+1238	1	Germany.
+1239	1	Venezuela.
+1240	0	United Kingdom.
+1241	1	Netherlands.
+1242	1	Germany.
+1243	1	Italy.
+1244	1	Ukraine.
+1245	1	Australia.
+1246	1	Sweden.
+1247	1	Canada.
+1248	1	Canada.
+1249	0	Iraq.
+1250	1	France.
+1251	1	France.
+1252	1	India.
+1253	1	Iran.
+1254	1	France.
+1255	1	Netherlands.
+1256	1	Nepal.
+1257	1	Netherlands.
+1258	0	India.
+1259	1	Germany.
+1260	1	Japan.
+1261	1	Norway.
+1262	1	Indonesia.
+1263	1	Germany.
+1264	1	Ireland.
+1265	0	Finland.
+1266	1	Pakistan.
+1267	1	Thailand.
+1268	1	Spain.
+1269	1	Ireland.
+1270	1	Italy.
+1271	1	France.
+1272	1	Norway.
+1273	1	India.
+1274	1	Japan.
+1275	1	Canada.
+1276	1	Iran.
+1277	1	Finland.
+1278	1	Italy.
+1279	1	Syria.
+1280	0	Norway.
+1281	1	Cyprus.
+1282	0	Russia.
+1283	1	France.
+1284	1	Australia.
+1285	1	Japan.
+1286	1	Germany.
+1287	1	Ukraine.
+1288	1	Russia.
+1289	1	India.
+1290	1	Italy.
+1291	1	Estonia.
+1292	1	Canada.
+1293	0	Denmark.
+1294	1	India.
+1295	1	Italy.
+1296	1	France.
+1297	1	Greece.
+1298	0	France.
+1299	1	Italy.
+1300	1	Indonesia.
+1301	1	Canada.
+1302	1	India.
+1303	1	Canada.
+1304	1	Norway.
+1305	1	Israel.
+1306	1	Italy.
+1307	1	Belgium.
+1308	0	United States of America.
+1309	1	Russia.
+1310	1	Sweden.
+1311	1	Germany.
+1312	1	Libya.
+1313	0	Algeria.
+1314	1	Serbia.
+1315	1	Russia.
+1316	1	Netherlands.
+1317	1	Argentina.
+1318	1	Singapore.
+1319	1	Ethiopia.
+1320	1	Italy.
+1321	1	Bulgaria.
+1322	1	Poland.
+1323	1	Indonesia.
+1324	1	Chile.
+1325	1	Chile.
+1326	1	France.
+1327	1	Sweden.
+1328	1	Greece.
+1329	0	Pakistan.
+1330	0	Sweden.
+1331	1	Poland.
+1332	1	Pakistan.
+1333	1	Denmark.
+1334	1	Mexico.
+1335	1	India.
+1336	1	India.
+1337	1	Japan.
+1338	1	Finland.
+1339	1	Germany.
+1340	1	Nigeria.
+1341	1	Philippines.
+1342	1	Portugal.
+1343	1	Lebanon.
+1344	1	Belarus.
+1345	1	Norway.
+1346	1	Greece.
+1347	1	France.
+1348	1	Niger.
+1349	1	Germany.
+1350	1	Switzerland.
+1351	1	France.
+1352	1	Russia.
+1353	1	India.
+1354	1	Nigeria.
+1355	1	Slovenia.
+1356	0	Guatemala.
+1357	1	Singapore.
+1358	1	Poland.
+1359	1	Italy.
+1360	1	Canada.
+1361	1	Pakistan.
+1362	1	Russia.
+1363	1	Belgium.
+1364	1	Portugal.
+1365	1	India.
+1366	1	France.
+1367	1	Netherlands.
+1368	1	Canada.
+1369	1	Belgium.
+1370	1	Turkey.
+1371	0	United States.
+1372	1	Peru.
+1373	1	Germany.
+1374	1	Yemen.
+1375	1	Australia.
+1376	1	Lithuania.
+1377	1	Germany.
+1378	1	Canada.
+1379	1	Syria.
+1380	1	India.
+1381	1	Philippines.
+1382	1	Ireland.
+1383	1	France.
+1384	1	Norway.
+1385	1	Iran.
+1386	0	Russia.
+1387	0	Russia.
+1388	1	Poland.
+1389	1	Germany.
+1390	0	France.
+1391	1	India.
+1392	1	Ireland.
+1393	1	Poland.
+1394	1	Vietnam.
+1395	1	Russia.
+1396	0	Lebanon.
+1397	1	Sweden.
+1398	1	Sweden.
+1399	1	Switzerland.
+1400	1	Brazil.
+1401	1	Germany.
+1402	1	Argentina.
+1403	1	Italy.
+1404	1	Finland.
+1405	1	Spain.
+1406	1	Brazil.
+1407	1	Germany.
+1408	1	Japan.
+1409	1	Brazil.
+1410	1	Netherlands.
+1411	0	United States.
+1412	1	Iraq.
+1413	1	India.
+1414	1	Australia.
+1415	1	Greece.
+1416	1	Germany.
+1417	0	Guinea.
+1418	1	France.
+1419	1	Australia.
+1420	1	Japan.
+1421	1	India.
+1422	1	France.
+1423	1	Japan.
+1424	1	Japan.
+1425	1	Ireland.
+1426	1	Iran.
+1427	1	Madagascar.
+1428	1	Poland.
+1429	1	France.
+1430	1	India.
+1431	1	Canada.
+1432	1	Finland.
+1433	1	Ireland.
+1434	1	Canada.
+1435	1	Germany.
+1436	1	Italy.
+1437	1	Bangladesh.
+1438	1	Germany.
+1439	1	Iran.
+1440	1	Turkey.
+1441	1	Russia.
+1442	1	Canada.
+1443	1	Kosovo.
+1444	1	Spain.
+1445	1	Germany.
+1446	1	Tanzania.
+1447	1	Uganda.
+1448	1	Canada.
+1449	1	Belgium.
+1450	0	Serbia.
+1451	1	Canada.
+1452	0	Italy.
+1453	1	Japan.
+1454	1	Italy.
+1455	1	Japan.
+1456	1	Lebanon.
+1457	1	Japan.
+1458	1	Libya.
+1459	1	Bahamas.
+1460	1	India.
+1461	1	Russia.
+1462	1	Switzerland.
+1463	1	Poland.
+1464	1	Canada.
+1465	1	Australia.
+1466	1	Finland.
+1467	1	Japan.
+1468	1	France.
+1469	1	Spain.
+1470	1	Netherlands.
+1471	0	China.
+1472	1	Spain.
+1473	0	Ireland.
+1474	1	Netherlands.
+1475	1	Philippines.
+1476	1	Canada.
+1477	1	Japan.
+1478	1	Italy.
+1479	1	India.
+1480	1	Brazil.
+1481	0	Ukraine.
+1482	0	United States.
+1483	1	India.
+1484	1	Australia.
+1485	1	Tunisia.
+1486	1	Serbia.
+1487	1	Russia.
+1488	0	Belgium.
+1489	1	Egypt.
+1490	1	Poland.
+1491	1	Switzerland.
+1492	1	India.
+1493	1	Australia.
+1494	1	Greece.
+1495	1	Romania.
+1496	1	Poland.
+1497	1	Philippines.
+1498	1	Iran.
+1499	1	Turkey.
+1500	1	Syria.
+1501	1	Poland.
+1502	1	Japan.
+1503	1	Sweden.
+1504	1	Australia.
+1505	1	France.
+1506	1	Sweden.
+1507	1	France.
+1508	1	Ethiopia.
+1509	1	Greece.
+1510	0	Indonesia.
+1511	1	Turkey.
+1512	0	Indonesia.
+1513	0	Italy.
+1514	1	Madagascar.
+1515	1	Canada.
+1516	1	Oman.
+1517	0	New Zealand.
+1518	1	Luxembourg.
+1519	1	Spain.
+1520	0	Switzerland.
+1521	0	Afghanistan.
+1522	1	Romania.
+1523	1	Poland.
+1524	1	Italy.
+1525	1	India.
+1526	1	India.
+1527	1	Austria.
+1528	1	Nepal.
+1529	1	India.
+1530	1	Slovenia.
+1531	1	France.
+1532	1	Peru.
+1533	1	India.
+1534	1	Belgium.
+1535	1	Russia.
+1536	1	Australia.
+1537	1	Ireland.
+1538	1	Poland.
+1539	1	Germany.
+1540	1	Canada.
+1541	1	Belgium.
+1542	1	Indonesia.
+1543	0	Sweden.
+1544	1	India.
+1545	1	Netherlands.
+1546	1	Colombia.
+1547	1	Italy.
+1548	1	Ukraine.
+1549	1	Ireland.
+1550	1	Peru.
+1551	1	Russia.
+1552	1	Serbia.
+1553	1	Afghanistan.
+1554	1	Singapore.
+1555	1	Denmark.
+1556	1	Pakistan.
+1557	1	Japan.
+1558	1	Australia.
+1559	1	Canada.
+1560	1	Sweden.
+1561	1	Canada.
+1562	1	France.
+1563	1	France.
+1564	1	Spain.
+1565	0	Turkey.
+1566	1	India.
+1567	1	Japan.
+1568	0	South Africa.
+1569	1	France.
+1570	1	Canada.
+1571	1	Netherlands.
+1572	1	Germany.
+1573	1	Norway.
+1574	1	Azerbaijan.
+1575	1	Hungary.
+1576	1	Germany.
+1577	1	Belgium.
+1578	1	Finland.
+1579	0	New Zealand.
+1580	1	Australia.
+1581	1	Japan.
+1582	1	India.
+1583	1	India.
+1584	1	India.
+1585	1	Italy.
+1586	1	Canada.
+1587	1	Australia.
+1588	1	Singapore.
+1589	1	Germany.
+1590	0	United States.
+1591	1	Bahamas.
+1592	1	Finland.
+1593	1	Iran.
+1594	1	India.
+1595	1	France.
+1596	1	Russia.
+1597	1	Iran.
+1598	1	Afghanistan.
+1599	1	Argentina.
+1600	1	Germany.
+1601	1	Colombia.
+1602	1	Portugal.
+1603	1	Germany.
+1604	1	Spain.
+1605	1	Switzerland.
+1606	1	Singapore.
+1607	1	Australia.
+1608	1	Malaysia.
+1609	0	Canada.
+1610	1	Vietnam.
+1611	1	Sweden.
+1612	1	Italy.
+1613	1	Russia.
+1614	1	Japan.
+1615	1	Italy.
+1616	1	Uganda.
+1617	1	Canada.
+1618	1	Greece.
+1619	0	Tunisia.
+1620	1	Nigeria.
+1621	1	Venezuela.
+1622	1	Norway.
+1623	1	India.
+1624	1	Germany.
+1625	1	Italy.
+1626	1	Canada.
+1627	1	Cambodia.
+1628	1	France.
+1629	1	Brazil.
+1630	1	Colombia.
+1631	1	Iran.
+1632	1	Norway.
+1633	1	Switzerland.
+1634	1	Canada.
+1635	1	India.
+1636	1	Iraq.
+1637	1	Ireland.
+1638	0	Malaysia.
+1639	1	Algeria.
+1640	1	Romania.
+1641	1	Poland.
+1642	0	Italy.
+1643	1	Ghana.
+1644	1	Finland.
+1645	1	Norway.
+1646	1	Turkey.
+1647	1	Pakistan.
+1648	1	Australia.
+1649	1	Australia.
+1650	1	Bulgaria.
+1651	1	Switzerland.
+1652	1	India.
+1653	1	France.
+1654	1	Canada.
+1655	1	India.
+1656	0	Ukraine.
+1657	1	Malaysia.
+1658	1	France.
+1659	1	Switzerland.
+1660	1	Poland.
+1661	1	Iraq.
+1662	1	Bangladesh.
+1663	1	Italy.
+1664	1	Italy.
+1665	1	Italy.
+1666	1	Italy.
+1667	1	Ukraine.
+1668	1	Japan.
+1669	1	Ghana.
+1670	1	Pakistan.
+1671	1	Spain.
+1672	1	Malta.
+1673	1	Russia.
+1674	1	Spain.
+1675	1	Canada.
+1676	1	Canada.
+1677	1	Germany.
+1678	1	Latvia.
+1679	1	Sweden.
+1680	1	Canada.
+1681	1	Germany.
+1682	1	Nepal.
+1683	1	Italy.
+1684	1	Japan.
+1685	1	Lithuania.
+1686	1	Italy.
+1687	1	Norway.
+1688	1	Israel.
+1689	1	Belgium.
+1690	1	Australia.
+1691	1	India.
+1692	1	Germany.
+1693	1	India.
+1694	1	Iran.
+1695	0	Russia.
+1696	1	Turkey.
+1697	1	Canada.
+1698	1	Canada.
+1699	1	Malaysia.
+1700	1	India.
+1701	1	India.
+1702	0	United States.
+1703	0	Sierra Leone.
+1704	1	Switzerland.
+1705	1	Netherlands.
+1706	1	Russia.
+1707	1	Japan.
+1708	1	Haiti.
+1709	1	Germany.
+1710	1	Latvia.
+1711	1	Poland.
+1712	1	Turkey.
+1713	1	Thailand.
+1714	1	Belgium.
+1715	1	Denmark.
+1716	1	Japan.
+1717	0	Iraq.
+1718	1	Egypt.
+1719	1	Ireland.
+1720	1	Sweden.
+1721	1	Ukraine.
+1722	1	Italy.
+1723	1	Taiwan.
+1724	1	Germany.
+1725	1	Canada.
+1726	1	France.
+1727	0	Ukraine.
+1728	1	Spain.
+1729	1	Switzerland.
+1730	1	India.
+1731	1	Kenya.
+1732	1	Spain.
+1733	1	France.
+1734	1	Italy.
+1735	0	Chile.
+1736	1	Azerbaijan.
+1737	1	India.
+1738	1	Denmark.
+1739	1	Japan.
+1740	1	Ireland.
+1741	0	Portugal.
+1742	1	Ukraine.
+1743	1	Mexico.
+1744	1	Germany.
+1745	0	France.
+1746	1	India.
+1747	1	India.
+1748	1	India.
+1749	1	Netherlands.
+1750	1	Armenia.
+1751	1	India.
+1752	1	Germany.
+1753	1	Indonesia.
+1754	1	India.
+1755	1	India.
+1756	0	Spain.
+1757	1	India.
+1758	0	Dominican Republic.
+1759	1	Colombia.
+1760	0	United States.
+1761	1	Italy.
+1762	1	Peru.
+1763	1	France.
+1764	1	Canada.
+1765	1	Indonesia.
+1766	1	Croatia.
+1767	1	Australia.
+1768	1	Norway.
+1769	1	Portugal.
+1770	1	Australia.
+1771	1	Indonesia.
+1772	1	Germany.
+1773	1	Ukraine.
+1774	1	Russia.
+1775	1	Ireland.
+1776	1	Egypt.
+1777	1	Russia.
+1778	1	Philippines.
+1779	1	India.
+1780	1	Netherlands.
+1781	1	Canada.
+1782	1	India.
+1783	0	United States.
+1784	1	Estonia.
+1785	1	Estonia.
+1786	1	Afghanistan.
+1787	1	Italy.
+1788	1	Canada.
+1789	1	Australia.
+1790	1	Mexico.
+1791	1	Portugal.
+1792	1	Pakistan.
+1793	1	Switzerland.
+1794	1	Belgium.
+1795	1	Poland.
+1796	1	Poland.
+1797	1	Italy.
+1798	1	Greece.
+1799	1	Ireland.
+1800	1	Germany.
+1801	1	France.
+1802	1	Ireland.
+1803	1	Iran.
+1804	1	Ireland.
+1805	1	Japan.
+1806	1	Iran.
+1807	1	Netherlands.
+1808	1	Iran.
+1809	1	Germany.
+1810	0	Russia.
+1811	1	Sudan.
+1812	1	Taiwan.
+1813	1	Venezuela.
+1814	1	Australia.
+1815	0	United Kingdom.
+1816	1	Iran.
+1817	1	Germany.
+1818	1	Canada.
+1819	1	Iran.
+1820	1	Australia.
+1821	1	Poland.
+1822	1	India.
+1823	1	Belgium.
+1824	1	Italy.
+1825	1	Spain.
+1826	1	Brazil.
+1827	1	Belarus.
+1828	1	Austria.
+1829	1	Malaysia.
+1830	0	Saint Lucia.
+1831	1	India.
+1832	1	Russia.
+1833	1	Kenya.
+1834	1	Canada.
+1835	1	Norway.
+1836	1	Poland.
+1837	1	Singapore.
+1838	1	Belgium.
+1839	1	Poland.
+1840	1	Japan.
+1841	1	Germany.
+1842	1	Switzerland.
+1843	1	Austria.
+1844	1	Brazil.
+1845	1	India.
+1846	1	Netherlands.
+1847	1	Australia.
+1848	1	Peru.
+1849	1	Germany.
+1850	1	Germany.
+1851	1	Japan.
+1852	1	Netherlands.
+1853	1	Morocco.
+1854	1	France.
+1855	1	Greece.
+1856	1	Netherlands.
+1857	1	Ukraine.
+1858	1	Malta.
+1859	1	Portugal.
+1860	1	Netherlands.
+1861	1	Hungary.
+1862	1	Canada.
+1863	1	Slovenia.
+1864	1	India.
+1865	0	Spain.
+1866	1	Finland.
+1867	1	Malta.
+1868	1	Canada.
+1869	1	India.
+1870	1	Ireland.
+1871	1	Australia.
+1872	1	Netherlands.
+1873	1	Ireland.
+1874	1	Ireland.
+1875	1	India.
+1876	1	Italy.
+1877	1	Belgium.
+1878	1	Yemen.
+1879	1	France.
+1880	1	Iran.
+1881	0	United States.
+1882	1	Canada.
+1883	1	Australia.
+1884	1	Australia.
+1885	1	Canada.
+1886	1	Philippines.
+1887	1	Germany.
+1888	1	Italy.
+1889	0	France.
+1890	1	India.
+1891	1	Malaysia.
+1892	1	Italy.
+1893	1	Lithuania.
+1894	1	Romania.
+1895	1	Germany.
+1896	1	India.
+1897	1	Austria.
+1898	1	Ukraine.
+1899	1	Japan.
+1900	1	India.
+1901	1	France.
+1902	1	Chile.
+1903	1	Netherlands.
+1904	1	Germany.
+1905	1	Belgium.
+1906	1	Madagascar.
+1907	1	Japan.
+1908	1	Romania.
+1909	1	Germany.
+1910	1	Norway.
+1911	1	Iran.
+1912	1	Poland.
+1913	1	Kuwait.
+1914	1	Poland.
+1915	1	Canada.
+1916	1	Singapore.
+1917	1	Russia.
+1918	1	Canada.
+1919	1	Switzerland.
+1920	1	Russia.
+1921	1	India.
+1922	1	India.
+1923	1	France.
+1924	1	Austria.
+1925	0	United Kingdom.
+1926	1	Ireland.
+1927	1	Poland.
+1928	1	Canada.
+1929	0	Brazil.
+1930	1	Malaysia.
+1931	1	Japan.
+1932	1	Poland.
+1933	1	Portugal.
+1934	1	Switzerland.
+1935	0	Indonesia.
+1936	0	United States.
+1937	1	Germany.
+1938	1	Antarctica.
+1939	1	Antarctica.
+1940	1	Antarctica.
+1941	1	Antarctica.
+1942	1	Antarctica.
+1943	0	Asia.
+1944	1	Antarctica.
+1945	1	Africa.
+1946	1	Antarctica.
+1947	1	Asia.
+1948	1	Antarctica.
+1949	0	North America.
+1950	1	Antarctica.
+1951	1	Antarctica.
+1952	1	Antarctica.
+1953	1	Antarctica.
+1954	0	Asia.
+1955	1	Antarctica.
+1956	1	Europe.
+1957	1	Antarctica.
+1958	1	Antarctica.
+1959	1	Antarctica.
+1960	1	Antarctica.
+1961	1	Antarctica.
+1962	1	Europe.
+1963	1	Africa.
+1964	1	Antarctica.
+1965	1	Asia.
+1966	1	Asia.
+1967	1	Asia.
+1968	1	Antarctica.
+1969	1	Africa.
+1970	1	Antarctica.
+1971	1	Antarctica.
+1972	1	Antarctica.
+1973	1	Antarctica.
+1974	1	Antarctica.
+1975	1	Europe.
+1976	1	Europe.
+1977	1	Antarctica.
+1978	1	Antarctica.
+1979	1	Antarctica.
+1980	1	Antarctica.
+1981	1	Asia.
+1982	1	Antarctica.
+1983	1	Antarctica.
+1984	1	Antarctica.
+1985	1	Asia.
+1986	1	Antarctica.
+1987	1	Africa.
+1988	1	Antarctica.
+1989	1	Asia.
+1990	1	Antarctica.
+1991	1	Antarctica.
+1992	1	Antarctica.
+1993	1	Europe.
+1994	1	Antarctica.
+1995	1	Europe.
+1996	1	Europe.
+1997	1	Antarctica.
+1998	1	Africa.
+1999	1	Antarctica.
+2000	0	North America.
+2001	1	Europe.
+2002	1	Asia.
+2003	1	Antarctica.
+2004	1	Antarctica.
+2005	1	Antarctica.
+2006	1	Asia.
+2007	1	Antarctica.
+2008	1	Antarctica.
+2009	1	Antarctica.
+2010	1	Asia.
+2011	1	Europe.
+2012	1	Antarctica.
+2013	1	Antarctica.
+2014	1	Antarctica.
+2015	1	Antarctica.
+2016	1	Antarctica.
+2017	1	Antarctica.
+2018	1	Antarctica.
+2019	1	Antarctica.
+2020	1	Antarctica.
+2021	1	Antarctica.
+2022	1	Europe.
+2023	1	Antarctica.
+2024	1	Europe.
+2025	1	Europe.
+2026	1	Antarctica.
+2027	1	Antarctica.
+2028	1	Antarctica.
+2029	1	Asia.
+2030	1	Antarctica.
+2031	1	Antarctica.
+2032	1	Antarctica.
+2033	1	Antarctica.
+2034	1	Antarctica.
+2035	1	Antarctica.
+2036	1	Antarctica.
+2037	1	Asia.
+2038	1	Antarctica.
+2039	1	Antarctica.
+2040	1	Antarctica.
+2041	1	Antarctica.
+2042	0	Australia.
+2043	1	Antarctica.
+2044	1	Asia.
+2045	1	Antarctica.
+2046	1	Asia.
+2047	1	Antarctica.
+2048	1	Europe.
+2049	1	Antarctica.
+2050	1	Europe.
+2051	1	Asia.
+2052	1	Antarctica.
+2053	1	Asia.
+2054	1	Antarctica.
+2055	1	Antarctica.
+2056	1	Antarctica.
+2057	1	Europe.
+2058	1	Antarctica.
+2059	1	Europe.
+2060	1	Antarctica.
+2061	1	Asia.
+2062	1	Africa.
+2063	1	Antarctica.
+2064	1	Antarctica.
+2065	1	Europe.
+2066	1	Antarctica.
+2067	1	Asia.
+2068	0	Asia.
+2069	1	Antarctica.
+2070	1	Antarctica.
+2071	1	Antarctica.
+2072	1	Antarctica.
+2073	1	Antarctica.
+2074	1	Antarctica.
+2075	1	Antarctica.
+2076	1	Antarctica.
+2077	1	Antarctica.
+2078	1	Antarctica.
+2079	1	Antarctica.
+2080	1	Europe.
+2081	1	Antarctica.
+2082	1	Antarctica.
+2083	1	Antarctica.
+2084	1	Antarctica.
+2085	1	Antarctica.
+2086	1	Antarctica.
+2087	1	Antarctica.
+2088	1	Europe.
+2089	1	Europe.
+2090	1	Antarctica.
+2091	1	Antarctica.
+2092	1	Antarctica.
+2093	1	Antarctica.
+2094	1	Africa.
+2095	1	Antarctica.
+2096	1	Antarctica.
+2097	1	Antarctica.
+2098	1	Africa.
+2099	1	Europe.
+2100	1	Antarctica.
+2101	1	Antarctica.
+2102	1	Antarctica.
+2103	1	Europe.
+2104	1	Antarctica.
+2105	1	Antarctica.
+2106	1	Antarctica.
+2107	1	Antarctica.
+2108	1	Antarctica.
+2109	1	Antarctica.
+2110	1	Antarctica.
+2111	1	Antarctica.
+2112	1	Antarctica.
+2113	1	Antarctica.
+2114	1	Asia.
+2115	1	Antarctica.
+2116	1	Antarctica.
+2117	1	Antarctica.
+2118	1	Antarctica.
+2119	1	Asia.
+2120	1	Africa.
+2121	1	Europe.
+2122	1	Europe.
+2123	1	Antarctica.
+2124	1	Europe.
+2125	1	Antarctica.
+2126	1	Antarctica.
+2127	1	Asia.
+2128	1	Antarctica.
+2129	1	Antarctica.
+2130	1	Asia.
+2131	1	Africa.
+2132	1	Europe.
+2133	1	Antarctica.
+2134	1	Antarctica.
+2135	1	Antarctica.
+2136	1	Antarctica.
+2137	1	Antarctica.
+2138	1	Antarctica.
+2139	1	Antarctica.
+2140	1	Antarctica.
+2141	1	Antarctica.
+2142	1	Asia.
+2143	1	Antarctica.
+2144	1	Antarctica.
+2145	0	Europe.
+2146	1	Antarctica.
+2147	1	Antarctica.
+2148	1	Europe.
+2149	1	Asia.
+2150	1	Antarctica.
+2151	1	Antarctica.
+2152	1	Antarctica.
+2153	1	Asia.
+2154	1	Antarctica.
+2155	1	Antarctica.
+2156	1	Antarctica.
+2157	1	Antarctica.
+2158	1	Antarctica.
+2159	1	Antarctica.
+2160	1	Antarctica.
+2161	1	Antarctica.
+2162	1	Asia.
+2163	1	Antarctica.
+2164	1	Antarctica.
+2165	1	Antarctica.
+2166	1	Antarctica.
+2167	1	Africa.
+2168	1	Antarctica.
+2169	1	Antarctica.
+2170	1	Africa.
+2171	1	Africa.
+2172	1	Antarctica.
+2173	1	Antarctica.
+2174	1	Europe.
+2175	1	Antarctica.
+2176	1	Europe.
+2177	1	Asia.
+2178	1	Antarctica.
+2179	1	Antarctica.
+2180	1	Antarctica.
+2181	0	South America.
+2182	1	Asia.
+2183	1	Antarctica.
+2184	1	Europe.
+2185	1	Antarctica.
+2186	1	Antarctica.
+2187	1	Antarctica.
+2188	1	Antarctica.
+2189	1	Antarctica.
+2190	1	Antarctica.
+2191	1	Antarctica.
+2192	1	Antarctica.
+2193	1	Antarctica.
+2194	1	Antarctica.
+2195	1	Antarctica.
+2196	1	Antarctica.
+2197	1	Antarctica.
+2198	1	Antarctica.
+2199	1	Antarctica.
+2200	1	Europe.
+2201	1	Europe.
+2202	1	Asia.
+2203	1	Antarctica.
+2204	1	Antarctica.
+2205	1	Antarctica.
+2206	1	Europe.
+2207	1	Antarctica.
+2208	1	Antarctica.
+2209	1	Antarctica.
+2210	1	Antarctica.
+2211	1	Antarctica.
+2212	1	Antarctica.
+2213	1	Antarctica.
+2214	1	Asia.
+2215	1	Antarctica.
+2216	1	Antarctica.
+2217	1	Antarctica.
+2218	1	Antarctica.
+2219	1	Antarctica.
+2220	1	Antarctica.
+2221	1	Antarctica.
+2222	1	Antarctica.
+2223	1	Antarctica.
+2224	1	Antarctica.
+2225	1	Asia.
+2226	1	Europe.
+2227	0	South America.
+2228	1	Europe.
+2229	1	Antarctica.
+2230	1	Asia.
+2231	1	Antarctica.
+2232	1	Antarctica.
+2233	1	Antarctica.
+2234	1	Antarctica.
+2235	1	Antarctica.
+2236	1	Antarctica.
+2237	1	Asia.
+2238	1	Antarctica.
+2239	1	Antarctica.
+2240	1	Africa.
+2241	1	Europe.
+2242	1	Antarctica.
+2243	1	Antarctica.
+2244	1	Europe.
+2245	1	Antarctica.
+2246	0	Asia.
+2247	1	Europe.
+2248	1	Africa.
+2249	1	Antarctica.
+2250	1	Europe.
+2251	1	Antarctica.
+2252	1	Antarctica.
+2253	1	Antarctica.
+2254	1	Europe.
+2255	1	Antarctica.
+2256	1	Antarctica.
+2257	1	Antarctica.
+2258	1	Europe.
+2259	1	Europe.
+2260	1	Antarctica.
+2261	1	Antarctica.
+2262	1	Antarctica.
+2263	1	Antarctica.
+2264	1	Antarctica.
+2265	1	Asia.
+2266	0	North America.
+2267	1	Africa.
+2268	0	Europe.
+2269	1	Antarctica.
+2270	1	Antarctica.
+2271	1	Antarctica.
+2272	1	Europe.
+2273	1	Antarctica.
+2274	1	Antarctica.
+2275	1	Antarctica.
+2276	1	Europe.
+2277	1	Antarctica.
+2278	1	Antarctica.
+2279	1	Antarctica.
+2280	1	Europe.
+2281	1	Antarctica.
+2282	0	North America.
+2283	1	Antarctica.
+2284	1	Europe.
+2285	1	Antarctica.
+2286	1	Antarctica.
+2287	0	North America.
+2288	1	Antarctica.
+2289	1	Antarctica.
+2290	1	Antarctica.
+2291	1	Antarctica.
+2292	1	Antarctica.
+2293	1	Antarctica.
+2294	1	Antarctica.
+2295	1	Antarctica.
+2296	1	Antarctica.
+2297	1	Antarctica.
+2298	1	Antarctica.
+2299	1	Antarctica.
+2300	1	Antarctica.
+2301	1	Antarctica.
+2302	1	Asia.
+2303	1	Asia.
+2304	1	Europe.
+2305	1	Antarctica.
+2306	1	Antarctica.
+2307	1	Antarctica.
+2308	1	Antarctica.
+2309	1	Africa.
+2310	0	Antarctica.
+2311	1	Antarctica.
+2312	1	Antarctica.
+2313	1	Europe.
+2314	1	Antarctica.
+2315	1	Antarctica.
+2316	1	Antarctica.
+2317	1	Antarctica.
+2318	1	Europe.
+2319	1	Asia.
+2320	1	Asia.
+2321	1	Antarctica.
+2322	1	Antarctica.
+2323	1	Asia.
+2324	1	Europe.
+2325	1	Antarctica.
+2326	1	Antarctica.
+2327	1	Antarctica.
+2328	1	Africa.
+2329	1	Antarctica.
+2330	1	Antarctica.
+2331	1	Antarctica.
+2332	1	Antarctica.
+2333	1	Antarctica.
+2334	1	Antarctica.
+2335	1	Antarctica.
+2336	1	Antarctica.
+2337	1	Antarctica.
+2338	0	Mars.
+2339	1	Antarctica.
+2340	1	Antarctica.
+2341	1	Antarctica.
+2342	1	Europe.
+2343	1	Asia.
+2344	1	Antarctica.
+2345	1	Antarctica.
+2346	1	Antarctica.
+2347	1	Antarctica.
+2348	1	Europe.
+2349	1	Antarctica.
+2350	1	Antarctica.
+2351	1	Antarctica.
+2352	0	Europe.
+2353	1	Antarctica.
+2354	1	Antarctica.
+2355	1	Europe.
+2356	1	Antarctica.
+2357	1	Antarctica.
+2358	1	Antarctica.
+2359	1	Antarctica.
+2360	1	Antarctica.
+2361	1	Antarctica.
+2362	1	Antarctica.
+2363	1	Africa.
+2364	1	Antarctica.
+2365	1	Antarctica.
+2366	1	Antarctica.
+2367	1	Antarctica.
+2368	1	Antarctica.
+2369	1	Europe.
+2370	1	Asia.
+2371	1	Antarctica.
+2372	0	North America.
+2373	1	Antarctica.
+2374	1	Antarctica.
+2375	1	Antarctica.
+2376	1	Antarctica.
+2377	1	Africa.
+2378	1	Europe.
+2379	1	Antarctica.
+2380	1	Asia.
+2381	1	Asia.
+2382	1	Europe.
+2383	1	Antarctica.
+2384	1	Antarctica.
+2385	1	Antarctica.
+2386	1	Antarctica.
+2387	1	Antarctica.
+2388	1	Antarctica.
+2389	1	Antarctica.
+2390	1	Antarctica.
+2391	1	Antarctica.
+2392	1	Antarctica.
+2393	1	Antarctica.
+2394	1	Asia.
+2395	1	Antarctica.
+2396	1	Antarctica.
+2397	0	Africa.
+2398	1	Antarctica.
+2399	1	Antarctica.
+2400	1	Antarctica.
+2401	1	Antarctica.
+2402	1	Antarctica.
+2403	1	Antarctica.
+2404	1	Antarctica.
+2405	1	Antarctica.
+2406	1	Antarctica.
+2407	1	Asia.
+2408	1	Antarctica.
+2409	1	Antarctica.
+2410	1	Antarctica.
+2411	1	Antarctica.
+2412	1	Antarctica.
+2413	1	Antarctica.
+2414	1	Antarctica.
+2415	1	Antarctica.
+2416	1	Antarctica.
+2417	1	Asia.
+2418	1	Antarctica.
+2419	1	Antarctica.
+2420	1	Africa.
+2421	1	Antarctica.
+2422	1	Antarctica.
+2423	1	Antarctica.
+2424	1	Antarctica.
+2425	1	Antarctica.
+2426	1	Europe.
+2427	1	Antarctica.
+2428	1	Asia.
+2429	1	Europe.
+2430	1	Asia.
+2431	1	Antarctica.
+2432	1	Antarctica.
+2433	1	Antarctica.
+2434	0	South America.
+2435	1	Europe.
+2436	1	Antarctica.
+2437	1	Asia.
+2438	1	Asia.
+2439	1	Asia.
+2440	1	Antarctica.
+2441	1	Europe.
+2442	1	Antarctica.
+2443	1	Asia.
+2444	1	Antarctica.
+2445	1	Antarctica.
+2446	1	Asia.
+2447	1	Antarctica.
+2448	1	Europe.
+2449	1	Antarctica.
+2450	1	Antarctica.
+2451	1	Antarctica.
+2452	1	Antarctica.
+2453	0	Europe.
+2454	1	Antarctica.
+2455	1	Antarctica.
+2456	1	Asia.
+2457	1	Antarctica.
+2458	1	Antarctica.
+2459	1	Antarctica.
+2460	1	Antarctica.
+2461	1	Antarctica.
+2462	0	Europe.
+2463	1	Antarctica.
+2464	1	Antarctica.
+2465	1	Antarctica.
+2466	1	Antarctica.
+2467	1	Antarctica.
+2468	1	Antarctica.
+2469	1	Antarctica.
+2470	1	Antarctica.
+2471	1	Antarctica.
+2472	1	Antarctica.
+2473	0	Asia.
+2474	1	Antarctica.
+2475	1	Antarctica.
+2476	1	Europe.
+2477	1	Antarctica.
+2478	1	Antarctica.
+2479	1	Europe.
+2480	1	Antarctica.
+2481	1	Antarctica.
+2482	1	Antarctica.
+2483	1	Antarctica.
+2484	1	Antarctica.
+2485	1	Antarctica.
+2486	1	Antarctica.
+2487	1	Antarctica.
+2488	1	Antarctica.
+2489	1	Asia.
+2490	1	Antarctica.
+2491	1	Antarctica.
+2492	1	Antarctica.
+2493	1	Antarctica.
+2494	1	Asia.
+2495	1	Antarctica.
+2496	1	Antarctica.
+2497	1	Antarctica.
+2498	1	Antarctica.
+2499	1	Antarctica.
+2500	1	Antarctica.
+2501	1	Antarctica.
+2502	1	Antarctica.
+2503	1	Antarctica.
+2504	1	Antarctica.
+2505	1	Antarctica.
+2506	1	Antarctica.
+2507	1	Antarctica.
+2508	1	Antarctica.
+2509	1	Antarctica.
+2510	1	Antarctica.
+2511	1	Antarctica.
+2512	1	Africa.
+2513	1	Antarctica.
+2514	0	South America.
+2515	1	Antarctica.
+2516	1	Antarctica.
+2517	1	Antarctica.
+2518	1	Antarctica.
+2519	1	Antarctica.
+2520	1	Antarctica.
+2521	0	Europe.
+2522	1	Antarctica.
+2523	1	Antarctica.
+2524	1	Antarctica.
+2525	1	Antarctica.
+2526	1	Europe.
+2527	1	Antarctica.
+2528	1	Antarctica.
+2529	1	Africa.
+2530	1	Antarctica.
+2531	1	Antarctica.
+2532	1	Antarctica.
+2533	1	Antarctica.
+2534	1	Antarctica.
+2535	1	Asia.
+2536	1	Antarctica.
+2537	1	Antarctica.
+2538	1	Antarctica.
+2539	0	Australia.
+2540	0	Asia.
+2541	1	Antarctica.
+2542	1	Africa.
+2543	1	Antarctica.
+2544	1	Antarctica.
+2545	1	Antarctica.
+2546	1	Antarctica.
+2547	1	Antarctica.
+2548	1	Antarctica.
+2549	1	Antarctica.
+2550	1	Antarctica.
+2551	0	North America.
+2552	1	Antarctica.
+2553	1	Antarctica.
+2554	1	Antarctica.
+2555	1	Antarctica.
+2556	1	Europe.
+2557	1	Antarctica.
+2558	1	Antarctica.
+2559	1	Africa.
+2560	1	Antarctica.
+2561	1	Antarctica.
+2562	1	Antarctica.
+2563	1	Antarctica.
+2564	1	Antarctica.
+2565	1	Antarctica.
+2566	1	Africa.
+2567	1	Africa.
+2568	1	Antarctica.
+2569	1	Africa.
+2570	1	Antarctica.
+2571	1	Africa.
+2572	1	Europe.
+2573	1	Antarctica.
+2574	1	Africa.
+2575	1	Antarctica.
+2576	1	Antarctica.
+2577	1	Antarctica.
+2578	0	Europe.
+2579	1	Antarctica.
+2580	1	Antarctica.
+2581	1	Antarctica.
+2582	1	Asia.
+2583	1	Europe.
+2584	1	Antarctica.
+2585	1	Antarctica.
+2586	1	Africa.
+2587	1	Antarctica.
+2588	1	Europe.
+2589	1	Antarctica.
+2590	1	Antarctica.
+2591	1	Antarctica.
+2592	1	Antarctica.
+2593	1	Antarctica.
+2594	1	Antarctica.
+2595	0	North America.
+2596	1	Antarctica.
+2597	1	Antarctica.
+2598	1	Antarctica.
+2599	1	Africa.
+2600	1	Antarctica.
+2601	1	Antarctica.
+2602	1	Africa.
+2603	1	Africa.
+2604	1	Europe.
+2605	1	Antarctica.
+2606	1	Antarctica.
+2607	0	Europe.
+2608	1	Antarctica.
+2609	1	Europe.
+2610	1	Europe.
+2611	1	Antarctica.
+2612	1	Antarctica.
+2613	1	Europe.
+2614	1	Antarctica.
+2615	1	Antarctica.
+2616	1	Antarctica.
+2617	1	Antarctica.
+2618	1	Antarctica.
+2619	1	Antarctica.
+2620	1	Asia.
+2621	1	Antarctica.
+2622	1	Antarctica.
+2623	1	Asia.
+2624	1	Europe.
+2625	1	Europe.
+2626	1	Antarctica.
+2627	1	Antarctica.
+2628	1	Antarctica.
+2629	1	Asia.
+2630	1	Asia.
+2631	1	Antarctica.
+2632	1	Antarctica.
+2633	0	Europe.
+2634	1	Antarctica.
+2635	1	Antarctica.
+2636	1	Europe.
+2637	1	Antarctica.
+2638	1	Africa.
+2639	0	Asia.
+2640	1	Antarctica.
+2641	1	Antarctica.
+2642	1	Europe.
+2643	1	Europe.
+2644	1	Antarctica.
+2645	1	Antarctica.
+2646	1	Antarctica.
+2647	1	Antarctica.
+2648	0	Europe.
+2649	1	Antarctica.
+2650	1	Antarctica.
+2651	1	Europe.
+2652	1	Antarctica.
+2653	1	Africa.
+2654	1	Antarctica.
+2655	1	Antarctica.
+2656	1	Antarctica.
+2657	1	Antarctica.
+2658	1	Antarctica.
+2659	1	Europe.
+2660	1	Antarctica.
+2661	1	Antarctica.
+2662	1	Antarctica.
+2663	1	Africa.
+2664	1	Antarctica.
+2665	1	Antarctica.
+2666	1	Antarctica.
+2667	1	Africa.
+2668	1	Europe.
+2669	1	Europe.
+2670	0	Europe.
+2671	1	Antarctica.
+2672	1	Europe.
+2673	1	Antarctica.
+2674	1	Antarctica.
+2675	1	Antarctica.
+2676	1	Africa.
+2677	1	Antarctica.
+2678	1	Antarctica.
+2679	1	Antarctica.
+2680	1	Antarctica.
+2681	1	Asia.
+2682	1	Africa.
+2683	1	Antarctica.
+2684	1	Asia.
+2685	1	Antarctica.
+2686	1	Antarctica.
+2687	1	Antarctica.
+2688	1	Antarctica.
+2689	1	Antarctica.
+2690	1	Antarctica.
+2691	1	Antarctica.
+2692	1	Antarctica.
+2693	1	Europe.
+2694	1	Antarctica.
+2695	1	Antarctica.
+2696	1	Antarctica.
+2697	1	Antarctica.
+2698	1	Antarctica.
+2699	1	Antarctica.
+2700	1	Antarctica.
+2701	1	Antarctica.
+2702	1	Antarctica.
+2703	1	Antarctica.
+2704	1	Antarctica.
+2705	1	Asia.
+2706	1	Africa.
+2707	1	Antarctica.
+2708	1	Antarctica.
+2709	1	Antarctica.
+2710	1	Antarctica.
+2711	1	Antarctica.
+2712	1	Antarctica.
+2713	1	Antarctica.
+2714	1	Antarctica.
+2715	1	Africa.
+2716	1	Antarctica.
+2717	1	Antarctica.
+2718	1	Antarctica.
+2719	1	Antarctica.
+2720	1	Antarctica.
+2721	1	Antarctica.
+2722	1	Europe.
+2723	1	Africa.
+2724	1	Antarctica.
+2725	1	Antarctica.
+2726	1	Antarctica.
+2727	1	Antarctica.
+2728	0	Europe.
+2729	1	Europe.
+2730	1	Antarctica.
+2731	1	Antarctica.
+2732	1	Europe.
+2733	1	Antarctica.
+2734	1	Antarctica.
+2735	1	Antarctica.
+2736	1	Antarctica.
+2737	1	Europe.
+2738	1	Africa.
+2739	1	Antarctica.
+2740	1	Antarctica.
+2741	1	Antarctica.
+2742	1	Antarctica.
+2743	1	Europe.
+2744	1	Antarctica.
+2745	1	Antarctica.
+2746	1	Antarctica.
+2747	1	Antarctica.
+2748	1	Antarctica.
+2749	0	North America.
+2750	1	Antarctica.
+2751	1	Antarctica.
+2752	1	Antarctica.
+2753	1	Antarctica.
+2754	1	Europe.
+2755	1	Antarctica.
+2756	1	Antarctica.
+2757	1	Antarctica.
+2758	1	Antarctica.
+2759	1	Asia.
+2760	1	Antarctica.
+2761	1	Antarctica.
+2762	1	Antarctica.
+2763	1	Antarctica.
+2764	1	Antarctica.
+2765	1	Europe.
+2766	1	Antarctica.
+2767	1	Antarctica.
+2768	1	Europe.
+2769	1	Antarctica.
+2770	1	Antarctica.
+2771	1	Antarctica.
+2772	1	Antarctica.
+2773	1	Africa.
+2774	1	Antarctica.
+2775	1	Antarctica.
+2776	1	Antarctica.
+2777	1	Antarctica.
+2778	1	Europe.
+2779	1	Asia.
+2780	1	Antarctica.
+2781	1	Europe.
+2782	1	Africa.
+2783	1	Europe.
+2784	1	Antarctica.
+2785	1	Europe.
+2786	1	Europe.
+2787	1	Antarctica.
+2788	1	Europe.
+2789	1	Antarctica.
+2790	1	Antarctica.
+2791	1	Antarctica.
+2792	1	Asia.
+2793	1	Antarctica.
+2794	1	Europe.
+2795	1	Antarctica.
+2796	1	Antarctica.
+2797	1	Antarctica.
+2798	1	Antarctica.
+2799	1	Antarctica.
+2800	1	Antarctica.
+2801	1	Antarctica.
+2802	1	Europe.
+2803	1	Antarctica.
+2804	1	Antarctica.
+2805	1	Antarctica.
+2806	1	Antarctica.
+2807	1	Antarctica.
+2808	0	Europe.
+2809	1	Antarctica.
+2810	1	Antarctica.
+2811	1	Antarctica.
+2812	1	Asia.
+2813	1	Antarctica.
+2814	1	Antarctica.
+2815	1	Antarctica.
+2816	1	Europe.
+2817	1	Antarctica.
+2818	1	Antarctica.
+2819	1	Europe.
+2820	1	Africa.
+2821	1	Antarctica.
+2822	1	Antarctica.
+2823	1	Antarctica.
+2824	1	Antarctica.
+2825	1	Antarctica.
+2826	1	Antarctica.
+2827	1	Antarctica.
+2828	1	Antarctica.
+2829	1	Antarctica.
+2830	1	Africa.
+2831	1	Antarctica.
+2832	0	Europe.
+2833	0	Europe.
+2834	1	Antarctica.
+2835	1	Antarctica.
+2836	1	Africa.
+2837	1	Antarctica.
+2838	1	Antarctica.
+2839	1	Antarctica.
+2840	1	Antarctica.
+2841	1	Antarctica.
+2842	1	Asia.
+2843	1	Antarctica.
+2844	1	Europe.
+2845	1	Antarctica.
+2846	1	Europe.
+2847	1	Antarctica.
+2848	1	Antarctica.
+2849	1	Antarctica.
+2850	1	Asia.
+2851	1	Antarctica.
+2852	1	Antarctica.
+2853	1	Antarctica.
+2854	1	Antarctica.
+2855	1	Asia.
+2856	1	Europe.
+2857	1	Asia.
+2858	0	Europe.
+2859	1	Antarctica.
+2860	1	Antarctica.
+2861	1	Antarctica.
+2862	1	Antarctica.
+2863	1	Antarctica.
+2864	1	Antarctica.
+2865	1	Antarctica.
+2866	1	Antarctica.
+2867	1	Africa.
+2868	0	North America.
+2869	1	Antarctica.
+2870	1	Antarctica.
+2871	1	Antarctica.
+2872	1	Asia.
+2873	1	Europe.
+2874	1	Antarctica.
+2875	1	Antarctica.
+2876	1	Antarctica.
+2877	1	Antarctica.
+2878	1	Asia.
+2879	1	Antarctica.
+2880	1	Foo Fighters.
+2881	1	Guns N' Roses.
+2882	1	Led Zeppelin.
+2883	1	Metallica.
+2884	1	Nirvana.
+2885	1	Queen.
+2886	1	Red Hot Chili Peppers.
+2887	1	The Rolling Stones.
+2888	1	The Beatles.
+2889	1	The Doors.
+2890	1	U2.
+2891	1	Black Sabbath.
+2892	1	Green Day.
+2893	1	Pearl Jam.
+2894	1	Bon Jovi.
+2895	1	the Eagles.
+2896	1	Oasis.
+2897	1	System of a Down.
+2898	1	Michael Jackson.
+2899	1	Clint Eastwood.
+2900	1	Bruce Willis.
+2901	1	Lenny Kravitz.
+2902	1	Pierce Brosnan.
+2903	1	Chris Elliott.
+2904	1	Mick Jagger.
+2905	1	Harry Abdul.
+2906	1	Tom Hanks.
+2907	1	Donald Trump.
+2908	1	Arnold Schwarzenegger.
+2909	1	Rob Reiner.
+2910	1	Bob Dylan.
+2911	1	Jeremy Irons.
+2912	1	Franco Amurri.
+2913	0	Talia Shire.
+2914	1	Tom Hanks.
+2915	1	Kevin Bacon.
+2916	1	Paul McCartney.
+2917	0	Robert Capshaw.
+2918	1	Jan Rubens.
+2919	0	Silvio Ciccone.
+2920	0	José Ruiz y Blasco.
+2921	0	Joseph Germanotta.
+2922	1	Harmen Gerritszoon van Rijn.
+2923	1	Vladimir Spiridonovich Putin.
+2924	0	Antoon van Dyck.
+2925	0	Joseph Jackson.
+2926	1	John Shakespeare.
+2927	1	Albrecht Dürer.
+2928	1	Theodorus van Gogh.
+2929	0	Clarence LaVaughn Franklin.
+2930	1	Hermann Einstein.
+2931	0	Piero da Vinci.
+2932	1	Alois Hitler.
+2933	1	Johann Caspar Goethe.
+2934	0	Albert Frederick Arthur George.
+2935	0	Nikolai Ilyich Tolstoy.
+2936	0	Scott Kingsley Swift.
+2937	1	Fred Trump.
+2938	0	David Lopez.
+2939	1	Charles-François Delacroix.
+2940	0	Carlo Buonaparte.
+2941	1	Clovis Gauguin.
+2942	0	François Adolphe Pissarro.
+2943	0	Thomas Hugo.
+2944	1	Mathew Knowles.
+2945	1	James Parnell Spears.
+2946	0	Barack Obama, Sr.
+2947	1	John Sarkisian.
+2948	0	Joseph.
+2949	1	Lodovico di Leonardo Buonarroti Simoni.
+2950	0	Hans Cranach.
+2951	0	Martin Edward Mortenson.
+2952	1	Leopold Mozart.
+2953	1	Johann van Beethoven.
+2954	1	Keith Hudson.
+2955	1	Johann Ambrosius Bach.
+2956	1	Robert Darwin.
+2957	1	Louis-Auguste Cézanne.
+2958	1	José Benito de Goya y Franque.
+2959	1	John Dickens.
+2960	1	Carl Ludwig Nietzsche.
+2961	0	Vissarion Dzhugashvili.
+2962	0	François Arouet.
+2963	1	Ariston.
+2964	0	Salvador Dalí y Cusí.
+2965	1	Alighiero di Bellincione.
+2966	1	Alfred Lennon.
+2967	0	Raphael.
+2968	0	Andrew Warhola.
+2969	0	Henry Ross Baum.
+2970	1	Clarence Edwards.
+2971	1	David Poe.
+2972	1	Charles Dodgson.
+2973	1	Auguste Manet.
+2974	1	Elias Disney.
+2975	1	Jon Voight.
+2976	1	Henry Fonda.
+2977	1	Abram Zimmerman.
+2978	1	James Blake.
+2979	0	Ilya Nikolayevich Ulyanov.
+2980	0	Joseph Walter Jackson.
+2981	1	Auguste Degas.
+2982	0	Alfred Kroeber.
+2983	1	Frank Hawking.
+2984	1	Hans Luther.
+2985	1	Craig Cook.
+2986	1	Friedrich Leibniz.
+2987	0	Abram Gannibal Pushkin.
+2988	0	Louis Otto Dietrich.
+2989	1	Robert Lee Parton.
+2990	1	Charles Altamont Doyle.
+2991	1	Hans Andersen.
+2992	1	Peter James Rowling.
+2993	1	William Chomsky.
+2994	0	James Paul McCartney.
+2995	1	Horst Kasner.
+2996	0	Martin Konigsberg.
+2997	0	Giuseppe Roncalli.
+2998	1	Ernest Boulanger.
+2999	1	Joseph Ratzinger.
+3000	0	Mikhail Andreyevich Dostoyevsky.
+3001	0	Vincent Minnelli.
+3002	0	Joseph Patrick Kennedy.
+3003	0	Aurelia.
+3004	1	William Wilde.
+3005	1	Joachim Descartes.
+3006	0	Jean-Baptiste Rodin.
+3007	1	Alessandro Mussolini.
+3008	1	Nicomachus.
+3009	1	Antony Kidman.
+3010	1	Carl Friedrich Wagner.
+3011	1	Václav Maria Havel.
+3012	1	Mitch Winehouse.
+3013	1	Heinrich Marx.
+3014	0	Edmond Daubigny.
+3015	0	Jean Auguste Ingres.
+3016	1	Marcus Tullius Cicero.
+3017	1	Francis Lenn Taylor.
+3018	1	Karsten Olaf Johansson.
+3019	0	Friedrich Ernst.
+3020	0	Thomas Mann.
+3021	1	Mongkut.
+3022	1	Arthur Reuel Tolkien.
+3023	0	Cronus.
+3024	1	Nicolas Chopin.
+3025	0	Gregorio Lazzarini.
+3026	1	John Byron.
+3027	0	Pierre Verne.
+3028	1	Patricius.
+3029	1	Adam Liszt.
+3030	0	Frederick Miller.
+3031	1	Brinley Newton-John.
+3032	1	Jorge Messi.
+3033	1	David Teniers the Elder.
+3034	1	Thomas Wayne.
+3035	1	Jacob Freud.
+3036	0	Jan Baptist Gezelle.
+3037	0	John Edward Reagan.
+3038	1	John Marshall Clemens.
+3039	1	Hermann Kafka.
+3040	0	Robert Duff.
+3041	1	Alexander Georg von Humboldt.
+3042	0	Azusa Mishima.
+3043	0	Franchois Hals.
+3044	0	Alfred Sisley.
+3045	1	Isaac Newton.
+3046	1	Prince Philip.
+3047	0	Bernard-François Balssa.
+3048	0	Landulf of Aquino.
+3049	1	Jerome Jesse Berry.
+3050	1	Louis Bardot.
+3051	1	Carl Oscar Strindberg.
+3052	1	Debendranath Tagore.
+3053	1	Johann Kaspar Schiller.
+3054	1	Georg Händel.
+3055	1	Charles Chaplin.
+3056	1	John Russell.
+3057	1	Augustine Washington.
+3058	1	Isaac Rousseau.
+3059	0	Karamchand Gandhi.
+3060	1	Christian Munch.
+3061	1	Nils Ingemarsson Linnaeus.
+3062	1	Billy Ray Cyrus.
+3063	1	George Carr Shaw.
+3064	0	Jean-Claude Amand-Durand.
+3065	1	Alphonse de Toulouse-Lautrec.
+3066	0	John Adams.
+3067	0	Jor-El.
+3068	1	Samuel Reynolds.
+3069	1	Leonard Huxley.
+3070	1	Jorge Guillermo Borges.
+3071	0	Juan Velázquez.
+3072	0	Julien Derain.
+3073	1	Emanuel Streisand.
+3074	0	Louis David.
+3075	1	Vincenzo Galilei.
+3076	1	George Austen.
+3077	0	Joseph Robinette Biden, Sr.
+3078	1	Winfield Scott Lovecraft.
+3079	1	Henry Ware Eliot.
+3080	1	Walter Scott.
+3081	0	Roger Winslet.
+3082	1	Gadla Henry Mphakanyiswa.
+3083	1	Ilya Petrovich Tchaikovsky.
+3084	1	Rodrigo de Cervantes.
+3085	0	David Jones.
+3086	1	Hans Holbein the Elder.
+3087	1	Arnold Spielberg.
+3088	0	Jean-Georges Corbusier.
+3089	0	Eugene Duchamp.
+3090	1	Dukagjin Lipa.
+3091	1	Harold Hargreaves Harrison.
+3092	1	Thomas-Alexandre Dumas.
+3093	1	Thomas Stevenson.
+3094	1	Thomas Lincoln.
+3095	1	Domenico Tiepolo.
+3096	0	Jean-Baptiste Sartre.
+3097	1	Gustav Schwarzenegger.
+3098	1	Eduardo Cruz.
+3099	1	Stanley Dwight.
+3100	1	John Lockwood Kipling.
+3101	1	Vernon Elvis Presley.
+3102	1	Donald Edwin King.
+3103	0	Nathan Cohen.
+3104	1	Louis Vigée.
+3105	1	Henry VII of England.
+3106	1	Didier Diderot.
+3107	1	John Stanislaus Joyce.
+3108	0	Nikolai Turgenev.
+3109	0	Marty Sinatra.
+3110	1	Bogdan Jovovich.
+3111	0	Karl Wilhelm Ferdinand Bismarck.
+3112	1	Joseph Connery.
+3113	1	Josiah Franklin.
+3114	0	Clarence Edmonds Hemingway.
+3115	0	Fitzroy Henry Sargent.
+3116	0	François Zola.
+3117	0	Alessandro de Chirico.
+3118	1	Jonathan Swift.
+3119	0	Ser Petracco.
+3120	1	Leslie Stephen.
+3121	0	Pavel Yegorovich Chekhov.
+3122	1	Albert James Lewis.
+3123	0	Ignace Fantin-Latour.
+3124	1	Richard Hogarth.
+3125	1	Alan Richard Morissette.
+3126	0	Giovanni Antonio Canal.
+3127	0	Alexander Rae Baldwin, Jr.
+3128	1	František Dvořák.
+3129	0	Henri-Alban Denis.
+3130	1	Abraham Mendelssohn.
+3131	1	Philipp Grimm.
+3132	0	Hugh Rodham.
+3133	1	Eduardo Cansino.
+3134	0	Dmitri Boleslavovich Shostakovich.
+3135	0	Wladyslaw Sklodowski.
+3136	1	Jean Poquelin.
+3137	1	Patrick Brontë.
+3138	0	Maurice Deneuve.
+3139	0	Pieter Cornelis Mondriaan.
+3140	1	David Jacob Eisenhower.
+3141	1	Fyodor Stravinsky.
+3142	1	Michael Pedersen Kierkegaard.
+3143	1	Johann Georg Kant.
+3144	0	Philip Schoenberg.
+3145	0	Ernesto Vargas Llosa.
+3146	1	Basil Mirren.
+3147	1	William Hitchcock.
+3148	1	Serge Gainsbourg.
+3149	1	Joe Bryant.
+3150	1	Peter Jefferson.
+3151	0	Richard Moynier Lansbury.
+3152	0	Semyon Gogol.
+3153	0	Jean de Saint-Exupéry.
+3154	0	Timothy Shelley.
+3155	0	David Birkin.
+3156	1	Riccardo Scicolone.
+3157	1	Anis Ahmed Rushdie.
+3158	1	Johannes Hesse.
+3159	0	Ananda Mahidol.
+3160	1	John More.
+3161	0	Richard Blair.
+3162	1	Joe Simpson.
+3163	1	Federico García Rodríguez.
+3164	1	Louis XIII of France.
+3165	0	Shu Liang He.
+3166	1	Henri de Gaulle.
+3167	1	Samuel Joseph Bernstein.
+3168	1	Sarek.
+3169	0	Jacob van Ruisdael.
+3170	0	Paul Euler.
+3171	1	Vladimir Dmitrievich Nabokov.
+3172	1	Georg Ludwig Hegel.
+3173	1	George Washington Whistler.
+3174	1	John L. Nelson.
+3175	1	Katsuji Miyazaki.
+3176	1	Jean-Joseph Pasteur.
+3177	0	Michael Bergson.
+3178	1	Joseph-François Baudelaire.
+3179	0	Theodore Roosevelt, Sr.
+3180	0	Michael de Spinoza.
+3181	0	Gary Lawrence.
+3182	1	Ira Owens.
+3183	0	Kliment Brezhnev.
+3184	0	William Jefferson Blythe, Jr.
+3185	1	Joseph Wells.
+3186	1	Paul Gide.
+3187	1	Antonio Vasari.
+3188	0	Léon Poincaré.
+3189	1	Pieter Brueghel the Elder.
+3190	0	Charles the Great.
+3191	1	John Butler Yeats.
+3192	0	Manuel-Achille Debussy.
+3193	1	James Roosevelt.
+3194	0	Zeus.
+3195	1	Bernardo di Niccolò Machiavelli.
+3196	1	Patrick Brontë.
+3197	1	John James Ruskin.
+3198	0	Joseph Anthony Hepburn-Ruston.
+3199	1	Ernst Klimt.
+3200	1	Philip I of Castile.
+3201	1	Johann Jakob Brahms.
+3202	1	Emilio Diaz.
+3203	0	Wilhelm Max Planck.
+3204	1	Scott Young.
+3205	1	José Dinis Aveiro.
+3206	1	Christian Bohr.
+3207	1	Martin Luther King Sr.
+3208	1	Knud Ibsen.
+3209	0	George Herbert Walker Bush.
+3210	1	Euphorion.
+3211	0	Osamu Tezuka.
+3212	1	Ralph Parton Gabriel.
+3213	1	Niklas Koppernigk.
+3214	0	Johann Kauffmann.
+3215	0	Chris Adams.
+3216	0	Simon Popper.
+3217	1	Seneca the Elder.
+3218	1	Prescott Bush.
+3219	1	Mathias Haydn.
+3220	0	Karel Čapek.
+3221	1	Walter Grady Roberts.
+3222	1	John Gainsborough.
+3223	1	Erik Bergman.
+3224	1	Louis Berlioz.
+3225	1	David Bronstein.
+3226	0	Frederick III.
+3227	0	Friedrich Schumann.
+3228	0	James Jordan.
+3229	0	Richard Welles.
+3230	1	William Fitzgerald.
+3231	1	Pietro Bernini.
+3232	1	Marcus Annius Verus.
+3233	0	John Gladstone.
+3234	1	William Close.
+3235	1	Adhémar Dion.
+3236	1	Leonard Spaulding Bradbury.
+3237	1	Jacopo Bellini.
+3238	1	Keith Allen.
+3239	1	Robert Thurman.
+3240	1	Antoine Vernet.
+3241	1	Philip II of Macedon.
+3242	1	Gabriele Rossetti.
+3243	0	John Griffith Chaney.
+3244	0	Henri Beyle.
+3245	1	August Heisenberg.
+3246	1	Erik Gustaf Lagerlöf.
+3247	1	James Rutherford.
+3248	0	Frederick William I of Prussia.
+3249	1	Apollo Korzeniowski.
+3250	1	Bruce Paltrow.
+3251	1	John Milton.
+3252	0	Feroni.
+3253	0	Edward Francis Bacon.
+3254	1	Robert Evans.
+3255	1	George V.
+3256	1	Domenico Colombo.
+3257	1	Stephen Longfellow.
+3258	1	David Gaiman.
+3259	0	Amos Hanks.
+3260	0	Jerome Bernhardt.
+3261	0	Pacatus.
+3262	0	Louis Alphonse Gassion.
+3263	1	Franz Theodor Schubert.
+3264	1	Giovanni Giacometti.
+3265	1	Eric Thompson.
+3266	1	Henry James.
+3267	1	Charles Chan.
+3268	0	Ludwig Kirchner.
+3269	0	Pietro Bernardone.
+3270	1	Paul Foucault.
+3271	1	Ray Cash.
+3272	1	Raymond Bonheur.
+3273	1	Paul Godard.
+3274	0	Isaak Solzhenitsyn.
+3275	1	Béla Bartók.
+3276	1	László Polgár.
+3277	0	Bernard of Toulouse.
+3278	0	Lloyd Williams.
+3279	1	Ramji Maloji Sakpal.
+3280	1	Harlow Morrell Davis.
+3281	0	Francis Gumm.
+3282	0	Christian Sibelius.
+3283	1	Giovanni Battista Vivaldi.
+3284	0	Graham Greene.
+3285	0	Thomas Crawford.
+3286	1	Pietro Manzoni.
+3287	1	Heinrich Floris Schopenhauer.
+3288	1	James Foe.
+3289	1	Yeoh Kian Teik.
+3290	0	Achille-Cléophas Flaubert.
+3291	0	James Earl Carter, Sr.
+3292	0	Albert Schweitzer.
+3293	0	Franz von Hofmannsthal.
+3294	0	Etienne Pascal.
+3295	1	Mao Yichang.
+3296	1	William Earle Bulwer.
+3297	0	Clinton Eastwood Sr.
+3298	1	Mnesarchus.
+3299	1	Frank Sinatra.
+3300	0	Albert Edward.
+3301	0	Laszlo Polgar.
+3302	1	Alexander Stirling Calder.
+3303	1	Lucius Fisher Foster III.
+3304	1	Alexander III of Russia.
+3305	0	Angel Castro.
+3306	1	Alfred Roberts.
+3307	0	Prosper Mérimée.
+3308	1	Eli Sanders.
+3309	0	Michael Ryder.
+3310	1	René-Auguste de Chateaubriand.
+3311	0	Giovanni Morricone.
+3312	1	Moritz Zweig.
+3313	0	Melville Feynman.
+3314	0	Simon Villeneuve.
+3315	1	Gebhard Dietrich Gauss.
+3316	0	William H. Gates, Sr.
+3317	1	Timothy Shelley.
+3318	1	Philippus.
+3319	1	Isaac Barnett Mailer.
+3320	1	Golding Constable.
+3321	0	Mikael Aznavourian.
+3322	0	Morris Gershvin.
+3323	1	Alfred Roy Carey.
+3324	1	Karl Wittgenstein.
+3325	0	Arthur Wesley.
+3326	0	Jeremy Jack Bieber.
+3327	1	Jean Yoccoz.
+3328	0	William Millais.
+3329	1	Samuel Ogden Edison, Jr.
+3330	0	William H. Wood.
+3331	0	Paul Achilles Jung.
+3332	1	Archduke Franz Karl of Austria.
+3333	0	Christian August of Anhalt-Zerbst.
+3334	0	Theodore von Kármán.
+3335	1	Joseph Ruggles Wilson.
+3336	1	Mikołaj Mickiewicz.
+3337	0	Jose del Carmen Rivera Jara.
+3338	1	John Thoreau.
+3339	0	Willard Carroll Smith, Sr.
+3340	1	Zeus.
+3341	0	Philipp Wilhelm Grimm.
+3342	1	Robert De Niro Sr.
+3343	1	Tony Tarantino.
+3344	0	Cimabue.
+3345	0	Alexander Cassatt.
+3346	1	Ray West.
+3347	0	Raymond Lévi-Strauss.
+3348	0	Abel François Chirac.
+3349	1	Allan Melville.
+3350	0	Francis Calyton O'Keeffe.
+3351	1	Quincy Delight Jones, Sr.
+3352	1	Jean Racine.
+3353	0	Andrzej Wajda.
+3354	0	Franz Anton Weber.
+3355	1	Ernesto Guevara Lynch.
+3356	0	Charles Moore.
+3357	1	Heinrich Kepler.
+3358	0	Pieter Berchem.
+3359	0	Alfred de Musset.
+3360	0	John Calvin.
+3361	0	Miles Dewey Davis, Sr.
+3362	1	Thomas Lawrence.
+3363	1	Gaius Plinius Celer.
+3364	0	Louis Napoleon.
+3365	0	Johann Strauss.
+3366	1	Svante Thunberg.
+3367	1	Edward Richard Jones.
+3368	1	Walter Whitman.
+3369	0	St. Augustine.
+3370	0	Augustus.
+3371	1	George Augustus Auden.
+3372	1	Guðmundur Gunnarsson.
+3373	0	Frederick Austerlitz.
+3374	1	Nathaniel Hathorne.
+3375	0	Arthur Lawrence.
+3376	0	Ludwik Lejzer Zamenhof.
+3377	1	Sylvester Weaver.
+3378	1	George DiCaprio.
+3379	1	Billy Garland.
+3380	1	Bernhard Mahler.
+3381	0	Gerard Olivier.
+3382	0	Richard Starkey.
+3383	0	Philip Anthony Collins.
+3384	0	Ambrose.
+3385	1	Nick Clooney.
+3386	1	Harald Dahl.
+3387	0	Edmond Morisot.
+3388	1	Isidore Miller.
+3389	1	Wesley Russell Updike.
+3390	1	Otto Frank.
+3391	1	Frederick, Prince of Wales.
+3392	0	Jean-Baptiste le Rond.
+3393	0	Mikhail Bulgakov.
+3394	1	Michele Puccini.
+3395	1	William Emerson.
+3396	1	George Huxley.
+3397	1	Harry Lowe Crosby.
+3398	1	William Irving.
+3399	0	Max Brooks.
+3400	1	Homer Loomis Pound.
+3401	0	John.
+3402	1	Clarence Holiday.
+3403	1	Sukumar Ray.
+3404	0	Basil Fanshawe Jagger.
+3405	0	John Hund.
+3406	1	Adrien Proust.
+3407	1	Louis Moreau.
+3408	1	Joseph Mitterrand.
+3409	0	Josephus.
+3410	0	Gordon Sumner.
+3411	0	Francois-Henri Maupassant.
+3412	1	Henry VIII.
+3413	1	Lyman Beecher.
+3414	1	John B. Kelly.
+3415	0	James Hopper.
+3416	1	John Chaucer.
+3417	0	John Ernst Steinbeck.
+3418	1	Abdullah.
+3419	1	Francis I, Holy Roman Emperor.
+3420	1	Henry Stuart.
+3421	1	Friedrich Engels.
+3422	1	Pierre Eyquem.
+3423	1	John Coleridge.
+3424	1	Cornelius Coffin Williams.
+3425	1	Edward VII.
+3426	1	Constantius Chlorus.
+3427	0	Thubten Jigme Norbu.
+3428	0	Nicolas Franco Bahamonde.
+3429	0	Tomáš Masaryk.
+3430	1	Adolphe Armand Bizet.
+3431	0	John van der Neumann.
+3432	1	Baden Powell.
+3433	0	Eugenio Pacelli.
+3434	1	Wilhelm Marc.
+3435	1	Louis Ginsberg.
+3436	1	John Locke.
+3437	0	Johann Heinrich Füssli.
+3438	1	Benzion Netanyahu.
+3439	0	Anthonius van Aken.
+3440	0	George Tennyson.
+3441	0	William Makepeace Thackeray.
+3442	0	William Edward Kerr.
+3443	0	Hans Heribert von Lerchenfeld.
+3444	0	Claude Joseph Vernet.
+3445	1	Alfred Perceval Graves.
+3446	1	Thomas Norval Hepburn.
+3447	0	Benjamin West.
+3448	0	Georg Melanchthon.
+3449	0	Joseph Hume.
+3450	1	Samuel.
+3451	0	Albert Gore, Sr.
+3452	1	Charles Scorsese.
+3453	0	Karl Lessing.
+3454	1	Monaldo Leopardi.
+3455	0	David Cale.
+3456	1	Errol Musk.
+3457	1	William Alvin Pitt.
+3458	0	Alexander Nansen.
+3459	1	John Christopher Depp.
+3460	1	Max Weber.
+3461	0	Jacob Gerritsz Cuyp.
+3462	1	Sophroniscus.
+3463	1	George Arnold Escher.
+3464	1	Francis A. Nixon.
+3465	1	Patrick Heaney.
+3466	1	Randall Timberlake.
+3467	0	Aeneas Silvius Piccolomini.
+3468	0	Murry Cuthbert Faulkner.
+3469	1	Dario Argento.
+3470	0	Jonathan Mestel.
+3471	1	Domenico Guardi.
+3472	1	Edmond Giscard d'Estaing.
+3473	1	Charles de La Fontaine.
+3474	1	Isaac Offenbach.
+3475	0	Apollo Nida.
+3476	0	James Mill.
+3477	1	Gerard ter Borch.
+3478	0	Pierre Joseph Ravel.
+3479	0	Louis-Prosper Claudel.
+3480	1	Samuel August Ericsson.
+3481	1	Eric Roberts.
+3482	1	Mnesarchus.
+3483	0	Iolo Ceredig Jones.
+3484	1	Peter Watts.
+3485	0	Dr. Besnik Ora.
+3486	0	Max Rolland.
+3487	1	William Lloyd Webber.
+3488	0	François Gérard.
+3489	1	William Carey Wright.
+3490	1	Alexander II of Russia.
+3491	0	Jan Krabbé.
+3492	0	Alphonse Daudet.
+3493	0	Ryszard Polanski.
+3494	0	Robert Varien Britten.
+3495	0	William Joseph Kappelhoff.
+3496	0	Prosper Fauré.
+3497	0	Aleksei Ivanovich Eisenstein.
+3498	1	Guillermo Kahlo.
+3499	1	Godfrey Rampling.
+3500	0	Tom Wedberg.
+3501	0	Frederic Rimbaud.
+3502	0	Yelena Yeltsina.
+3503	0	Philip I of Castile.
+3504	1	Wilhelm Dinesen.
+3505	1	Amos Bronson Alcott.
+3506	1	Carmine Coppola.
+3507	1	Lee Hoi-chuen.
+3508	0	Isaac Disraeli.
+3509	1	Luigi Berlusconi.
+3510	0	Louis Gounod.
+3511	0	Reynier Jansz.
+3512	0	Johann Fontane.
+3513	0	Jan Grotius.
+3514	1	Pierre Messiaen.
+3515	1	Hans Kohl.
+3516	0	Jaan Ehlvest.
+3517	0	Anders Zorn.
+3518	1	John Anderson Truman.
+3519	1	Paul I of Russia.
+3520	1	James V of Scotland.
+3521	1	George V of the United Kingdom.
+3522	0	David Friedrich.
+3523	1	Stanisław Witkiewicz.
+3524	1	Jedidiah Morse.
+3525	0	Friedrich Dürrenmatt.
+3526	0	Don Beltrán de Loyola.
+3527	1	Paul I of Russia.
+3528	0	Godfrey Kneller.
+3529	0	Ferdinand III of Castile and Leon.
+3530	0	Nikolai Ustinov.
+3531	1	Shintarō Abe.
+3532	0	Lucien Aragon.
+3533	1	Basil the Elder.
+3534	0	Brandon Reid.
+3535	1	Kurt Vonnegut, Sr.
+3536	1	Leo Blair.
+3537	0	Angelo Giuseppe Roncalli.
+3538	0	Adam Miłosz.
+3539	1	Robert Ormond Maugham.
+3540	0	David Lloyd George.
+3541	1	Charles Savage Homer.
+3542	1	Stephen Parker.
+3543	0	Laszlo Polgar.
+3544	0	Sven Gustaf Hedin.
+3545	0	Moses Berlinsky.
+3546	0	Edward Coward.
+3547	0	Jonathan Penrose.
+3548	0	Isidoro Mengs.
+3549	0	Joseph Korbel.
+3550	1	William Burnes.
+3551	0	Andrzej Brustman.
+3552	0	Nikolai Petrovich Rimsky-Korsakov.
+3553	0	Jean-Michel Trogneux.
+3554	0	Jules Verlaine.
+3555	1	Mohammed Abdus-Salam Gaddafi.
+3556	0	George III of the United Kingdom.
+3557	0	Charles Adrien Ladislas Dirac.
+3558	0	Mario Giovanni Calvino.
+3559	1	Patrick O'Connell.
+3560	0	François Guizot.
+3561	1	Bomi Bulsara.
+3562	1	Richard Buckminster Fuller.
+3563	1	John S. McCain, Jr.
+3564	1	Ali Rıza Efendi.
+3565	0	Gustav Born.
+3566	1	John Adams.
+3567	1	Alonso Sánchez de Cepeda.
+3568	1	John Wordsworth.
+3569	0	Christian Stockhausen.
+3570	1	Dondinho.
+3571	0	Edward Moulton Barrett.
+3572	1	Jacques d'Arc.
+3573	1	Frank Stallone.
+3574	0	Adolphe Massenet.
+3575	1	Henry Reginald Annan.
+3576	0	Frederic Leighton.
+3577	1	Al Hendrix.
+3578	1	Louis Kissinger.
+3579	0	George W. Romney.
+3580	1	Neocles.
+3581	1	Rocky Johnson.
+3582	0	Hans Gadamer.
+3583	0	Mohamed Hadid.
+3584	0	Norval Sinclair Marley.
+3585	0	Paik In-hwan.
+3586	0	Jean Depardieu.
+3587	1	Johann Strauss I.
+3588	1	Joseph P. Kennedy.
+3589	1	Maurice Picard.
+3590	1	Erasmus Dryden.
+3591	1	Edward Fitzgerald.
+3592	0	Louis-Henri Céline.
+3593	0	Victor Ligeti.
+3594	1	Antoine Rabelais.
+3595	0	Louis Roos.
+3596	1	Paul Sarkozy.
+3597	1	Moshe Menuhin.
+3598	0	Salomon Aron.
+3599	1	Joseph Church.
+3600	0	Jean-Pierre Dombasle.
+3601	1	John Neville Keynes.
+3602	1	Edward Dickinson.
+3603	0	Alexander Goncharov.
+3604	0	Cassius Marcellus Clay, Sr.
+3605	0	Nicolas Scheffer.
+3606	1	Peter Griffith.
+3607	0	Mok Chun Wai.
+3608	0	Yitzhak Peres.
+3609	0	Mario Bergoglio.
+3610	1	Armando Carlos Tejada Urquizo.
+3611	0	Harry Daniel "Harry" Daniel "Harry" Daniel "Harry
+3612	0	John Herschel.
+3613	0	Ernest Augustus, King of Hanover.
+3614	1	Leonid Pasternak.
+3615	0	Leopold II of Belgium.
+3616	0	Kim Hyong-jik.
+3617	1	Bernardo Tasso.
+3618	0	Jean Arago.
+3619	0	Walter Adolph Gropius.
+3620	1	Absalom Sydenstricker.
+3621	0	Nikolai Lermontov.
+3622	0	Antoine-Jean Gros.
+3623	1	Jacques Necker.
+3624	0	Hervé de Tocqueville.
+3625	0	Daniel Roos.
+3626	0	Ernst Ludwig Freud.
+3627	1	Conway Berners-Lee.
+3628	1	William Cooper.
+3629	0	Edmund Beaton.
+3630	0	Prince Peter Alexandrovich Kropotkin.
+3631	0	Piere Binoche.
+3632	0	Saly Werfel.
+3633	0	Pierre Loti.
+3634	1	William John Garner.
+3635	0	Franz Schrödinger.
+3636	0	Gabor Kallai.
+3637	1	R. K. Shekhar.
+3638	0	Algirdas Baginskas.
+3639	0	Mohammed Cherif Adjani.
+3640	0	Johann Christian Hölderlin.
+3641	0	Helmut Schmidt.
+3642	0	Karl Haeckel.
+3643	1	Michele Carducci.
+3644	1	Damodardas Mulchand Modi.
+3645	1	Edward John Wollstonecraft.
+3646	0	Eric Foster.
+3647	1	Emil Benjamin.
+3648	0	Harry Pinter.
+3649	1	Mark Kunis.
+3650	1	John Adams.
+3651	1	Leslie Lynch King, Sr.
+3652	0	Slim Belkhodja.
+3653	0	Carl Gustaf Mannerheim.
+3654	1	Leonardo Buñuel.
+3655	1	Stephen Koenig Armstrong.
+3656	0	Jan Both.
+3657	0	Richard Karl Freiherr von Weizsäcker.
+3658	0	Juan de Borbón y Battenberg.
+3659	1	Albert Baez.
+3660	1	Attilio Bertolucci.
+3661	0	Otto Brahe.
+3662	0	Edmond Eugène Rostand.
+3663	0	Giovanni Giacomo Casanova.
+3664	1	August Coppola.
+3665	1	Frederick Attenborough.
+3666	1	Marlon Brando, Sr.
+3667	1	William Berkeley.
+3668	0	Jörg Pähtz.
+3669	1	John Spencer.
+3670	1	Samuel Ealy Johnson, Jr.
+3671	1	Lancelot Addison.
+3672	0	Benjamin Wiesel.
+3673	0	Harry de Saint Phalle.
+3674	1	Richard Beckinsale.
+3675	0	Jean-Pierre Roos.
+3676	0	Frans Bloemaert.
+3677	1	James Thomson.
+3678	0	Joaquim Pessoa.
+3679	0	Rupert Potter.
+3680	0	Arthur Hobsbawm.
+3681	0	Mikhail Bakunin.
+3682	0	James VI of Scotland.
+3683	0	Frederick I, Holy Roman Emperor.
+3684	0	Julian.
+3685	0	Erik Gustaf Nordenskiöld.
+3686	1	Richard Hilton.
+3687	0	John Clerk Maxwell.
+3688	1	Milutin Tesla.
+3689	0	Plácido Domingo Sr.
+3690	0	Count Charles-Maurice de Talleyrand-Périg
+3691	0	Geoffrey Lee.
+3692	0	Justus Samuel Bergman.
+3693	0	Phidias.
+3694	0	Roman Kacew.
+3695	0	Karl-Heinz Podzielny.
+3696	0	John Cox.
+3697	0	Stephen Swank.
+3698	1	Antoine of Navarre.
+3699	1	Lionel Penrose.
+3700	0	Hans Hagen.
+3701	0	Jean-Luc Roos.
+3702	1	Eugene Luther Vidal.
+3703	0	Jofre de Borgia.
+3704	1	William Prescott Frost, Jr.
+3705	1	Alexandre Dumas.
+3706	1	Johann Sebastian Bach.
+3707	1	Philipp Meitner.
+3708	0	Vladimir Belavenets.
+3709	0	Carlo Pacelli.
+3710	0	Niccolo Polo.
+3711	0	Nicholas M. Bojaxhiu.
+3712	0	Alexander Eljanov.
+3713	0	Alexander von Humboldt.
+3714	0	Donald Harris.
+3715	0	Gustav Adolf Ostwald.
+3716	0	Boris Gainsbourg.
+3717	0	Heinrich von Kleist.
+3718	0	Wenzel Janáček.
+3719	1	Tivadar Soros.
+3720	1	August von Hayek.
+3721	0	Louis, Duke of Burgundy.
+3722	1	Victor de Broglie.
+3723	0	Mickey Rooney, Sr.
+3724	0	Konstantin Akhmatov.
+3725	0	Johann Stockhamer.
+3726	1	Gustaf V of Sweden.
+3727	1	Charles I of England.
+3728	1	Johann Schnitzler.
+3729	1	Charles VI, Holy Roman Emperor.
+3730	1	Prince Andrew of Greece and Denmark.
+3731	0	Heinrich Göring.
+3732	0	John Galen.
+3733	0	Eugène Viollet-le-Duc.
+3734	0	Samuel Fielding.
+3735	1	Karl Alfred Gustafsson.
+3736	0	Augustus Edwin John.
+3737	1	Samuel Nowlin Reeves.
+3738	0	Richard Williams.
+3739	1	Joseph Gebhard Himmler.
+3740	0	Jim Reilly.
+3741	0	Johann Friedrich von Schlegel.
+3742	0	Samuel Johnson.
+3743	0	Ivan Pavlovich Mendeleev.
+3744	1	James Faraday.
+3745	0	Ludwig von Kotzebue.
+3746	0	Pierre Éluard.
+3747	1	Bob Hewson.
+3748	0	Thomas Wallace.
+3749	1	Aung San.
+3750	1	Franz Georg Karl von Metternich.
+3751	1	Jean-Baptiste Isabey.
+3752	1	Arseny Tarkovsky.
+3753	1	John Drew Barrymore.
+3754	0	Maimon ben Joseph.
+3755	0	Fernand Yourcenar.
+3756	0	Peter Copley.
+3757	0	Thomas Moore.
+3758	1	John Sheeran.
+3759	0	Alexis I.
+3760	1	François du Plessis de Richelieu.
+3761	0	Thomas Chapman.
+3762	1	Wolfgang Joseph Pauli.
+3763	0	Jean-Baptiste Noël Pétain.
+3764	0	Edward Morgan Forster.
+3765	1	Giuseppe Marconi.
+3766	1	Clinton John Dawkins.
+3767	0	Todor.
+3768	0	Vasily Arkhipovich Rachmaninoff.
+3769	0	John Hund.
+3770	1	Constantijn Huygens.
+3771	1	Henry IV of France.
+3772	1	Charles Seeger.
+3773	1	Rance Howard.
+3774	0	William James.
+3775	1	Raymond Legrand.
+3776	0	Giovanni Battista Piazzetta.
+3777	0	Chiang Chao-chu.
+3778	1	Fraser Robinson III.
+3779	0	Jacob Liebmann Meyer.
+3780	0	Johann Georg Tieck.
+3781	0	Gérard-Louis de Nerval.
+3782	0	Xun Shou.
+3783	0	Robert Virchow.
+3784	0	Anders Högberg.
+3785	1	Thomas Cruise Mapother III.
+3786	0	Karl Schinkel.
+3787	1	John II of Aragon.
+3788	0	Gregory the Elder.
+3789	1	Charles Hitchcock Adams.
+3790	0	Ben Nicholson.
+3791	0	Origen.
+3792	0	Ivan Roerich.
+3793	0	Antoine Berthelot.
+3794	1	Julius Mathison Turing.
+3795	1	Sun Dacheng.
+3796	1	William Brace Fonda.
+3797	0	Elliot DeGeneres.
+3798	0	Leo Kerouac.
+3799	1	Donald Sutherland.
+3800	1	John Aniston.
+3801	0	Pietro Bembo.
+3802	1	Jens Amundsen.
+3803	0	William Robeson.
+3804	1	Robert Cromwell.
+3805	1	John Donne.
+3806	0	Leland Andrew Rogers.
+3807	1	Bill Burton.
+3808	0	Louis Bourget.
+3809	0	Jacopo da Ponte.
+3810	0	Sergei Rostropovich.
+3811	1	Frederick Attenborough.
+3812	0	Fritz von Trier.
+3813	0	Abdulfattah Jandali.
+3814	0	Arkadi Rotstein.
+3815	0	Johann Joseph Eichendorff.
+3816	0	Arthur Vaughan Williams.
+3817	0	Luigi Maria Capecelatro.
+3818	0	Jozsef Novak.
+3819	1	Xi Zhongxun.
+3820	0	Donatien Alphonse François de Sade.
+3821	0	Pieter Potter.
+3822	1	Michel du Motier.
+3823	0	Gérard Hollande.
+3824	0	Jean Baptiste Bernadotte.
+3825	0	Mansur.
+3826	0	Arthur Keller.
+3827	1	Jeremiah Bentham.
+3828	0	Arthur S. Newman.
+3829	0	Frank Loheac Ammoun.
+3830	0	Burt Bacharach.
+3831	1	Alfred Frankenthaler.
+3832	0	Andrei Mikhalkov.
+3833	0	Piero de' Medici.
+3834	1	Amram.
+3835	1	Willem van de Velde the Elder.
+3836	1	Paul Belmondo.
+3837	1	Zachary Macaulay.
+3838	1	Michele Benso.
+3839	1	Viktor Jansson.
+3840	1	Stanley Johnson.
+3841	0	Bjørnstjerne Martinus Bjørnson.
+3842	1	Franz Lehár.
+3843	0	Walter de Havilland.
+3844	0	Svante Gustaf Arrhenius.
+3845	1	Johann Adolf Schlegel.
+3846	0	Tadeusz Brzezinski.
+3847	1	James Maitland Balfour.
+3848	1	Daniel Cousteau.
+3849	0	Jean Fromentin.
+3850	0	Mykhailo Shevchenko.
+3851	0	Herbert Wertheim.
+3852	0	Alfred Bethe.
+3853	1	Yesugei.
+3854	1	Marcus Ulpius Traianus.
+3855	0	Johan Huizinga.
+3856	0	Giovanni Boito.
+3857	1	Cy Twombly.
+3858	1	Otto Plath.
+3859	0	Hussein al-Majid.
+3860	0	John Summerscale.
+3861	0	André Previn.
+3862	0	Charles XIV John.
+3863	1	Klaus Kinski.
+3864	1	Joseph P. Kennedy.
+3865	1	Charles, Duke of Orléans.
+3866	0	Louis XV of France.
+3867	0	Jean Michelet.
+3868	1	Edward Gibbon.
+3869	0	Donald Herring.
+3870	0	James Hamilton.
+3871	0	Friedrich Georg Büchner.
+3872	1	Philip III of Spain.
+3873	1	Walter Huston.
+3874	1	Lorenzo de' Medici.
+3875	1	Orazio Gentileschi.
+3876	0	Jan Forman.
+3877	0	Jacob Burckhardt.
+3878	1	Jesse Hoover.
+3879	0	Valentine Teilhard de Chardin.
+3880	0	Eduardo Chillida.
+3881	0	Jaroslav Hašek.
+3882	0	Jacopo Carucci.
+3883	0	Gaetano Alfonso Martino.
+3884	0	Jean-Antoine Lavoisier.
+3885	0	Robert Glynn Faithfull.
+3886	1	Caroline Bright.
+3887	0	Diana Spencer.
+3888	0	Diana Spencer.
+3889	0	Sara Delano.
+3890	0	Elizabeth Bowes-Lyon.
+3891	0	Elizabeth II.
+3892	0	Elizabeth Bowes-Lyon.
+3893	1	Princess Alice of Battenberg.
+3894	0	Sophie Rhys-Jones.
+3895	0	Elizabeth Bowes-Lyon.
+3896	0	Catherine Middleton.
+3897	0	Catherine Middleton.
+3898	0	Catherine Middleton.
+3899	1	Meghan Markle.
+3900	1	Meghan Markle.
+3901	0	Anne Rowling.
+3902	1	Maria Pypelinckx.
+3903	0	Madonna Fortin.
+3904	1	Maria Picasso y Lopez.
+3905	1	Cynthia Germanotta.
+3906	1	Neeltje Willemsdr.
+3907	1	Maria Ivanovna.
+3908	0	Maria van Dyck.
+3909	1	Katherine Jackson.
+3910	0	Mary Arden.
+3911	0	Barbara Holper.
+3912	0	Anna Cornelia Carbentus.
+3913	1	Barbara Siggers Franklin.
+3914	1	Pauline Koch.
+3915	1	Caterina.
+3916	0	Klara Polzl.
+3917	0	Catharina Elisabeth Textor.
+3918	0	Elizabeth Bowes-Lyon.
+3919	0	Mariya Tolstaya.
+3920	0	Andrea Swift.
+3921	1	Mary Anne MacLeod.
+3922	1	Guadalupe Rodriguez.
+3923	0	Letizia Ramolino.
+3924	0	Flora Tristan.
+3925	0	Rachel Manzano.
+3926	1	Tina Knowles.
+3927	1	Sophie Trébuchet.
+3928	1	Lynne Spears.
+3929	0	Ann Dunham.
+3930	1	Georgia Holt.
+3931	0	Mary.
+3932	1	Barbara.
+3933	0	Lucia.
+3934	0	Gladys Pearl Baker.
+3935	0	Anna Maria Pertl.
+3936	0	Johanna van Beethoven.
+3937	0	Mary Hudson.
+3938	1	Maria Elisabeth Lämmerhirt.
+3939	1	Susannah Darwin.
+3940	1	Anne Elisabeth Aubert.
+3941	1	Gracia de Lucientes.
+3942	1	Elizabeth Dickens.
+3943	0	Ekaterina Dzhugashvili.
+3944	0	Marie Marguerite Daumart.
+3945	1	Perictione.
+3946	0	Felipa Domènech Ferrés.
+3947	1	Julia Lennon.
+3948	0	Cacciaguida degli Elisei.
+3949	1	Julia Warhola.
+3950	1	Cynthia Ann.
+3951	0	Sharon Twain.
+3952	1	Cissy Houston.
+3953	0	Elizabeth Arnold Hopkins Poe.
+3954	1	Frances Jane Lutwidge.
+3955	1	Flora Call Disney.
+3956	0	Suzanne Leenhoff.
+3957	1	Marcheline Bertrand.
+3958	1	Frances Ford Seymour Brokaw.
+3959	1	Beatrice Stone.
+3960	0	Catherine Blake.
+3961	1	Katherine Jackson.
+3962	0	Maria Alexandrovna Blank.
+3963	1	Theodora Kroeber.
+3964	0	Isobel Hawking.
+3965	0	Agnes Zell.
+3966	1	Teresa Augello.
+3967	0	Nadezhda Ossipovna.
+3968	0	Wilhelmina Elisabeth Josephine Felsing.
+3969	1	Catharina Schmuck.
+3970	0	Avie Lee Owens.
+3971	0	Judy.
+3972	1	Mary Foley.
+3973	1	Anne Marie Andersdatter.
+3974	1	Anne Rowling.
+3975	0	Mary Patricia Mohin.
+3976	0	Herlind Jentzsch.
+3977	0	Nettie Cherrie.
+3978	0	Giuditta.
+3979	1	Maria.
+3980	0	Elizabeth Cocteau.
+3981	0	Maria Dostoyevskaya.
+3982	1	Judy Garland.
+3983	0	Rose Fitzgerald.
+3984	1	Aurelia.
+3985	0	Jane Francesca Elgee.
+3986	1	Marie Cheffer.
+3987	1	Jeanne Brochard.
+3988	1	Rosa Maltoni.
+3989	0	Janelle Fantauzzi.
+3990	0	Johanna Rosine Wagner.
+3991	0	Janis Winehouse.
+3992	0	Božena Vávrová.
+3993	0	Sara Viola Warmbrodt.
+3994	0	Henriette Pressburg.
+3995	0	Terentia.
+3996	1	Melanie Sloan.
+3997	0	Taryn.
+3998	0	Queen Saovabha Phongsri.
+3999	1	Mabel Suffield.
+4000	0	Hera.
+4001	0	Tekla Justyna Krzyżanowska.
+4002	1	Catherine Gordon.
+4003	0	Sophie Allotte de la Fuÿe.
+4004	1	Monica.
+4005	1	Anna Liszt.
+4006	0	Maria Gezelle.
+4007	0	Clara Miller.
+4008	1	Mary Wilkinson.
+4009	0	Irene Born.
+4010	0	Amalie Freud.
+4011	1	Martha Wayne.
+4012	1	Nelle Wilson Reagan.
+4013	1	Jane Lampton.
+4014	1	Julie Kafka.
+4015	0	Susan Colleen Hufstader.
+4016	1	Marie-Elisabeth von Humboldt.
+4017	0	Shizue Mishima.
+4018	0	Antje Hals.
+4019	1	Hannah Ayscough.
+4020	0	Queen Elizabeth II.
+4021	0	Anne-Charlotte Lisette de Bernard.
+4022	0	Anne-Marie Mucchielli.
+4023	0	Ulrika Engquist.
+4024	1	Judith Ann Hawkins.
+4025	1	Elisabeth Dorothea Schiller.
+4026	1	Dorothea.
+4027	1	Hannah Chaplin.
+4028	0	Kate.
+4029	1	Mary Ball.
+4030	1	Laura Cathrine Munch.
+4031	1	Putlibai.
+4032	1	Christina Brodersonia.
+4033	1	Tish Cyrus.
+4034	0	Lucinda Elizabeth Gurly.
+4035	0	Aurore Dupin.
+4036	0	Adèle Tapié de Céleyran.
+4037	0	Patricia Adams.
+4038	1	Martha Kent.
+4039	0	Mary Reynolds.
+4040	0	Julia Arnold.
+4041	0	Leonor Acevedo Suárez.
+4042	1	Jerónima Velázquez.
+4043	0	Marie-Louise David.
+4044	0	Cassandra Leigh.
+4045	1	Giulia Ammannati.
+4046	0	Catherine Eugenia Finnegan.
+4047	1	Sarah Susan Phillips.
+4048	0	Charlotte Esther Oldham.
+4049	0	Anne Scott.
+4050	0	Sally Winslet.
+4051	0	Anne Coghlan.
+4052	1	Nosekeni Fanny.
+4053	1	Leonor de Cortinas.
+4054	1	Isoko Ono.
+4055	0	Alexandra Prokofyevna.
+4056	0	Lucretia.
+4057	0	Patricia.
+4058	1	Anesa Lipa.
+4059	0	Louise Harrison.
+4060	0	Marie-Louise Labouret.
+4061	1	Nancy Hanks.
+4062	0	Margaret Isabella Stevenson.
+4063	0	Domenica.
+4064	0	Aurelia Jadrny.
+4065	0	Edelweiss Cruz.
+4066	0	Sheila Farebrother.
+4067	1	Gladys Presley.
+4068	1	Alice Macdonald.
+4069	0	Nellie Ruth Pillsbury.
+4070	1	Marsha Klonitsky.
+4071	1	Elizabeth of York.
+4072	0	Galina Loginova.
+4073	1	Varvara Petrovna Turgeneva.
+4074	1	Dolly Sinatra.
+4075	0	Wilhelmine Mencken.
+4076	1	Euphemia McLean.
+4077	1	Grace Hall.
+4078	0	Mary Singer.
+4079	1	Abiah Folger.
+4080	1	Émilie Aubert.
+4081	0	Abigail Swift.
+4082	0	Eletta Canigiani.
+4083	0	Julia Prinsep Jackson.
+4084	0	Florence Hamilton.
+4085	0	Yevgenia Morozova.
+4086	1	Anne Gibbons.
+4087	1	Georgia.
+4088	1	Anna Dvořáková.
+4089	0	Carol Newcomb.
+4090	1	Lea Mendelssohn.
+4091	1	Dorothy Howell.
+4092	1	Volga Hayworth.
+4093	1	Maria Branwell.
+4094	0	Renee Deneuve.
+4095	0	Ida Elizabeth Stover.
+4096	1	Dora Llosa Ureta.
+4097	0	Kathleen Alexandrina Eva Matilda.
+4098	1	Jane Birkin.
+4099	1	Moyna Macgill.
+4100	1	Jane Randolph.
+4101	0	Maria Gogol.
+4102	0	Pamela Bryant.
+4103	0	Marie de Saint-Exupéry.
+4104	1	Mary Wollstonecraft.
+4105	1	Judy Campbell.
+4106	1	Romilda Villani.
+4107	0	Sangwan Talapat.
+4108	0	Marie Gundert.
+4109	0	Vicenta Lorca Romero.
+4110	0	Jane More.
+4111	0	Ida Mabel Blair.
+4112	0	Tina Simpson.
+4113	0	Maria Theresa of Spain.
+4114	1	Yan Zhengzai.
+4115	1	Jeanne Maillot.
+4116	1	Jennie Resnick.
+4117	1	Amanda Grayson.
+4118	1	Marguerite Brucker.
+4119	1	Betty Heine.
+4120	0	Elena Nabokova.
+4121	1	Maria Magdalena Louisa Fromm.
+4122	0	Anna Matilda McNeill.
+4123	1	Mattie Shaw.
+4124	1	Martha Bulloch.
+4125	1	Caroline Aupick.
+4126	0	Hannah de Spinoza.
+4127	0	Ida Louise.
+4128	0	Maria.
+4129	0	Virginia Kelley.
+4130	0	Juliette Rondeaux.
+4131	1	Sarah Neal.
+4132	0	Cecilia.
+4133	0	Maria.
+4134	0	Susan Mary Pollexfen.
+4135	0	Anna van Kessel.
+4136	0	Sara Ann Delano.
+4137	0	Gaea.
+4138	1	Maria Branwell.
+4139	1	Ella van Heemstra.
+4140	0	Margaret Cox.
+4141	1	Anna Klimt.
+4142	0	Bartolomea de' Nelli.
+4143	0	Joanna of Castile.
+4144	0	Johanna Christiane Nissen.
+4145	0	Maria Dolores dos Santos Aveiro.
+4146	1	Alberta Williams King.
+4147	1	Marichen Altenburg.
+4148	0	Ellen Adler.
+4149	0	Barbara Pierce.
+4150	0	Edith Gabriel.
+4151	1	Janet Adams.
+4152	0	Barbara Watzenrode.
+4153	1	Jenny Popper.
+4154	1	Dorothy Walker Bush.
+4155	0	Lorna.
+4156	0	Betty Lou Denning.
+4157	0	Mary Gainsborough.
+4158	1	Karin Bergman.
+4159	0	Anna Bronshtein.
+4160	1	Victoria.
+4161	1	Deloris Jordan.
+4162	1	Beatrice Ives.
+4163	1	Temperance Williams.
+4164	0	Domitia Lucilla.
+4165	0	Thérèse Tanguay-Dion.
+4166	1	Bettine Moore.
+4167	1	Anne MacKenzie.
+4168	1	Alison Owen.
+4169	0	Nena Thurman.
+4170	1	Olympias.
+4171	1	Suzanne Valadon.
+4172	1	Frances Polidori.
+4173	0	Marie Louise Bianchetti.
+4174	0	Flora Wellman.
+4175	0	Anna Wecklein.
+4176	0	Maria Lagerlöf.
+4177	1	Martha Thompson.
+4178	1	Blythe Danner.
+4179	0	Elisabeth Christine of Brunswick-Wolfenbüttel
+4180	0	Eve.
+4181	0	Lucia Arginia.
+4182	0	Christiana Evans.
+4183	0	Sarah Jeffrey.
+4184	0	Elizabeth Bowes-Lyon.
+4185	1	Susanna Fontanarossa.
+4186	0	Julie Bernard.
+4187	1	Zilpah Wadsworth.
+4188	1	Janet Marylyn Frager.
+4189	0	Marie-Charlotte de Lamartine.
+4190	0	Annetta Giovanna Maillard.
+4191	1	Phyllida Law.
+4192	0	Carrie Cash.
+4193	1	Lee-Lee Chan.
+4194	1	Odile Monod.
+4195	0	Fanny Kemble.
+4196	0	Taisiya Solzhenitsyna.
+4197	1	Annetta Giacometti.
+4198	1	Pica.
+4199	0	Isabelle Bonheur.
+4200	0	Aleth.
+4201	0	Laurie McLaurin.
+4202	0	Klara Polgár.
+4203	1	Paula Voit.
+4204	1	Bhimabai.
+4205	0	Virgie Abloh.
+4206	0	Ruthie.
+4207	0	Ethel Gumm.
+4208	1	Maria Charlotta Sibelius.
+4209	1	Camilla Calicchio.
+4210	1	Anna Johnson.
+4211	0	Lillian Greene.
+4212	1	Johanna Schopenhauer.
+4213	1	Giulia Beccaria.
+4214	1	Alice.
+4215	1	Janet Yeoh.
+4216	0	Lillian Carter.
+4217	0	Adele Schweitzer.
+4218	0	Anna von Sacher-Masoch.
+4219	1	Wen Qimei.
+4220	0	Rosina Bulwer-Lytton.
+4221	0	Maria Repina.
+4222	0	Ruth Wood.
+4223	1	Antoinette Begon.
+4224	0	Cleobule.
+4225	0	Alexandra of Denmark.
+4226	0	Klara Polgar.
+4227	0	Nancy Sinatra.
+4228	0	Evelyn "Brandy" Almond.
+4229	0	Alexandra Feodorovna.
+4230	1	Dorothy Sanders.
+4231	0	Marie Mérimée.
+4232	0	Beatrice Roberts.
+4233	1	Lina Ruz González.
+4234	1	Ida Zweig.
+4235	0	Catherine de Bedée.
+4236	0	Marie Villeneuve.
+4237	1	Lucille Feynman.
+4238	0	Dorothea Benze.
+4239	1	Mary Maxwell Gates.
+4240	0	Patricia Carey.
+4241	0	Elizabeth Pilfold.
+4242	1	Fanny Schneider.
+4243	0	Ann Constable.
+4244	1	Rose Bruskina.
+4245	1	Pattie Mallette.
+4246	1	Mandy Teefey.
+4247	0	Leopoldine Maria Josefa Kalmus.
+4248	1	Anne Wellesley.
+4249	0	Emma Millais.
+4250	1	Nancy Elliott.
+4251	0	Natalie Weinstein-Bacal.
+4252	1	Emilie Preiswerk.
+4253	0	Sophie of Bavaria.
+4254	0	Princess Sophie of Anhalt-Zerbst.
+4255	0	Ilona von Kármán.
+4256	1	Janet Woodrow.
+4257	1	Barbara Mickiewicz.
+4258	0	Rosa Basoalto.
+4259	1	Cynthia Dunbar.
+4260	0	Alcmene.
+4261	1	Virginia Admiral.
+4262	1	Donda West.
+4263	0	Katherine Cassatt.
+4264	0	Yvonne Chirac.
+4265	0	Maria Melville.
+4266	0	Francis Mary O'Keeffe.
+4267	0	Sarah Jones.
+4268	0	Armande Béjart.
+4269	1	Katharina Kepler.
+4270	0	Genovefa Weber.
+4271	1	Celia de la Serna.
+4272	1	Virginia King.
+4273	1	Marcella.
+4274	0	Louise Charlotte.
+4275	1	Malena Ernman.
+4276	0	Aripina.
+4277	1	Josephine.
+4278	0	Sophia Elizabeth Macdonald.
+4279	0	Monica Braithwaite.
+4280	1	Ann Astaire.
+4281	1	Constance Rosalie Bicknell.
+4282	0	Elizabeth Clarke Manning.
+4283	1	Elizabeth Inglis.
+4284	1	Afeni Shakur.
+4285	1	Rozalia Zamenhof.
+4286	0	Irmelin Indenbirken.
+4287	0	Isabel Curle.
+4288	1	Elsie Starkey.
+4289	0	June Collins.
+4290	1	Marie Herrmann.
+4291	1	Linda Grace Hoyer.
+4292	0	Edmée Morisot.
+4293	1	Sofie Magdalene Hesselberg.
+4294	1	Augusta Barnett.
+4295	1	Edith Frank.
+4296	0	Augusta of Saxe-Gotha.
+4297	0	Marie Angélique d'Alembert.
+4298	0	Maria Huxley.
+4299	1	Ruth Haskins.
+4300	0	Catherine Harrigan.
+4301	0	Sarah Irving.
+4302	0	Sophie Kirschner.
+4303	1	Isabel Weston.
+4304	0	Eva Scialfa.
+4305	0	Barbara Hund.
+4306	1	Helga Meyer.
+4307	0	Jeanne Weil.
+4308	0	Yvonne Corme.
+4309	0	Aidie Sumner.
+4310	0	Elizabeth of York.
+4311	0	Martha Schäfer.
+4312	0	Margaret Kelly.
+4313	0	Marjorie Mae Mclntire.
+4314	1	Roxana Foote.
+4315	1	Agnes Copton.
+4316	1	Olive Hamilton.
+4317	1	Maria Theresa.
+4318	1	Mary, Queen of Scots.
+4319	1	Aminah.
+4320	0	Ann Fricker.
+4321	0	Edwina Dakin Williams.
+4322	0	Marie Mucha.
+4323	0	Elizabeth.
+4324	0	Mary of Teck.
+4325	1	Helena.
+4326	1	Diki Tsering.
+4327	1	Terezie Masaryková.
+4328	0	María del Pilar Bahamonde y Pardo de And
+4329	0	Aimée Delsarte.
+4330	0	Mary van der Neumann.
+4331	1	Henrietta Grace Smyth.
+4332	0	Emily Locke.
+4333	0	Anne Isabella Thackeray.
+4334	1	Elizabeth Fytche.
+4335	0	Tzila Segal.
+4336	0	Kathleen Kerr.
+4337	0	Malka Schutz.
+4338	0	Katharine Houghton.
+4339	0	Amalia Graves.
+4340	1	Katherine Falconer.
+4341	0	Mary Ann West.
+4342	1	Barbara Reuter.
+4343	1	Catherine Scorsese.
+4344	1	Adelaide Antici.
+4345	0	Pauline Lauder.
+4346	0	Margaret Cale.
+4347	1	Maye Musk.
+4348	0	Adelaide Nansen.
+4349	1	Jane Etta.
+4350	0	Betty Sue Palmer.
+4351	1	Phaenarete.
+4352	1	Hannah Milhous.
+4353	1	Margaret Kathleen McCann.
+4354	1	Sara.
+4355	0	Ruta Rozentaliene.
+4356	0	Helene Fallenstein.
+4357	0	Lynn Harless.
+4358	0	Theodora.
+4359	1	Daria Nicolodi.
+4360	0	Geneviève de Gaulle.
+4361	0	Domenica.
+4362	0	Marie Hervé.
+4363	0	Sheree Whitfield.
+4364	0	Louise Colet.
+4365	1	Marie Ravel.
+4366	0	Hanna Jonsson.
+4367	0	Vera Sahatciu.
+4368	1	Myfanwy Edwards.
+4369	0	Maria Makropoulou.
+4370	0	Anna Wright.
+4371	1	Jean Hermione Johnstone.
+4372	0	Maria Feodorovna.
+4373	0	Julia Daudet.
+4374	0	Debbie Mathers.
+4375	1	Bula.
+4376	1	Edith Rhoda.
+4377	0	Alma Welz.
+4378	1	Liselotte Eder.
+4379	0	Marie Catherine Rimbaud.
+4380	0	Klavdia Vasilyevna.
+4381	0	Juana of Austria.
+4382	0	Abigail May.
+4383	0	Dagny Blixen.
+4384	1	Rosa Bossi.
+4385	1	Italia Coppola.
+4386	0	Grace Lee.
+4387	0	Mary Lewis.
+4388	1	Digna Baltus.
+4389	1	Cécile Sauvage.
+4390	1	Martha Ellen Young Truman.
+4391	0	Elisabeth Kohl.
+4392	0	Eha Ehlvest.
+4393	0	Johanna Zorn.
+4394	1	Emilie Fontane.
+4395	1	Anthusa.
+4396	0	Margaretha van der Corput.
+4397	0	Ekaterina Pavlovna Dashkova.
+4398	0	Marie de Guise.
+4399	1	Mary of Teck.
+4400	1	Maria Witkiewicz.
+4401	0	Anna Dürrenmatt.
+4402	0	Henrietta Morse.
+4403	0	Johanna Henriette Caroline Friedrich.
+4404	0	Marina Sáenz de Licona.
+4405	0	Catherine II of Russia.
+4406	0	Eleanor of England.
+4407	1	Emmelia.
+4408	0	Nora Epton.
+4409	0	Yoko Kishi.
+4410	0	Henrietta Benson.
+4411	0	Marguerite Aragon.
+4412	1	Edith Mary Snell.
+4413	0	Hazel Corscadden.
+4414	1	Elizabeth Lloyd.
+4415	0	Barbara Parker.
+4416	0	Klara Polgar.
+4417	0	Anna Hedin.
+4418	0	Lena Lipkin.
+4419	1	Violet.
+4420	1	Agnes Broun.
+4421	0	Anna Spier.
+4422	1	Françoise Noguès.
+4423	0	Sophie Lemaire.
+4424	0	Sheila Penrose.
+4425	1	Aisha Ben Niran.
+4426	0	Nadezhda Purgold.
+4427	0	Caroline of Brunswick.
+4428	0	Eva Melchior.
+4429	1	Maggie Baird.
+4430	0	Marie-Thérèse Guizot.
+4431	1	Jer Bulsara.
+4432	1	Belle Simon.
+4433	0	Caroline Wolcott Fuller.
+4434	0	Zubeyde Hanım.
+4435	1	Roberta McCain.
+4436	1	Susanna Boylston.
+4437	1	Ann Cookson.
+4438	0	Beatriz de la Cueva.
+4439	0	Margarete Kauffmann.
+4440	0	Elise Stockhausen.
+4441	1	Jackie Stallone.
+4442	0	Isabelle Romee.
+4443	0	Victoria Annan.
+4444	0	Maria Leighton.
+4445	1	Mary Graham.
+4446	1	Lucille Hendrix.
+4447	1	Paula Stern.
+4448	1	Edith Pope.
+4449	0	Lenore LaFount.
+4450	1	Cedella Booker.
+4451	0	Chrysippus.
+4452	0	Anne.
+4453	1	Ata Johnson.
+4454	0	Gesine Grieg.
+4455	0	Rose Fitzgerald.
+4456	0	Johanna Strauss.
+4457	0	Yvette Picard.
+4458	0	Erasmus.
+4459	0	Mollie McQuillan.
+4460	1	Vernita Lee.
+4461	1	Andrée Mallah.
+4462	0	Grace Cook.
+4463	0	Jane Roos.
+4464	1	Marutha.
+4465	0	Maria Church.
+4466	0	Jacqueline Dombasle.
+4467	1	Tippi Hedren.
+4468	1	Florence Ada Keynes.
+4469	0	Marie Scheffer.
+4470	0	Odessa Clay.
+4471	1	Emily Norcross.
+4472	0	Regina Maria Sivori.
+4473	0	Jo Helene Palmer.
+4474	0	Hannah Rie.
+4475	1	Margaret Aitken.
+4476	1	Sara Meltzer.
+4477	0	Princess Victoria of Saxe-Coburg-Saalfeld
+4478	0	Marie Henriette of Austria.
+4479	0	Kang Pan-sok.
+4480	0	Marie Rose.
+4481	0	Rosa Pasternak.
+4482	0	Yevgenia Lermontova.
+4483	1	Mary Baldwin.
+4484	0	Marie-Anne Gros.
+4485	0	Caroline Stulting.
+4486	1	Suzanne Curchod.
+4487	1	Mary Lee Woods.
+4488	0	Anne-Marie Binoche.
+4489	0	Louise de Rossignol.
+4490	0	Ingrid Roos.
+4491	0	Ida Beaton.
+4492	0	Marianne Freud.
+4493	0	Alexandra Sollogub.
+4494	0	Anna Werfel.
+4495	0	Patricia Ann Garner.
+4496	0	Inga.
+4497	1	Johanna.
+4498	1	Emma Augusta Adjani.
+4499	0	Hannelore Schmidt.
+4500	1	Elizabeth Dixon.
+4501	0	Lilian Foster.
+4502	0	Frances Pinter.
+4503	0	Hiraben Modi.
+4504	0	Brigitte Carducci.
+4505	1	Elvira.
+4506	1	Abigail Adams.
+4507	0	Dorothy Gardner Ford.
+4508	0	Viola Armstrong.
+4509	1	Helene Mannerheim.
+4510	0	Princess Maria de las Mercedes of Bourbon-Two Sicilies.
+4511	1	Zanetta Farussi.
+4512	0	Inger Olsdatter.
+4513	0	Dorothy Pennebaker.
+4514	0	Zlata Landau.
+4515	0	Mary Attenborough.
+4516	1	Marianne von Weizsäcker.
+4517	0	Joan Chandos Baez.
+4518	0	June Michelle Cage.
+4519	1	Jeanne Rabine.
+4520	0	Louise Rostand.
+4521	1	Frances Shand Kydd.
+4522	1	Rebekah Baines Johnson.
+4523	0	Lavinia.
+4524	0	Marguerite Marie.
+4525	1	Sarah Feig.
+4526	1	Judy Loe.
+4527	0	Maria Madalena Pinheiro.
+4528	0	Céline Roos.
+4529	0	Helen Potter.
+4530	0	Margaret Gardner.
+4531	0	Nelly Hobsbawm.
+4532	0	Henrietta Maria of France.
+4533	0	Beatrice of Burgundy.
+4534	0	Marsha.
+4535	1	Kathy Hilton.
+4536	1	Pepita.
+4537	0	Đuka Mandić.
+4538	0	Agatha Lee.
+4539	0	Frances Crawford.
+4540	0	Mary Cox.
+4541	0	Catherine de Dampierre.
+4542	0	Judith.
+4543	1	Varvara Muravyova.
+4544	0	Lucienne.
+4545	1	Plinia.
+4546	0	Catherine de' Medici.
+4547	1	Eva-Maria Hagen.
+4548	0	Vannozza Cattanei.
+4549	0	Nina Gore.
+4550	0	Marie Roos.
+4551	0	Margaret Penrose.
+4552	0	Isabelle Moodie.
+4553	0	Johanna Maria Dorothea.
+4554	0	Marie von Humboldt.
+4555	0	Alcibiades.
+4556	0	Marie-Louise Desmoulins.
+4557	1	Shyamala Gopalan.
+4558	0	Olive le Carré.
+4559	0	Emilie Ostwald.
+4560	0	Zdenka Janáčková.
+4561	0	Ulrike von Kleist.
+4562	0	Josefa Gainsbourg.
+4563	1	Hedwig.
+4564	0	Marie Leszczyńska.
+4565	1	Margaret Douglas.
+4566	0	Erzebet.
+4567	0	Rymma Zelenska.
+4568	0	Nellie Wooten.
+4569	0	Jeanne Louise Adèle de Broglie.
+4570	0	Anna Andreyevna Gorenko.
+4571	0	Elizabeth Schurff.
+4572	0	Dorothy Joplin.
+4573	1	Elisabeth Christine of Brunswick-Wolfenbüttel
+4574	1	Victoria of Baden.
+4575	1	Princess Alice of Battenberg.
+4576	1	Henrietta Maria of France.
+4577	0	Anna Garbo.
+4578	0	Sarah Fielding.
+4579	1	Patricia Taylor.
+4580	1	Vigilantia.
+4581	1	Franziska Tiefenbrunn.
+4582	0	Dorothy Noel.
+4583	1	Oracene Price.
+4584	0	Judy Moore.
+4585	0	Christine Johnson.
+4586	1	Anna Heyder.
+4587	0	Johanna von Kotzebue.
+4588	0	Fanny Wallace.
+4589	1	June Frances Nicholson.
+4590	1	Margaret Hastwell.
+4591	1	Jaid Barrymore.
+4592	0	Marguerite Antoinette Lebrun.
+4593	1	Khin Kyi.
+4594	0	Maria Beatrix von und zu Frankenstein.
+4595	1	Mary Singleton.
+4596	0	Maria Ivanovna.
+4597	0	Anne Moore.
+4598	1	Natalya Naryshkina.
+4599	0	Bertha Pauli.
+4600	0	Jeanne Henriette Alice Auclert.
+4601	0	Sarah Lawrence.
+4602	1	Annie Jameson.
+4603	1	Jean Mary Vyvyan.
+4604	0	Alice Clara Lucy Hooper.
+4605	0	Louise de La Fayette.
+4606	1	Lyubov Petrovna Butakova.
+4607	0	Louise of Lorraine.
+4608	0	Amalie Meyer.
+4609	0	Isabel Hund.
+4610	1	Jean Speegle Howard.
+4611	0	Marian Robinson.
+4612	1	Wang Caiyu.
+4613	1	Suzanna van Baerle.
+4614	1	Constance de Clyver.
+4615	1	Mary Lee Pfeiffer.
+4616	0	Mary Jane James.
+4617	0	Jemima Newman.
+4618	0	Juana Enriquez de Córdoba.
+4619	1	Betty DeGeneres.
+4620	1	Nonna.
+4621	1	Lula Mae Hardaway.
+4622	0	Sarah.
+4623	0	Yelizaveta Roerich.
+4624	0	Ethel Sara Turing.
+4625	0	Elma Herberta Jarvis.
+4626	0	Madame Yat-sen.
+4627	0	Gabrielle Kerouac.
+4628	1	Shirley Douglas.
+4629	1	Maria Louisa Bustill.
+4630	1	Nancy Dow.
+4631	0	Margaretha Metsys.
+4632	0	Lela Rogers.
+4633	1	Elizabeth Steward.
+4634	1	Elizabeth Heywood.
+4635	0	Jean Burton.
+4636	1	Amita Sen.
+4637	0	Johanna von Eichendorff.
+4638	0	Clara Jobs.
+4639	0	Margaret Williams.
+4640	0	Mary Attenborough.
+4641	0	Maria Caterina Brignole.
+4642	0	Janka.
+4643	1	Qi Xin.
+4644	1	Nicole Tribert.
+4645	0	Désirée Clary.
+4646	0	Marie Louise de La Rivière.
+4647	0	Kate Adams.
+4648	0	Alicia Bentham.
+4649	0	Marie-Eleonore de Maille.
+4650	1	Jacqueline Goddet.
+4651	0	Nada Ammoun.
+4652	0	Theresa "Terry" Newman.
+4653	0	Irma Sophie Petit.
+4654	1	Jochebed.
+4655	1	Lucrezia Tornabuoni.
+4656	0	Lillian Fontaine.
+4657	0	Natalya Konstantinovna Mikhalkova.
+4658	1	Signe Hammarsten-Jansson.
+4659	1	Charlotte Johnson Wahl.
+4660	0	Adelaide Falletti di Barolo.
+4661	0	Hannah.
+4662	1	Carolina Christina Thunberg.
+4663	0	Ingeborg Daae.
+4664	0	Marie de Vigny.
+4665	0	Luise Schliemann.
+4666	0	Kateryna Shevchenko.
+4667	0	Lady Blanche Balfour.
+4668	1	Elizabeth Cousteau.
+4669	0	Vera Palmer.
+4670	1	Hoelun.
+4671	0	Monica Braithwaite.
+4672	0	Aurelia Schober Plath.
+4673	0	Susan Summerscale.
+4674	0	Maria Caterina de Liguori.
+4675	0	Erna Goren.
+4676	0	Hedwig of Holstein-Gottorp.
+4677	0	Charlotte of Savoy.
+4678	0	Rose Fitzgerald.
+4679	0	Marie-Josèphe of Saxony.
+4680	1	Judith Porten.
+4681	0	Rachel Faucette.
+4682	0	Pauline Herring.
+4683	0	Christine Büchner.
+4684	0	Maria Anna of Austria.
+4685	0	Vannozza Cattanei.
+4686	0	Eva Eira.
+4687	0	Marie Burckhardt.
+4688	1	Rhea Gore.
+4689	1	Hulda Randall Minthorn.
+4690	0	Angela Barletta.
+4691	0	Marie-Eulalie Pernety.
+4692	0	Prudenza.
+4693	0	Maria Fahl-Vikander.
+4694	0	María de la Concepción Palacios y Blanco.
+4695	1	Maria Piłsudska.
+4696	0	Tatyana Dembo.
+4697	0	Sarah.
+4698	0	Mary.
+4699	1	Eleanor Deane.
+4700	0	Hannah Attlee.
+4701	0	Emma Thompson.
+4702	1	Roxie Roker.
+4703	0	Ella Quinlan O'Neill.
+4704	0	Lady Jane Russell.
+4705	0	Marie-Adélaïde Besnard.
+4706	1	Elizabeth Snowden.
+4707	0	Maria Sofia Topelius.
+4708	0	Empress Xiang.
+4709	0	Mary Wright.
+4710	0	May Parker.
+4711	0	Atetta Owen.
+4712	0	Maria Cervini.
+4713	0	Sofia of Greece and Denmark.
+4714	0	Princess Thyra of Denmark.
+4715	0	Elizabeth Bowes-Lyon.
+4716	1	Catherine Suckling.
+4717	1	Nancy Priddy.
+4718	0	Aline Paulette Renoir.
+4719	0	Luchino Visconti.
+4720	0	Edith Maude.
+4721	0	Lillian Osbourne.
+4722	0	Maria Berdyaev.
+4723	0	Maria Theresa.
+4724	0	Trajan.
+4725	0	Victoria Eugenie of Battenberg.
+4726	0	Theosebia.
+4727	1	Anna Ilse Moritzen.
+4728	0	Isabelle Gall.
+4729	0	Elizabeth Darwin.
+4730	0	Harriet Collins.
+4731	0	Amalie von Wendt.
+4732	0	Carrie Mercer Langston Hughes.
+4733	0	Anna Wharton.
+4734	0	Mary Crane.
+4735	1	Louise of Savoy.
+4736	0	Adelaide of Austria.
+4737	0	Mary II of England.
+4738	1	Elvera Sanchez.
+4739	1	Muriel Beaumont.
+4740	0	Emmy von Quistorp.
+4741	0	Anne Prinsep.
+4742	0	Swarup Rani Thussu.
+4743	0	Hanna Larsson.
+4744	0	Elizabeth.
+4745	0	Mary.
+4746	0	Mary Arnold.
+4747	1	Giuseppina.
+4748	0	Agnes Ciceley Guinness.
+4749	0	Mary Sullivan.
+4750	0	Maria Alexandrovna.
+4751	0	Margaret of Burgundy.
+4752	0	Maria of Burgundy.
+4753	1	Madeleine de la Tour d'Auvergne.
+4754	1	Eleanor Coppola.
+4755	0	Anne Le Fèvre d'Ormesson.
+4756	1	Margaret Hill.
+4757	0	Nelly Conway Madison.
+4758	1	Catherine.
+4759	0	Grace Davy.
+4760	0	Fanny Hunt.
+4761	0	Marie-Madeleine Comte Xavier.
+4762	0	Mary Evaline Zollicoffer.
+4763	0	Elizabeth Ruth Jackson.
+4764	0	Vannozza Cattanei.
+4765	0	Mildred Atkinson.
+4766	0	Jeanette Samson.
+4767	0	Marie de L'Ecuy.
+4768	0	Ingrid Becker.
+4769	0	Anne Hyde.
+4770	0	Gloria Estefan.
+4771	0	Petronia.
+4772	1	Lynette Federer.
+4773	0	Marie Curie.
+4774	1	Sybil Frances Grey.
+4775	0	Anne Bailey.
+4776	1	Ella Doveton.
+4777	1	Christine Anne Boldt.
+4778	0	Mary Elizabeth Hassam.
+4779	0	Glycera.
+4780	0	Anna Glinka.
+4781	0	Marguerite Goscinny.
+4782	0	Anna Maria Chodowiecki.
+4783	0	Sadako Kotohito.
+4784	0	Anne-Marie Cour.
+4785	0	Alia Ghanem.
+4786	0	Hilary Amis.
+4787	0	Cecilia Tiepolo.
+4788	0	Marianne Schumann.
+4789	0	Anna Timofeyevna Gagarina.
+4790	0	Mary Bryce.
+4791	0	Maud Firth.
+4792	1	Mary.
+4793	0	Mary of Modena.
+4794	0	Diana Dill.
+4795	1	Maria Branwell.
+4796	1	Bessie Rayner Parkes.
+4797	1	Eleanor Foster.
+4798	0	Maria de Aragon.
+4799	0	Henrietta Anne Maitland.
+4800	0	Maria Hooker.
+4801	1	Elizabeth.
+4802	1	Mary Brown.
+4803	0	Vanne Goodall.
+4804	0	Maria Josepha of Bavaria.
+4805	0	Sirkka-Liisa Lahtela.
+4806	1	Pilar Bardem.
+4807	0	Dina Lohan.
+4808	0	Catherine Shorter.
+4809	1	Gloria Carter.
+4810	0	Eliza Grace Symonds.
+4811	1	Hannah Simpson.
+4812	1	Mary Grayson.
+4813	0	Emily Charlotte Lubbock.
+4814	0	Gudrun Schiffer.
+4815	1	Kate Terry.
+4816	0	Milada Kundera.
+4817	0	Hedwig Eva Maria Kiesler.
+4818	0	Jiang Lan.
+4819	0	Cecily Hooke.
+4820	0	Eileen Mary Burns.
+4821	0	Susan Hannah.
+4822	1	Martha Stoppard.
+4823	1	Yvonne Kidjo.
+4824	0	Oceanus.
+4825	0	Empress Xiaoyichun.
+4826	1	Hippolyta.
+4827	0	Elizabeth Linley.
+4828	0	Minna Wedekind.
+4829	0	Agnes Almquist.
+4830	0	Gertrud Hund.
+4831	0	Rosa.
+4832	0	Catherine Maria Ward.
+4833	1	Lyubov.
+4834	0	Mary.
+4835	0	Johanne Jensen.
+4836	1	Elizabeth Stuart.
+4837	0	Mária László.
+4838	1	Keiko Fuji.
+4839	0	Andriette Nobel.
+4840	0	Giovanna.
+4841	0	Marie de' Medici.
+4842	0	Marie Gallé.
+4843	1	Kate Porter.
+4844	0	Marie-Adélaïde d'Indy.
+4845	0	Anna Duncan.
+4846	0	Anna Maria Busoni.
+4847	0	Duchess Sophie of Bavaria.
+4848	0	Camilla Combs.
+4849	1	Janet Leigh.
+4850	1	Maud Humphrey.
+4851	0	Anna Mechnikov.
+4852	0	Anna Maria von Sandrart.
+4853	1	Evangeline Lodge Land.
+4854	0	Anna von Harnack.
+4855	1	Maria Margareta.
+4856	1	Ledora May Hubbard.
+4857	0	Yelena Bonner.
+4858	0	Elise von Karajan.
+4859	1	Myra Keaton.
+4860	1	Kamala.
+4861	0	Elizabeth Butler.
+4862	0	Irene Rendell.
+4863	0	Mary Pinkney Hardy.
+4864	0	Giuseppa.
+4865	0	Sarah Milne.
+4866	0	Anna Edelfelt.
+4867	0	Marguerite Kober.
+4868	0	Eleanor of Portugal.
+4869	0	Maria of Portugal.
+4870	0	Xiaoduan.
+4871	0	Blanche Erber.
+4872	1	Louisa Durrell.
+4873	0	Yvonne Kerneis.
+4874	0	Jane Brady.
+4875	0	Karen Holberg.
+4876	0	Lady Jane Swinburne.
+4877	1	Korean.
+4878	1	French.
+4879	1	Russian.
+4880	1	French.
+4881	0	English.
+4882	1	Greek.
+4883	1	English.
+4884	1	Dutch.
+4885	1	Dutch.
+4886	1	French.
+4887	1	Russian.
+4888	1	French.
+4889	1	French.
+4890	1	French.
+4891	1	French.
+4892	1	French.
+4893	1	French.
+4894	1	French.
+4895	1	French.
+4896	1	French.
+4897	1	French.
+4898	1	Dutch.
+4899	1	French.
+4900	1	Spanish.
+4901	1	French.
+4902	1	Dutch.
+4903	1	Russian.
+4904	1	French.
+4905	1	French.
+4906	1	French.
+4907	1	French.
+4908	1	French.
+4909	1	French.
+4910	1	Dutch.
+4911	1	French.
+4912	1	French.
+4913	1	French.
+4914	1	French.
+4915	1	French.
+4916	1	Spanish.
+4917	1	Russian.
+4918	1	Russian.
+4919	1	Russian.
+4920	1	French.
+4921	1	French.
+4922	1	Romanian.
+4923	1	Dutch.
+4924	0	Afrikaans.
+4925	1	French.
+4926	1	French.
+4927	1	Dutch.
+4928	1	French.
+4929	1	French.
+4930	1	French.
+4931	1	Tamil.
+4932	1	Russian.
+4933	1	French.
+4934	1	French.
+4935	1	French.
+4936	1	Greek.
+4937	1	French.
+4938	1	French.
+4939	1	Chinese.
+4940	1	Dutch.
+4941	1	French.
+4942	1	Russian.
+4943	1	French.
+4944	1	French.
+4945	1	French.
+4946	1	Italian.
+4947	1	English.
+4948	1	English.
+4949	1	French.
+4950	1	French.
+4951	1	French.
+4952	1	French.
+4953	1	French.
+4954	1	French.
+4955	1	French.
+4956	1	French.
+4957	1	French.
+4958	1	Russian.
+4959	1	Spanish.
+4960	1	Dutch.
+4961	1	English.
+4962	1	French.
+4963	1	Italian.
+4964	1	French.
+4965	1	Russian.
+4966	1	Korean.
+4967	1	French.
+4968	1	Dutch.
+4969	1	Russian.
+4970	1	French.
+4971	1	French.
+4972	1	Russian.
+4973	1	French.
+4974	1	French.
+4975	1	French.
+4976	1	English.
+4977	1	Russian.
+4978	1	French.
+4979	1	French.
+4980	1	French.
+4981	1	French.
+4982	1	Finnish.
+4983	1	French.
+4984	1	Russian.
+4985	1	English.
+4986	1	German.
+4987	1	French.
+4988	1	French.
+4989	1	French.
+4990	1	French.
+4991	1	French.
+4992	1	Russian.
+4993	1	French.
+4994	1	French.
+4995	1	French.
+4996	1	Russian.
+4997	1	Polish.
+4998	1	Latin.
+4999	1	French.
+5000	1	French.
+5001	1	French.
+5002	1	French.
+5003	1	French.
+5004	1	Dutch.
+5005	1	French.
+5006	1	French.
+5007	1	French.
+5008	1	French.
+5009	1	French.
+5010	1	French.
+5011	1	French.
+5012	1	Russian.
+5013	1	Russian.
+5014	1	French.
+5015	1	Swedish.
+5016	1	Dutch.
+5017	1	French.
+5018	1	Russian.
+5019	1	French.
+5020	1	French.
+5021	1	Russian.
+5022	1	French.
+5023	1	Russian.
+5024	1	French.
+5025	1	French.
+5026	0	English.
+5027	1	Dutch.
+5028	1	Russian.
+5029	1	French.
+5030	1	French.
+5031	1	Dutch.
+5032	1	Dutch.
+5033	0	Italian.
+5034	1	French.
+5035	1	French.
+5036	1	French.
+5037	1	English.
+5038	1	French.
+5039	1	Russian.
+5040	1	French.
+5041	1	Chinese.
+5042	1	French.
+5043	1	French.
+5044	1	French.
+5045	1	Russian.
+5046	1	French.
+5047	1	French.
+5048	1	French.
+5049	1	French.
+5050	1	Dutch.
+5051	1	French.
+5052	1	French.
+5053	1	French.
+5054	1	French.
+5055	1	French.
+5056	1	French.
+5057	1	French.
+5058	1	French.
+5059	1	Russian.
+5060	1	French.
+5061	1	Italian.
+5062	1	Dutch.
+5063	1	French.
+5064	1	Dutch.
+5065	1	French.
+5066	1	English.
+5067	1	French.
+5068	1	French.
+5069	1	French.
+5070	1	French.
+5071	1	English.
+5072	0	Finnish.
+5073	0	Polish.
+5074	1	Russian.
+5075	1	French.
+5076	1	French.
+5077	1	Dutch.
+5078	1	French.
+5079	1	French.
+5080	1	French.
+5081	1	French.
+5082	1	French.
+5083	1	Russian.
+5084	1	English.
+5085	1	French.
+5086	1	French.
+5087	1	French.
+5088	1	French.
+5089	0	Czech.
+5090	1	Spanish.
+5091	1	Dutch.
+5092	1	Russian.
+5093	1	Italian.
+5094	1	French.
+5095	1	French.
+5096	1	French.
+5097	1	Russian.
+5098	1	English.
+5099	1	French.
+5100	1	French.
+5101	1	French.
+5102	0	Hebrew.
+5103	1	French.
+5104	1	French.
+5105	1	Spanish.
+5106	1	Korean.
+5107	1	French.
+5108	1	Dutch.
+5109	1	Romanian.
+5110	1	Russian.
+5111	1	French.
+5112	1	Dutch.
+5113	1	Dutch.
+5114	1	Latin.
+5115	1	French.
+5116	1	Japanese.
+5117	1	English.
+5118	1	Russian.
+5119	0	English.
+5120	1	French.
+5121	1	French.
+5122	1	Swedish.
+5123	1	French.
+5124	1	French.
+5125	1	English.
+5126	1	French.
+5127	1	Dutch.
+5128	1	French.
+5129	1	French.
+5130	0	Chechen.
+5131	1	French.
+5132	1	Russian.
+5133	1	French.
+5134	1	Spanish.
+5135	1	French.
+5136	1	English.
+5137	1	French.
+5138	1	French.
+5139	1	French.
+5140	1	French.
+5141	1	French.
+5142	1	Russian.
+5143	1	French.
+5144	1	French.
+5145	1	French.
+5146	1	Russian.
+5147	1	French.
+5148	1	French.
+5149	1	English.
+5150	1	Swedish.
+5151	1	French.
+5152	1	Russian.
+5153	1	French.
+5154	1	French.
+5155	1	Spanish.
+5156	1	French.
+5157	1	French.
+5158	1	French.
+5159	1	Dutch.
+5160	1	French.
+5161	0	English.
+5162	1	Italian.
+5163	1	Russian.
+5164	1	French.
+5165	1	French.
+5166	1	Dutch.
+5167	1	English.
+5168	1	French.
+5169	1	French.
+5170	1	Tamil.
+5171	1	French.
+5172	1	Dutch.
+5173	1	French.
+5174	1	French.
+5175	1	French.
+5176	1	French.
+5177	1	Tamil.
+5178	1	French.
+5179	1	French.
+5180	1	French.
+5181	1	French.
+5182	1	French.
+5183	1	Russian.
+5184	1	French.
+5185	1	French.
+5186	1	Hebrew.
+5187	1	French.
+5188	1	French.
+5189	1	French.
+5190	1	French.
+5191	1	Dutch.
+5192	1	French.
+5193	1	Russian.
+5194	1	Swedish.
+5195	1	French.
+5196	1	French.
+5197	1	French.
+5198	1	French.
+5199	1	French.
+5200	1	French.
+5201	1	Russian.
+5202	1	Russian.
+5203	1	French.
+5204	1	French.
+5205	0	English.
+5206	1	French.
+5207	1	French.
+5208	0	Russian.
+5209	1	French.
+5210	1	French.
+5211	1	Dutch.
+5212	1	Dutch.
+5213	0	English.
+5214	1	English.
+5215	1	French.
+5216	1	French.
+5217	1	Greek.
+5218	1	Russian.
+5219	1	Spanish.
+5220	1	Russian.
+5221	1	French.
+5222	1	French.
+5223	1	Russian.
+5224	1	French.
+5225	1	Dutch.
+5226	1	English.
+5227	1	French.
+5228	1	French.
+5229	1	French.
+5230	1	French.
+5231	1	French.
+5232	1	French.
+5233	1	English.
+5234	1	Dutch.
+5235	1	Russian.
+5236	1	French.
+5237	1	French.
+5238	1	French.
+5239	1	Dutch.
+5240	1	French.
+5241	1	French.
+5242	1	French.
+5243	1	French.
+5244	1	Russian.
+5245	1	French.
+5246	1	French.
+5247	1	French.
+5248	1	Georgian.
+5249	1	Russian.
+5250	1	French.
+5251	1	French.
+5252	1	French.
+5253	1	French.
+5254	1	French.
+5255	1	French.
+5256	1	French.
+5257	1	French.
+5258	1	French.
+5259	1	Greek.
+5260	1	French.
+5261	1	French.
+5262	1	French.
+5263	1	French.
+5264	1	Dutch.
+5265	1	French.
+5266	1	Italian.
+5267	1	Russian.
+5268	1	French.
+5269	1	French.
+5270	1	French.
+5271	1	Russian.
+5272	1	French.
+5273	1	French.
+5274	1	Welsh.
+5275	1	Dutch.
+5276	1	French.
+5277	1	Russian.
+5278	1	French.
+5279	1	French.
+5280	1	French.
+5281	1	French.
+5282	1	French.
+5283	1	French.
+5284	1	French.
+5285	1	French.
+5286	1	French.
+5287	1	French.
+5288	1	French.
+5289	1	French.
+5290	1	French.
+5291	1	French.
+5292	1	French.
+5293	1	Russian.
+5294	1	French.
+5295	1	French.
+5296	1	French.
+5297	1	French.
+5298	1	French.
+5299	1	French.
+5300	1	Russian.
+5301	1	Dutch.
+5302	1	French.
+5303	1	French.
+5304	1	French.
+5305	1	French.
+5306	1	French.
+5307	1	French.
+5308	1	French.
+5309	1	French.
+5310	1	French.
+5311	0	Greek.
+5312	1	Dutch.
+5313	1	French.
+5314	1	French.
+5315	0	French.
+5316	1	French.
+5317	1	French.
+5318	1	French.
+5319	1	French.
+5320	1	French.
+5321	1	French.
+5322	1	French.
+5323	1	French.
+5324	1	French.
+5325	1	French.
+5326	1	French.
+5327	1	French.
+5328	1	French.
+5329	1	French.
+5330	1	Dutch.
+5331	1	French.
+5332	1	French.
+5333	1	French.
+5334	1	English.
+5335	1	English.
+5336	1	French.
+5337	1	French.
+5338	1	English.
+5339	1	Russian.
+5340	1	French.
+5341	1	Russian.
+5342	1	French.
+5343	1	French.
+5344	1	French.
+5345	1	French.
+5346	1	French.
+5347	1	French.
+5348	1	French.
+5349	1	French.
+5350	1	French.
+5351	1	French.
+5352	1	French.
+5353	1	English.
+5354	1	Dutch.
+5355	1	French.
+5356	1	French.
+5357	1	Russian.
+5358	1	French.
+5359	1	Russian.
+5360	1	French.
+5361	1	French.
+5362	1	French.
+5363	0	English.
+5364	0	Portuguese.
+5365	1	English.
+5366	1	Dutch.
+5367	1	French.
+5368	1	French.
+5369	1	French.
+5370	1	French.
+5371	1	French.
+5372	1	French.
+5373	1	French.
+5374	1	English.
+5375	1	French.
+5376	1	French.
+5377	1	French.
+5378	1	French.
+5379	1	English.
+5380	1	French.
+5381	1	Dutch.
+5382	1	Russian.
+5383	1	French.
+5384	1	French.
+5385	1	French.
+5386	1	French.
+5387	1	Russian.
+5388	0	Hindi.
+5389	1	French.
+5390	1	French.
+5391	1	French.
+5392	1	German.
+5393	1	Dutch.
+5394	1	Russian.
+5395	1	French.
+5396	1	English.
+5397	1	French.
+5398	1	Dutch.
+5399	1	French.
+5400	1	Dutch.
+5401	1	French.
+5402	1	Russian.
+5403	1	Russian.
+5404	1	French.
+5405	1	French.
+5406	1	Persian.
+5407	0	Italian.
+5408	1	French.
+5409	1	Dutch.
+5410	1	French.
+5411	1	French.
+5412	1	French.
+5413	1	English.
+5414	1	French.
+5415	1	English.
+5416	1	French.
+5417	1	Dutch.
+5418	1	French.
+5419	1	French.
+5420	1	French.
+5421	1	French.
+5422	1	French.
+5423	1	French.
+5424	1	French.
+5425	1	Dutch.
+5426	1	French.
+5427	1	French.
+5428	1	French.
+5429	1	Russian.
+5430	1	French.
+5431	1	Russian.
+5432	1	English.
+5433	1	French.
+5434	1	Greek.
+5435	1	Russian.
+5436	1	French.
+5437	1	French.
+5438	1	English.
+5439	1	French.
+5440	1	French.
+5441	1	Russian.
+5442	1	French.
+5443	1	French.
+5444	1	French.
+5445	1	French.
+5446	1	English.
+5447	1	Dutch.
+5448	1	French.
+5449	1	French.
+5450	1	French.
+5451	1	French.
+5452	1	French.
+5453	1	French.
+5454	1	French.
+5455	1	French.
+5456	1	Dutch.
+5457	1	French.
+5458	1	French.
+5459	1	French.
+5460	1	French.
+5461	1	French.
+5462	1	Dutch.
+5463	1	English.
+5464	1	Russian.
+5465	1	Dutch.
+5466	1	French.
+5467	1	French.
+5468	1	French.
+5469	1	Chinese.
+5470	1	French.
+5471	1	Dutch.
+5472	1	English.
+5473	1	French.
+5474	1	French.
+5475	1	French.
+5476	1	Korean.
+5477	1	Dutch.
+5478	1	French.
+5479	1	French.
+5480	1	English.
+5481	1	French.
+5482	1	Georgian.
+5483	1	French.
+5484	1	French.
+5485	1	Russian.
+5486	1	French.
+5487	1	French.
+5488	1	French.
+5489	1	Polish.
+5490	1	French.
+5491	1	French.
+5492	1	Dutch.
+5493	1	Dutch.
+5494	1	French.
+5495	1	English.
+5496	1	French.
+5497	1	French.
+5498	1	French.
+5499	1	French.
+5500	1	English.
+5501	1	Swedish.
+5502	1	Italian.
+5503	1	English.
+5504	1	Russian.
+5505	1	Swedish.
+5506	1	French.
+5507	1	Italian.
+5508	1	French.
+5509	1	French.
+5510	1	French.
+5511	1	Russian.
+5512	1	French.
+5513	1	French.
+5514	1	French.
+5515	1	French.
+5516	0	English.
+5517	1	French.
+5518	1	French.
+5519	1	French.
+5520	1	French.
+5521	1	French.
+5522	1	Russian.
+5523	1	French.
+5524	1	Spanish.
+5525	1	Portuguese.
+5526	1	French.
+5527	1	French.
+5528	0	French.
+5529	1	French.
+5530	1	Russian.
+5531	1	French.
+5532	1	Russian.
+5533	1	French.
+5534	1	French.
+5535	1	Chinese.
+5536	1	French.
+5537	1	Russian.
+5538	1	Russian.
+5539	1	French.
+5540	1	French.
+5541	1	French.
+5542	1	French.
+5543	1	French.
+5544	1	French.
+5545	1	Dutch.
+5546	1	French.
+5547	1	French.
+5548	1	Dutch.
+5549	1	Russian.
+5550	1	English.
+5551	1	French.
+5552	1	English.
+5553	0	Romanian.
+5554	1	English.
+5555	1	French.
+5556	1	French.
+5557	1	French.
+5558	1	French.
+5559	1	French.
+5560	1	French.
+5561	1	English.
+5562	1	Russian.
+5563	1	French.
+5564	1	French.
+5565	0	French.
+5566	1	Russian.
+5567	1	Dutch.
+5568	1	Russian.
+5569	1	French.
+5570	1	French.
+5571	1	Dutch.
+5572	1	French.
+5573	1	English.
+5574	1	French.
+5575	1	French.
+5576	1	French.
+5577	1	French.
+5578	1	French.
+5579	1	French.
+5580	1	French.
+5581	1	French.
+5582	1	Indonesian.
+5583	1	French.
+5584	1	French.
+5585	1	French.
+5586	1	French.
+5587	1	Greek.
+5588	1	Dutch.
+5589	1	French.
+5590	1	Serbian.
+5591	1	French.
+5592	0	Dutch.
+5593	1	French.
+5594	1	Russian.
+5595	1	French.
+5596	1	Finnish.
+5597	1	Italian.
+5598	1	Russian.
+5599	1	French.
+5600	1	Dutch.
+5601	1	French.
+5602	1	French.
+5603	1	Italian.
+5604	1	Dutch.
+5605	1	Russian.
+5606	1	French.
+5607	1	French.
+5608	1	French.
+5609	1	French.
+5610	1	French.
+5611	0	Hungarian.
+5612	1	French.
+5613	1	English.
+5614	1	Swedish.
+5615	1	French.
+5616	1	Russian.
+5617	1	Italian.
+5618	1	French.
+5619	1	Russian.
+5620	1	Italian.
+5621	1	Dutch.
+5622	1	Turkish.
+5623	1	Dutch.
+5624	1	French.
+5625	1	Russian.
+5626	1	French.
+5627	1	Russian.
+5628	1	French.
+5629	1	French.
+5630	1	French.
+5631	1	French.
+5632	1	French.
+5633	1	French.
+5634	1	English.
+5635	1	French.
+5636	1	Dutch.
+5637	1	Swedish.
+5638	1	French.
+5639	1	French.
+5640	1	French.
+5641	1	French.
+5642	1	French.
+5643	1	French.
+5644	1	Dutch.
+5645	1	French.
+5646	1	Italian.
+5647	1	Chinese.
+5648	1	French.
+5649	1	French.
+5650	1	French.
+5651	1	Dutch.
+5652	1	French.
+5653	1	French.
+5654	1	French.
+5655	1	Russian.
+5656	1	English.
+5657	1	French.
+5658	0	French.
+5659	1	French.
+5660	1	French.
+5661	1	French.
+5662	1	French.
+5663	1	French.
+5664	1	French.
+5665	1	French.
+5666	1	French.
+5667	1	French.
+5668	1	French.
+5669	1	English.
+5670	1	Hindi.
+5671	1	French.
+5672	1	French.
+5673	1	French.
+5674	1	French.
+5675	1	Russian.
+5676	1	French.
+5677	1	Dutch.
+5678	1	French.
+5679	1	French.
+5680	1	French.
+5681	1	French.
+5682	1	Dutch.
+5683	1	French.
+5684	1	Spanish.
+5685	1	French.
+5686	1	Dutch.
+5687	1	French.
+5688	1	French.
+5689	1	French.
+5690	1	Russian.
+5691	1	Armenian.
+5692	1	French.
+5693	1	Croatian.
+5694	1	French.
+5695	1	French.
+5696	1	French.
+5697	1	French.
+5698	1	French.
+5699	1	French.
+5700	1	Russian.
+5701	1	English.
+5702	1	Spanish.
+5703	1	Russian.
+5704	1	Russian.
+5705	1	English.
+5706	1	Swedish.
+5707	1	Danish.
+5708	1	French.
+5709	1	French.
+5710	1	French.
+5711	1	French.
+5712	1	Latin.
+5713	1	French.
+5714	1	Russian.
+5715	1	Russian.
+5716	1	French.
+5717	1	Dutch.
+5718	1	Russian.
+5719	1	French.
+5720	1	Dutch.
+5721	1	French.
+5722	1	Dutch.
+5723	1	English.
+5724	0	English.
+5725	1	French.
+5726	1	French.
+5727	1	French.
+5728	1	French.
+5729	1	French.
+5730	1	Russian.
+5731	1	French.
+5732	1	English.
+5733	1	French.
+5734	1	French.
+5735	1	French.
+5736	1	Russian.
+5737	1	Russian.
+5738	1	Dutch.
+5739	1	English.
+5740	1	French.
+5741	1	French.
+5742	1	French.
+5743	1	Russian.
+5744	1	French.
+5745	1	Dutch.
+5746	1	French.
+5747	1	French.
+5748	1	French.
+5749	1	French.
+5750	1	Russian.
+5751	1	French.
+5752	1	Hungarian.
+5753	1	French.
+5754	1	Swedish.
+5755	1	French.
+5756	0	English.
+5757	1	French.
+5758	1	French.
+5759	1	French.
+5760	1	French.
+5761	1	French.
+5762	1	French.
+5763	1	French.
+5764	1	French.
+5765	1	French.
+5766	1	Russian.
+5767	1	Russian.
+5768	1	French.
+5769	1	French.
+5770	1	French.
+5771	1	German.
+5772	1	Swedish.
+5773	1	French.
+5774	1	French.
+5775	1	French.
+5776	1	Russian.
+5777	1	Russian.
+5778	1	French.
+5779	1	French.
+5780	1	Russian.
+5781	1	French.
+5782	1	French.
+5783	1	French.
+5784	0	German.
+5785	1	French.
+5786	1	French.
+5787	1	French.
+5788	1	Spanish.
+5789	1	Dutch.
+5790	1	French.
+5791	1	French.
+5792	1	actor.
+5793	1	actor.
+5794	0	model.
+5795	0	actor.
+5796	1	actor.
+5797	1	composer.
+5798	1	poet.
+5799	0	actor.
+5800	1	actor.
+5801	0	author.
+5802	1	actor.
+5803	1	actor.
+5804	1	actor.
+5805	1	actor.
+5806	1	actor.
+5807	0	actor.
+5808	0	actor.
+5809	1	actor.
+5810	1	politician.
+5811	0	actor.
+5812	0	politician.
+5813	1	politician.
+5814	1	politician.
+5815	0	actor.
+5816	1	actor.
+5817	0	actor.
+5818	1	actor.
+5819	1	composer.
+5820	1	composer.
+5821	1	politician.
+5822	0	writer.
+5823	1	politician.
+5824	1	actor.
+5825	1	actor.
+5826	1	composer.
+5827	0	actor.
+5828	0	musician.
+5829	1	actor.
+5830	0	physicist.
+5831	1	actor.
+5832	0	actor.
+5833	0	actress.
+5834	1	actor.
+5835	0	actor.
+5836	1	actor.
+5837	1	actor.
+5838	1	poet.
+5839	1	politician.
+5840	1	composer.
+5841	1	actor.
+5842	1	politician.
+5843	0	politician.
+5844	0	model.
+5845	0	actor.
+5846	0	actor.
+5847	1	actor.
+5848	0	actor.
+5849	1	politician.
+5850	1	actor.
+5851	1	actor.
+5852	1	politician.
+5853	1	actor.
+5854	1	actor.
+5855	1	actor.
+5856	1	politician.
+5857	1	actor.
+5858	1	politician.
+5859	0	actor.
+5860	0	author.
+5861	1	actor.
+5862	1	actor.
+5863	0	actor.
+5864	0	actor.
+5865	0	botanist.
+5866	1	economist.
+5867	0	writer.
+5868	1	actor.
+5869	1	actor.
+5870	0	writer.
+5871	1	actor.
+5872	1	actor.
+5873	1	politician.
+5874	0	singer.
+5875	1	actor.
+5876	1	actor.
+5877	1	actor.
+5878	0	politician.
+5879	1	actor.
+5880	1	actor.
+5881	1	politician.
+5882	1	actor.
+5883	1	actor.
+5884	1	actor.
+5885	1	diplomat.
+5886	1	astronaut.
+5887	0	writer.
+5888	1	actor.
+5889	0	actor.
+5890	1	politician.
+5891	1	actor.
+5892	0	military person.
+5893	1	actor.
+5894	0	actor.
+5895	1	physicist.
+5896	0	actress.
+5897	1	actor.
+5898	0	politician.
+5899	0	actor.
+5900	1	politician.
+5901	0	writer.
+5902	1	actor.
+5903	1	photographer.
+5904	0	politician.
+5905	0	actor.
+5906	1	actor.
+5907	1	mathematician.
+5908	1	politician.
+5909	1	actor.
+5910	0	musician.
+5911	1	actor.
+5912	1	politician.
+5913	0	politician.
+5914	0	director.
+5915	1	politician.
+5916	1	actor.
+5917	1	rabbi.
+5918	1	journalist.
+5919	0	actor.
+5920	0	writer.
+5921	1	poet.
+5922	0	musician.
+5923	1	politician.
+5924	1	architect.
+5925	0	singer.
+5926	0	actor.
+5927	1	actor.
+5928	0	actor.
+5929	0	actor.
+5930	1	actor.
+5931	0	musician.
+5932	1	actor.
+5933	0	politician.
+5934	1	comedian.
+5935	1	actor.
+5936	0	playwright.
+5937	0	writer.
+5938	1	actor.
+5939	1	politician.
+5940	0	actor.
+5941	1	philosopher.
+5942	1	actor.
+5943	1	actor.
+5944	1	composer.
+5945	0	director.
+5946	0	actor.
+5947	1	actor.
+5948	0	writer.
+5949	0	writer.
+5950	1	actor.
+5951	1	actor.
+5952	0	actor.
+5953	0	writer.
+5954	1	actor.
+5955	1	poet.
+5956	0	photographer.
+5957	0	director.
+5958	1	actor.
+5959	0	actor.
+5960	1	poet.
+5961	0	actor.
+5962	1	architect.
+5963	0	writer.
+5964	1	journalist.
+5965	1	actor.
+5966	0	writer.
+5967	1	politician.
+5968	0	musician.
+5969	1	actor.
+5970	1	politician.
+5971	1	actor.
+5972	1	actor.
+5973	1	actor.
+5974	1	actor.
+5975	1	journalist.
+5976	1	actor.
+5977	1	actor.
+5978	1	politician.
+5979	0	actor.
+5980	0	rapper.
+5981	1	actor.
+5982	0	actor.
+5983	1	actor.
+5984	1	physicist.
+5985	1	actor.
+5986	1	poet.
+5987	0	writer.
+5988	1	actor.
+5989	1	actor.
+5990	0	writer.
+5991	0	actor.
+5992	1	actor.
+5993	1	actor.
+5994	1	journalist.
+5995	1	actor.
+5996	1	politician.
+5997	0	actor.
+5998	1	composer.
+5999	0	actor.
+6000	1	actor.
+6001	0	actor.
+6002	1	actor.
+6003	1	rabbi.
+6004	0	actor.
+6005	1	rabbi.
+6006	1	mathematician.
+6007	1	actor.
+6008	1	composer.
+6009	1	actor.
+6010	1	actor.
+6011	1	physicist.
+6012	0	actor.
+6013	0	actor.
+6014	1	actor.
+6015	1	actor.
+6016	0	actor.
+6017	1	actor.
+6018	1	actor.
+6019	1	actor.
+6020	0	actor.
+6021	1	actor.
+6022	1	architect.
+6023	0	author.
+6024	1	politician.
+6025	1	actor.
+6026	1	actor.
+6027	1	actor.
+6028	1	actor.
+6029	0	actor.
+6030	1	actor.
+6031	1	actor.
+6032	1	actor.
+6033	1	actor.
+6034	1	actor.
+6035	1	actor.
+6036	0	actor.
+6037	0	actor.
+6038	0	musician.
+6039	1	actor.
+6040	0	actor.
+6041	0	businessman.
+6042	1	architect.
+6043	0	actor.
+6044	1	poet.
+6045	1	philosopher.
+6046	0	writer.
+6047	0	writer.
+6048	1	actor.
+6049	1	poet.
+6050	0	actor.
+6051	1	astronaut.
+6052	1	actor.
+6053	0	actor.
+6054	0	actor.
+6055	0	actor.
+6056	0	actor.
+6057	1	composer.
+6058	0	explorer.
+6059	0	actor.
+6060	1	poet.
+6061	1	actor.
+6062	1	actor.
+6063	1	actor.
+6064	0	model.
+6065	0	philosopher.
+6066	0	actor.
+6067	0	actor.
+6068	1	politician.
+6069	0	actor.
+6070	1	actor.
+6071	1	actor.
+6072	1	politician.
+6073	1	poet.
+6074	0	actor.
+6075	0	actor.
+6076	1	politician.
+6077	0	actor.
+6078	1	actor.
+6079	1	actor.
+6080	0	actor.
+6081	1	poet.
+6082	0	actor.
+6083	0	actor.
+6084	0	actor.
+6085	0	writer.
+6086	0	singer.
+6087	1	politician.
+6088	0	actor.
+6089	1	actor.
+6090	1	journalist.
+6091	1	journalist.
+6092	0	writer.
+6093	1	composer.
+6094	0	politician.
+6095	0	actress.
+6096	1	actor.
+6097	1	politician.
+6098	1	actor.
+6099	1	poet.
+6100	0	actor.
+6101	1	actor.
+6102	0	politician.
+6103	1	composer.
+6104	1	actor.
+6105	0	actor.
+6106	1	poet.
+6107	0	actor.
+6108	1	actor.
+6109	1	actor.
+6110	1	composer.
+6111	1	actor.
+6112	0	actor.
+6113	0	actor.
+6114	1	actor.
+6115	1	composer.
+6116	0	philosopher.
+6117	1	politician.
+6118	0	actor.
+6119	1	photographer.
+6120	1	actor.
+6121	1	politician.
+6122	0	computer programmer.
+6123	0	writer.
+6124	0	singer.
+6125	1	actor.
+6126	1	poet.
+6127	1	actor.
+6128	1	politician.
+6129	1	actor.
+6130	1	photographer.
+6131	1	actor.
+6132	1	composer.
+6133	0	historian.
+6134	0	writer.
+6135	1	politician.
+6136	0	writer.
+6137	1	actor.
+6138	1	actor.
+6139	0	actor.
+6140	0	painter.
+6141	0	actor.
+6142	0	actor.
+6143	1	poet.
+6144	1	actor.
+6145	1	actor.
+6146	1	actor.
+6147	0	author.
+6148	1	actor.
+6149	0	inventor.
+6150	0	writer.
+6151	1	actor.
+6152	0	politician.
+6153	1	chemist.
+6154	0	actor.
+6155	1	politician.
+6156	0	actor.
+6157	1	actor.
+6158	1	poet.
+6159	1	actor.
+6160	1	actor.
+6161	1	actor.
+6162	1	journalist.
+6163	0	singer.
+6164	1	actor.
+6165	1	actor.
+6166	1	actor.
+6167	0	scientist.
+6168	1	politician.
+6169	1	politician.
+6170	1	composer.
+6171	1	actor.
+6172	1	actor.
+6173	1	politician.
+6174	1	politician.
+6175	0	writer.
+6176	0	sociologist.
+6177	1	physicist.
+6178	0	actor.
+6179	0	writer.
+6180	0	politician.
+6181	0	writer.
+6182	1	politician.
+6183	1	actor.
+6184	1	actor.
+6185	0	politician.
+6186	1	actor.
+6187	0	actor.
+6188	0	actor.
+6189	1	politician.
+6190	1	politician.
+6191	0	politician.
+6192	1	actor.
+6193	0	actress.
+6194	1	actor.
+6195	1	actor.
+6196	0	politician.
+6197	0	director.
+6198	1	actor.
+6199	0	actor.
+6200	0	actor.
+6201	1	politician.
+6202	1	journalist.
+6203	1	journalist.
+6204	1	politician.
+6205	1	journalist.
+6206	0	actor.
+6207	1	actor.
+6208	1	actor.
+6209	0	politician.
+6210	1	actor.
+6211	0	politician.
+6212	1	actor.
+6213	0	actor.
+6214	0	actor.
+6215	0	scientist.
+6216	1	actor.
+6217	1	actor.
+6218	1	politician.
+6219	1	composer.
+6220	1	journalist.
+6221	0	actress.
+6222	0	biologist.
+6223	0	director.
+6224	1	actor.
+6225	0	writer.
+6226	1	politician.
+6227	1	actor.
+6228	1	composer.
+6229	0	actor.
+6230	0	writer.
+6231	0	politician.
+6232	1	politician.
+6233	1	politician.
+6234	1	actor.
+6235	0	playwright.
+6236	1	actor.
+6237	1	composer.
+6238	1	actor.
+6239	1	mathematician.
+6240	1	actor.
+6241	1	composer.
+6242	0	singer.
+6243	0	model.
+6244	0	painter.
+6245	1	actor.
+6246	0	politician.
+6247	1	poet.
+6248	1	economist.
+6249	1	actor.
+6250	1	actor.
+6251	0	actor.
+6252	0	actor.
+6253	1	actor.
+6254	1	actor.
+6255	1	politician.
+6256	1	actor.
+6257	1	actor.
+6258	1	actor.
+6259	0	author.
+6260	0	actor.
+6261	0	actor.
+6262	1	politician.
+6263	1	politician.
+6264	0	musician.
+6265	0	singer.
+6266	1	actor.
+6267	0	politician.
+6268	0	writer.
+6269	1	actor.
+6270	1	chemist.
+6271	1	actor.
+6272	1	actor.
+6273	0	politician.
+6274	1	politician.
+6275	0	model.
+6276	0	actor.
+6277	1	politician.
+6278	1	journalist.
+6279	1	actor.
+6280	1	journalist.
+6281	1	actor.
+6282	1	journalist.
+6283	0	actor.
+6284	1	actor.
+6285	1	composer.
+6286	1	actor.
+6287	0	politician.
+6288	1	actor.
+6289	1	actor.
+6290	1	actor.
+6291	0	writer.
+6292	1	actor.
+6293	1	politician.
+6294	0	actor.
+6295	1	actor.
+6296	1	journalist.
+6297	1	actor.
+6298	0	writer.
+6299	0	actor.
+6300	0	philosopher.
+6301	0	actor.
+6302	0	scientist.
+6303	1	poet.
+6304	1	politician.
+6305	0	singer.
+6306	1	actor.
+6307	0	musician.
+6308	0	writer.
+6309	0	singer.
+6310	0	actor.
+6311	1	politician.
+6312	0	director.
+6313	0	actress.
+6314	0	actor.
+6315	1	actor.
+6316	0	actor.
+6317	0	singer.
+6318	0	actor.
+6319	1	photographer.
+6320	0	actor.
+6321	1	actor.
+6322	0	actor.
+6323	0	writer.
+6324	0	model.
+6325	0	writer.
+6326	1	politician.
+6327	0	actor.
+6328	1	actor.
+6329	1	actor.
+6330	1	actor.
+6331	0	politician.
+6332	1	actor.
+6333	0	actor.
+6334	0	politician.
+6335	0	writer.
+6336	1	actor.
+6337	0	conductor.
+6338	1	politician.
+6339	0	actor.
+6340	0	actor.
+6341	1	politician.
+6342	1	actor.
+6343	0	rapper.
+6344	0	writer.
+6345	0	writer.
+6346	1	philosopher.
+6347	1	politician.
+6348	1	journalist.
+6349	0	director.
+6350	1	actor.
+6351	0	physician.
+6352	1	chemist.
+6353	1	politician.
+6354	1	actor.
+6355	1	actor.
+6356	1	actor.
+6357	1	politician.
+6358	1	actor.
+6359	1	actor.
+6360	1	actor.
+6361	1	actor.
+6362	1	mathematician.
+6363	1	actor.
+6364	1	actor.
+6365	1	actor.
+6366	1	actor.
+6367	0	actor.
+6368	1	actor.
+6369	1	actor.
+6370	1	psychologist.
+6371	1	actor.
+6372	1	architect.
+6373	0	actor.
+6374	0	singer.
+6375	1	composer.
+6376	1	actor.
+6377	0	actor.
+6378	0	writer.
+6379	1	actor.
+6380	1	actor.
+6381	1	composer.
+6382	0	singer.
+6383	0	actor.
+6384	1	composer.
+6385	1	politician.
+6386	1	actor.
+6387	1	actor.
+6388	0	actor.
+6389	1	actor.
+6390	1	politician.
+6391	1	actor.
+6392	0	politician.
+6393	0	actor.
+6394	1	actor.
+6395	1	politician.
+6396	1	actor.
+6397	1	actor.
+6398	0	actor.
+6399	0	actor.
+6400	1	politician.
+6401	1	actor.
+6402	1	actor.
+6403	1	actor.
+6404	1	actor.
+6405	1	actor.
+6406	1	composer.
+6407	0	writer.
+6408	0	actor.
+6409	0	actor.
+6410	0	actor.
+6411	1	actor.
+6412	0	actor.
+6413	1	actor.
+6414	1	actor.
+6415	1	mathematician.
+6416	0	actor.
+6417	0	actor.
+6418	0	politician.
+6419	0	philosopher.
+6420	0	philosopher.
+6421	1	actor.
+6422	1	actor.
+6423	1	actor.
+6424	1	actor.
+6425	0	musician.
+6426	0	actor.
+6427	0	actor.
+6428	1	journalist.
+6429	0	model.
+6430	1	politician.
+6431	1	prophet.
+6432	1	politician.
+6433	1	actor.
+6434	0	actor.
+6435	0	astronomer.
+6436	0	actor.
+6437	1	philosopher.
+6438	0	actor.
+6439	1	politician.
+6440	1	diplomat.
+6441	0	actor.
+6442	0	singer.
+6443	0	actor.
+6444	1	politician.
+6445	0	actor.
+6446	1	composer.
+6447	0	physicist.
+6448	1	photographer.
+6449	1	actor.
+6450	0	politician.
+6451	0	actor.
+6452	0	actor.
+6453	1	composer.
+6454	1	actor.
+6455	0	writer.
+6456	1	politician.
+6457	0	actor.
+6458	0	actor.
+6459	0	politician.
+6460	0	politician.
+6461	1	actor.
+6462	1	actor.
+6463	0	writer.
+6464	0	actor.
+6465	1	actor.
+6466	1	politician.
+6467	1	actor.
+6468	0	artist.
+6469	1	actor.
+6470	0	actor.
+6471	1	actor.
+6472	1	composer.
+6473	1	actor.
+6474	1	actor.
+6475	1	actor.
+6476	1	actor.
+6477	1	politician.
+6478	0	actor.
+6479	0	actor.
+6480	0	politician.
+6481	1	architect.
+6482	0	writer.
+6483	1	actor.
+6484	1	actor.
+6485	1	philosopher.
+6486	1	actor.
+6487	0	actor.
+6488	1	poet.
+6489	0	actor.
+6490	1	actor.
+6491	1	politician.
+6492	0	writer.
+6493	0	writer.
+6494	0	actor.
+6495	1	composer.
+6496	0	actor.
+6497	0	actor.
+6498	0	singer.
+6499	1	actor.
+6500	0	economist.
+6501	1	actor.
+6502	0	politician.
+6503	0	writer.
+6504	1	actor.
+6505	1	psychologist.
+6506	1	actor.
+6507	1	actor.
+6508	1	astronaut.
+6509	0	actor.
+6510	1	actor.
+6511	0	writer.
+6512	1	actor.
+6513	1	composer.
+6514	1	actor.
+6515	0	politician.
+6516	0	actor.
+6517	0	director.
+6518	0	actor.
+6519	1	economist.
+6520	0	actor.
+6521	1	actor.
+6522	0	writer.
+6523	1	actor.
+6524	1	actor.
+6525	0	fashion designer.
+6526	1	actor.
+6527	0	actor.
+6528	1	mathematician.
+6529	1	poet.
+6530	0	actor.
+6531	1	politician.
+6532	1	mathematician.
+6533	1	mathematician.
+6534	1	politician.
+6535	1	poet.
+6536	0	writer.
+6537	0	actor.
+6538	1	actor.
+6539	1	actor.
+6540	1	mathematician.
+6541	1	politician.
+6542	0	saint.
+6543	1	actor.
+6544	0	actor.
+6545	0	writer.
+6546	1	actor.
+6547	0	singer.
+6548	0	writer.
+6549	1	politician.
+6550	0	actor.
+6551	1	actor.
+6552	1	poet.
+6553	0	author.
+6554	0	historian.
+6555	0	military person.
+6556	1	politician.
+6557	0	politician.
+6558	0	actor.
+6559	1	actor.
+6560	0	writer.
+6561	0	writer.
+6562	1	actor.
+6563	1	politician.
+6564	1	actor.
+6565	1	actor.
+6566	0	actor.
+6567	1	composer.
+6568	0	actor.
+6569	0	singer.
+6570	1	actor.
+6571	1	journalist.
+6572	1	actor.
+6573	1	actor.
+6574	0	actor.
+6575	1	actor.
+6576	0	politician.
+6577	1	actor.
+6578	1	actor.
+6579	1	politician.
+6580	1	actor.
+6581	0	comedian.
+6582	1	actor.
+6583	0	actor.
+6584	1	politician.
+6585	0	actor.
+6586	1	actor.
+6587	0	actor.
+6588	0	politician.
+6589	1	actor.
+6590	0	actor.
+6591	0	actor.
+6592	1	politician.
+6593	1	actor.
+6594	1	actor.
+6595	0	writer.
+6596	0	actor.
+6597	1	actor.
+6598	0	pope.
+6599	1	actor.
+6600	1	actor.
+6601	1	actor.
+6602	0	actor.
+6603	1	actor.
+6604	1	politician.
+6605	1	poet.
+6606	1	actor.
+6607	1	actor.
+6608	0	writer.
+6609	1	actor.
+6610	0	guitar.
+6611	0	guitar.
+6612	1	piano.
+6613	1	guitar.
+6614	1	piano.
+6615	0	piano.
+6616	1	piano.
+6617	1	trumpet.
+6618	0	guitar.
+6619	0	bass.
+6620	1	guitar.
+6621	1	guitar.
+6622	0	violin.
+6623	0	piano.
+6624	0	guitar.
+6625	1	guitar.
+6626	1	guitar.
+6627	1	violin.
+6628	0	guitar.
+6629	1	violin.
+6630	1	guitar.
+6631	1	piano.
+6632	0	guitar.
+6633	1	guitar.
+6634	1	guitar.
+6635	1	trumpet.
+6636	1	guitar.
+6637	1	guitar.
+6638	1	violin.
+6639	1	guitar.
+6640	1	piano.
+6641	1	piano.
+6642	1	violin.
+6643	0	bass.
+6644	0	mandolin.
+6645	1	piano.
+6646	1	guitar.
+6647	1	piano.
+6648	1	guitar.
+6649	1	piano.
+6650	1	piano.
+6651	1	violin.
+6652	1	piano.
+6653	1	trumpet.
+6654	1	piano.
+6655	0	guitar.
+6656	1	guitar.
+6657	1	piano.
+6658	1	piano.
+6659	0	bass guitar.
+6660	1	guitar.
+6661	0	guitar.
+6662	1	piano.
+6663	1	trumpet.
+6664	1	guitar.
+6665	1	piano.
+6666	0	bass guitar.
+6667	1	violin.
+6668	1	piano.
+6669	1	trumpet.
+6670	0	guitar.
+6671	1	guitar.
+6672	0	guitar.
+6673	0	bass.
+6674	1	guitar.
+6675	0	cello.
+6676	1	trumpet.
+6677	1	piano.
+6678	1	guitar.
+6679	1	violin.
+6680	0	harp.
+6681	1	violin.
+6682	1	guitar.
+6683	1	piano.
+6684	1	trumpet.
+6685	1	piano.
+6686	1	trumpet.
+6687	1	guitar.
+6688	1	violin.
+6689	1	guitar.
+6690	0	guitar.
+6691	1	piano.
+6692	1	guitar.
+6693	1	piano.
+6694	1	guitar.
+6695	1	guitar.
+6696	1	piano.
+6697	1	guitar.
+6698	1	piano.
+6699	1	piano.
+6700	0	piano.
+6701	0	guitar.
+6702	1	trumpet.
+6703	0	violin.
+6704	1	guitar.
+6705	1	piano.
+6706	1	violin.
+6707	1	violin.
+6708	1	guitar.
+6709	1	piano.
+6710	1	piano.
+6711	1	piano.
+6712	1	piano.
+6713	1	piano.
+6714	1	piano.
+6715	1	trumpet.
+6716	1	guitar.
+6717	1	guitar.
+6718	1	piano.
+6719	0	guitar.
+6720	1	piano.
+6721	1	guitar.
+6722	1	trumpet.
+6723	1	piano.
+6724	1	piano.
+6725	1	piano.
+6726	0	trumpet.
+6727	1	guitar.
+6728	0	guitar.
+6729	0	harmonica.
+6730	1	guitar.
+6731	1	piano.
+6732	1	piano.
+6733	1	trumpet.
+6734	1	piano.
+6735	0	cornet.
+6736	0	harmonica.
+6737	1	trumpet.
+6738	1	guitar.
+6739	0	guitar.
+6740	1	piano.
+6741	1	piano.
+6742	1	guitar.
+6743	1	guitar.
+6744	1	piano.
+6745	1	guitar.
+6746	1	piano.
+6747	1	guitar.
+6748	0	guitar.
+6749	1	guitar.
+6750	1	violin.
+6751	1	piano.
+6752	1	guitar.
+6753	1	violin.
+6754	1	piano.
+6755	0	guitar.
+6756	1	guitar.
+6757	1	piano.
+6758	0	guitar.
+6759	0	guitar.
+6760	1	trumpet.
+6761	1	violin.
+6762	0	guitar.
+6763	1	piano.
+6764	1	guitar.
+6765	1	violin.
+6766	1	violin.
+6767	1	trumpet.
+6768	1	piano.
+6769	1	violin.
+6770	1	violin.
+6771	0	guitar.
+6772	1	piano.
+6773	1	guitar.
+6774	1	piano.
+6775	0	cello.
+6776	1	piano.
+6777	1	guitar.
+6778	1	guitar.
+6779	1	piano.
+6780	1	violin.
+6781	0	guitar.
+6782	1	piano.
+6783	1	violin.
+6784	1	piano.
+6785	0	guitar.
+6786	1	trumpet.
+6787	1	piano.
+6788	0	guitar.
+6789	1	trumpet.
+6790	1	guitar.
+6791	1	violin.
+6792	1	violin.
+6793	1	piano.
+6794	1	guitar.
+6795	1	piano.
+6796	1	guitar.
+6797	1	trumpet.
+6798	1	piano.
+6799	1	piano.
+6800	1	violin.
+6801	0	guitar.
+6802	0	guitar.
+6803	1	piano.
+6804	1	piano.
+6805	1	guitar.
+6806	1	violin.
+6807	0	accordion.
+6808	1	piano.
+6809	1	piano.
+6810	1	piano.
+6811	1	violin.
+6812	1	guitar.
+6813	1	violin.
+6814	0	trumpet.
+6815	1	piano.
+6816	1	piano.
+6817	1	guitar.
+6818	1	guitar.
+6819	1	guitar.
+6820	1	violin.
+6821	1	violin.
+6822	0	guitar.
+6823	1	piano.
+6824	1	piano.
+6825	1	guitar.
+6826	1	guitar.
+6827	0	guitar.
+6828	1	guitar.
+6829	0	bass guitar.
+6830	1	trumpet.
+6831	1	trumpet.
+6832	1	guitar.
+6833	1	guitar.
+6834	0	guitar.
+6835	0	bass.
+6836	1	piano.
+6837	0	keyboards.
+6838	0	guitar.
+6839	1	piano.
+6840	1	violin.
+6841	1	piano.
+6842	1	trumpet.
+6843	1	guitar.
+6844	1	guitar.
+6845	1	piano.
+6846	0	guitar.
+6847	0	guitar.
+6848	1	piano.
+6849	0	guitar.
+6850	1	guitar.
+6851	0	guitar.
+6852	1	trumpet.
+6853	1	trumpet.
+6854	1	piano.
+6855	0	bass.
+6856	1	trumpet.
+6857	0	guitar.
+6858	1	guitar.
+6859	0	guitar.
+6860	1	piano.
+6861	1	piano.
+6862	1	piano.
+6863	1	violin.
+6864	0	guitar.
+6865	0	bass.
+6866	1	piano.
+6867	1	violin.
+6868	0	mandolin.
+6869	1	guitar.
+6870	1	guitar.
+6871	0	drums.
+6872	1	guitar.
+6873	0	guitar.
+6874	1	piano.
+6875	1	violin.
+6876	1	trumpet.
+6877	0	guitar.
+6878	1	piano.
+6879	1	violin.
+6880	1	piano.
+6881	1	piano.
+6882	1	trumpet.
+6883	1	guitar.
+6884	1	piano.
+6885	0	guitar.
+6886	1	piano.
+6887	1	guitar.
+6888	1	piano.
+6889	1	guitar.
+6890	1	trumpet.
+6891	1	piano.
+6892	1	guitar.
+6893	1	piano.
+6894	1	guitar.
+6895	0	bass.
+6896	1	guitar.
+6897	0	violin.
+6898	1	piano.
+6899	1	piano.
+6900	1	violin.
+6901	0	harmonica.
+6902	1	piano.
+6903	1	piano.
+6904	1	guitar.
+6905	1	guitar.
+6906	1	guitar.
+6907	0	guitar and the harmonica.
+6908	1	piano.
+6909	1	piano.
+6910	1	piano.
+6911	0	guitar.
+6912	0	harmonica.
+6913	1	piano.
+6914	1	trumpet.
+6915	1	piano.
+6916	1	guitar.
+6917	1	piano.
+6918	1	piano.
+6919	1	violin.
+6920	1	trumpet.
+6921	1	guitar.
+6922	1	guitar.
+6923	0	bass.
+6924	1	piano.
+6925	1	piano.
+6926	1	violin.
+6927	1	guitar.
+6928	1	piano.
+6929	1	piano.
+6930	0	guitar.
+6931	1	piano.
+6932	1	violin.
+6933	1	violin.
+6934	0	guitar.
+6935	1	violin.
+6936	1	guitar.
+6937	1	piano.
+6938	1	guitar.
+6939	1	guitar.
+6940	0	bass.
+6941	1	guitar.
+6942	1	piano.
+6943	1	piano.
+6944	1	violin.
+6945	1	piano.
+6946	1	piano.
+6947	1	guitar.
+6948	1	trumpet.
+6949	1	piano.
+6950	1	piano.
+6951	1	guitar.
+6952	1	guitar.
+6953	1	trumpet.
+6954	1	piano.
+6955	1	piano.
+6956	1	piano.
+6957	1	piano.
+6958	0	guitar.
+6959	1	piano.
+6960	1	trumpet.
+6961	1	guitar.
+6962	0	guitar.
+6963	0	guitar.
+6964	1	piano.
+6965	1	violin.
+6966	1	piano.
+6967	1	guitar.
+6968	1	piano.
+6969	0	trumpet.
+6970	1	piano.
+6971	1	guitar and the piano.
+6972	1	guitar.
+6973	0	guitar.
+6974	1	piano.
+6975	1	piano.
+6976	1	guitar.
+6977	0	bass.
+6978	1	guitar.
+6979	0	guitar.
+6980	1	guitar.
+6981	0	guitar.
+6982	1	piano.
+6983	1	guitar.
+6984	1	guitar.
+6985	1	trumpet.
+6986	1	piano.
+6987	1	trumpet.
+6988	1	guitar.
+6989	1	guitar.
+6990	0	guitar.
+6991	1	violin.
+6992	0	guitar.
+6993	1	piano.
+6994	1	guitar.
+6995	1	piano.
+6996	0	guitar.
+6997	1	piano.
+6998	1	trumpet.
+6999	1	violin.
+7000	1	guitar.
+7001	1	guitar.
+7002	1	piano.
+7003	1	piano.
+7004	1	guitar.
+7005	1	guitar.
+7006	1	piano.
+7007	1	violin.
+7008	1	violin.
+7009	1	guitar.
+7010	1	violin.
+7011	0	guitar.
+7012	1	guitar.
+7013	1	guitar.
+7014	1	piano.
+7015	0	piano.
+7016	1	violin.
+7017	1	piano.
+7018	1	piano.
+7019	0	guitar.
+7020	1	violin.
+7021	1	guitar.
+7022	1	guitar.
+7023	1	guitar.
+7024	1	violin.
+7025	0	guitar.
+7026	1	piano.
+7027	0	guitar.
+7028	1	guitar.
+7029	1	violin.
+7030	0	piano.
+7031	0	drums.
+7032	1	trumpet.
+7033	1	guitar.
+7034	1	guitar.
+7035	1	violin.
+7036	1	violin.
+7037	1	violin.
+7038	1	piano.
+7039	1	trumpet.
+7040	1	guitar.
+7041	1	piano.
+7042	1	piano.
+7043	1	guitar.
+7044	1	piano.
+7045	1	piano.
+7046	0	guitar.
+7047	1	guitar.
+7048	0	guitar.
+7049	0	bass.
+7050	0	guitar.
+7051	0	guitar.
+7052	1	piano.
+7053	0	guitar.
+7054	1	piano.
+7055	1	guitar.
+7056	1	piano.
+7057	1	piano.
+7058	1	guitar.
+7059	1	trumpet.
+7060	1	guitar.
+7061	0	bass.
+7062	0	guitar.
+7063	1	trumpet.
+7064	1	piano.
+7065	1	trumpet.
+7066	1	piano.
+7067	0	trumpet.
+7068	0	guitar.
+7069	1	violin.
+7070	1	piano.
+7071	0	guitar.
+7072	1	trumpet.
+7073	0	organ.
+7074	1	guitar.
+7075	1	guitar.
+7076	0	guitar.
+7077	1	violin.
+7078	1	trumpet.
+7079	1	piano.
+7080	1	piano.
+7081	0	guitar.
+7082	1	guitar.
+7083	1	guitar.
+7084	1	piano.
+7085	0	guitar.
+7086	1	piano.
+7087	1	piano.
+7088	1	piano.
+7089	1	trumpet.
+7090	0	guitar.
+7091	0	guitar.
+7092	0	organ.
+7093	1	piano.
+7094	0	guitar.
+7095	1	guitar.
+7096	1	trumpet.
+7097	1	piano.
+7098	1	guitar.
+7099	1	piano.
+7100	1	piano.
+7101	1	guitar.
+7102	1	violin.
+7103	1	piano.
+7104	1	guitar.
+7105	1	violin.
+7106	1	trumpet.
+7107	0	guitar.
+7108	1	violin.
+7109	1	trumpet.
+7110	1	piano and the keyboards.
+7111	1	piano.
+7112	0	vibraphone.
+7113	1	piano.
+7114	1	midfielder.
+7115	1	midfielder.
+7116	0	goalkeeper.
+7117	1	linebacker.
+7118	1	midfielder.
+7119	1	quarterback.
+7120	1	catcher.
+7121	0	goalkeeper.
+7122	1	midfielder.
+7123	1	midfielder.
+7124	1	midfielder.
+7125	1	catcher.
+7126	1	midfielder.
+7127	1	quarterback.
+7128	0	goalkeeper.
+7129	1	midfielder.
+7130	1	midfielder.
+7131	1	midfielder.
+7132	1	linebacker.
+7133	1	midfielder.
+7134	0	goalkeeper.
+7135	0	goalkeeper.
+7136	1	quarterback.
+7137	1	linebacker.
+7138	1	quarterback.
+7139	1	quarterback.
+7140	1	midfielder.
+7141	0	defender.
+7142	0	goalkeeper.
+7143	1	linebacker.
+7144	1	linebacker.
+7145	1	midfielder.
+7146	1	midfielder.
+7147	1	linebacker.
+7148	1	quarterback.
+7149	1	midfielder.
+7150	1	quarterback.
+7151	1	midfielder.
+7152	1	midfielder.
+7153	1	linebacker.
+7154	1	midfielder.
+7155	1	midfielder.
+7156	1	quarterback.
+7157	1	linebacker.
+7158	0	goalkeeper.
+7159	1	midfielder.
+7160	1	midfielder.
+7161	1	midfielder.
+7162	1	midfielder.
+7163	1	midfielder.
+7164	1	midfielder.
+7165	1	quarterback.
+7166	1	goaltender.
+7167	1	midfielder.
+7168	1	midfielder.
+7169	1	outfielder.
+7170	0	goalkeeper.
+7171	1	midfielder.
+7172	1	midfielder.
+7173	0	goalkeeper.
+7174	1	quarterback.
+7175	1	midfielder.
+7176	1	quarterback.
+7177	0	goalkeeper.
+7178	0	forward.
+7179	1	midfielder.
+7180	1	midfielder.
+7181	0	goalkeeper.
+7182	1	quarterback.
+7183	1	quarterback.
+7184	0	goalkeeper.
+7185	0	goalkeeper.
+7186	1	defender.
+7187	1	catcher.
+7188	1	midfielder.
+7189	1	midfielder.
+7190	1	midfielder.
+7191	1	quarterback.
+7192	1	quarterback.
+7193	1	midfielder.
+7194	0	goalkeeper.
+7195	0	goalkeeper.
+7196	1	linebacker.
+7197	0	goalkeeper.
+7198	1	pitcher.
+7199	0	quarterback.
+7200	0	goalkeeper.
+7201	1	linebacker.
+7202	1	midfielder.
+7203	1	midfielder.
+7204	1	linebacker.
+7205	1	outfielder.
+7206	1	outfielder.
+7207	1	midfielder.
+7208	1	quarterback.
+7209	1	quarterback.
+7210	0	midfielder.
+7211	1	midfielder.
+7212	1	midfielder.
+7213	1	quarterback.
+7214	1	midfielder.
+7215	1	linebacker.
+7216	1	midfielder.
+7217	1	midfielder.
+7218	1	linebacker.
+7219	0	goalkeeper.
+7220	1	midfielder.
+7221	1	midfielder.
+7222	1	quarterback.
+7223	1	quarterback.
+7224	1	linebacker.
+7225	1	midfielder.
+7226	1	pitcher.
+7227	1	linebacker.
+7228	1	midfielder.
+7229	1	midfielder.
+7230	1	quarterback.
+7231	1	midfielder.
+7232	0	forward.
+7233	0	midfielder.
+7234	1	linebacker.
+7235	1	quarterback.
+7236	1	quarterback.
+7237	1	linebacker.
+7238	0	defender.
+7239	1	midfielder.
+7240	1	midfielder.
+7241	0	defender.
+7242	1	midfielder.
+7243	1	catcher.
+7244	1	pitcher.
+7245	1	midfielder.
+7246	1	quarterback.
+7247	0	goalkeeper.
+7248	1	pitcher.
+7249	1	midfielder.
+7250	0	goalkeeper.
+7251	1	midfielder.
+7252	0	midfielder.
+7253	1	midfielder.
+7254	1	linebacker.
+7255	1	quarterback.
+7256	1	quarterback.
+7257	1	midfielder.
+7258	0	goalkeeper.
+7259	1	pitcher.
+7260	1	quarterback.
+7261	1	midfielder.
+7262	1	midfielder.
+7263	1	goaltender.
+7264	1	midfielder.
+7265	0	goalkeeper.
+7266	1	midfielder.
+7267	0	goalkeeper.
+7268	0	goalkeeper.
+7269	1	quarterback.
+7270	1	pitcher.
+7271	1	midfielder.
+7272	0	linebacker.
+7273	1	linebacker.
+7274	1	quarterback.
+7275	1	midfielder.
+7276	1	midfielder.
+7277	0	midfielder.
+7278	1	midfielder.
+7279	1	midfielder.
+7280	1	quarterback.
+7281	0	goalkeeper.
+7282	1	midfielder.
+7283	1	pitcher.
+7284	1	quarterback.
+7285	1	quarterback.
+7286	0	goalkeeper.
+7287	1	pitcher.
+7288	1	midfielder.
+7289	1	outfielder.
+7290	0	forward.
+7291	1	midfielder.
+7292	1	midfielder.
+7293	1	outfielder.
+7294	1	midfielder.
+7295	1	forward.
+7296	1	midfielder.
+7297	1	quarterback.
+7298	1	midfielder.
+7299	1	quarterback.
+7300	1	pitcher.
+7301	0	coach.
+7302	1	midfielder.
+7303	1	linebacker.
+7304	1	quarterback.
+7305	1	midfielder.
+7306	1	midfielder.
+7307	1	quarterback.
+7308	1	quarterback.
+7309	1	outfielder.
+7310	1	outfielder.
+7311	1	outfielder.
+7312	1	midfielder.
+7313	0	goalkeeper.
+7314	1	midfielder.
+7315	1	quarterback.
+7316	1	midfielder.
+7317	1	midfielder.
+7318	1	midfielder.
+7319	1	midfielder.
+7320	0	forward.
+7321	1	midfielder.
+7322	1	midfielder.
+7323	1	midfielder.
+7324	0	forward.
+7325	0	midfielder.
+7326	1	midfielder.
+7327	0	goalkeeper.
+7328	1	outfielder.
+7329	1	pitcher.
+7330	1	midfielder.
+7331	1	midfielder.
+7332	0	goalkeeper.
+7333	1	midfielder.
+7334	1	linebacker.
+7335	1	midfielder.
+7336	0	goalkeeper.
+7337	1	linebacker.
+7338	0	midfielder.
+7339	1	midfielder.
+7340	1	linebacker.
+7341	1	midfielder.
+7342	1	outfielder.
+7343	1	outfielder.
+7344	1	quarterback.
+7345	1	defender.
+7346	0	goalkeeper.
+7347	1	catcher.
+7348	1	midfielder.
+7349	1	outfielder.
+7350	1	midfielder.
+7351	1	midfielder.
+7352	0	midfielder.
+7353	1	quarterback.
+7354	1	midfielder.
+7355	1	linebacker.
+7356	1	midfielder.
+7357	1	midfielder.
+7358	1	midfielder.
+7359	0	goalkeeper.
+7360	1	midfielder.
+7361	1	midfielder.
+7362	1	midfielder.
+7363	1	midfielder.
+7364	1	linebacker.
+7365	1	pitcher.
+7366	1	midfielder.
+7367	1	midfielder.
+7368	0	midfielder.
+7369	0	goalkeeper.
+7370	1	midfielder.
+7371	1	midfielder.
+7372	1	quarterback.
+7373	1	linebacker.
+7374	0	goalkeeper.
+7375	1	quarterback.
+7376	1	linebacker.
+7377	1	quarterback.
+7378	1	midfielder.
+7379	0	midfielder.
+7380	1	quarterback.
+7381	1	quarterback.
+7382	0	goalkeeper.
+7383	1	pitcher.
+7384	1	goaltender.
+7385	1	midfielder.
+7386	1	midfielder.
+7387	1	linebacker.
+7388	1	defender.
+7389	1	midfielder.
+7390	1	quarterback.
+7391	0	midfielder.
+7392	1	pitcher.
+7393	1	quarterback.
+7394	1	quarterback.
+7395	1	quarterback.
+7396	1	quarterback.
+7397	1	quarterback.
+7398	1	midfielder.
+7399	1	midfielder.
+7400	1	midfielder.
+7401	1	midfielder.
+7402	1	goaltender.
+7403	1	pitcher.
+7404	1	catcher.
+7405	1	quarterback.
+7406	1	pitcher.
+7407	1	quarterback.
+7408	0	goalkeeper.
+7409	0	goalkeeper.
+7410	1	outfielder.
+7411	1	linebacker.
+7412	0	goalkeeper.
+7413	1	midfielder.
+7414	1	midfielder.
+7415	1	midfielder.
+7416	1	midfielder.
+7417	1	midfielder.
+7418	1	midfielder.
+7419	1	outfielder.
+7420	1	midfielder.
+7421	1	pitcher.
+7422	0	goalkeeper.
+7423	0	goalkeeper.
+7424	1	midfielder.
+7425	1	midfielder.
+7426	1	midfielder.
+7427	0	midfielder.
+7428	1	pitcher.
+7429	0	goalkeeper.
+7430	1	quarterback.
+7431	0	midfielder.
+7432	1	linebacker.
+7433	0	midfielder.
+7434	1	pitcher.
+7435	1	midfielder.
+7436	1	quarterback.
+7437	1	quarterback.
+7438	1	quarterback.
+7439	1	midfielder.
+7440	1	linebacker.
+7441	1	midfielder.
+7442	1	quarterback.
+7443	1	quarterback.
+7444	1	midfielder.
+7445	1	midfielder.
+7446	0	goalkeeper.
+7447	1	midfielder.
+7448	1	midfielder.
+7449	1	midfielder.
+7450	1	midfielder.
+7451	1	midfielder.
+7452	1	linebacker.
+7453	1	outfielder.
+7454	1	midfielder.
+7455	1	quarterback.
+7456	0	goalkeeper.
+7457	1	catcher.
+7458	1	quarterback.
+7459	1	midfielder.
+7460	1	pitcher.
+7461	0	midfielder.
+7462	1	catcher.
+7463	0	goalkeeper.
+7464	1	pitcher.
+7465	1	quarterback.
+7466	1	linebacker.
+7467	1	midfielder.
+7468	0	goalkeeper.
+7469	0	goalkeeper.
+7470	1	quarterback.
+7471	0	goalkeeper.
+7472	1	midfielder.
+7473	1	midfielder.
+7474	1	quarterback.
+7475	1	midfielder.
+7476	1	midfielder.
+7477	1	midfielder.
+7478	1	quarterback.
+7479	1	midfielder.
+7480	1	midfielder.
+7481	1	midfielder.
+7482	1	midfielder.
+7483	0	goalkeeper.
+7484	1	quarterback.
+7485	1	linebacker.
+7486	1	quarterback.
+7487	1	midfielder.
+7488	1	midfielder.
+7489	1	midfielder.
+7490	1	linebacker.
+7491	1	quarterback.
+7492	0	goalkeeper.
+7493	1	linebacker.
+7494	0	goalie.
+7495	1	forward.
+7496	1	midfielder.
+7497	0	defensive end.
+7498	1	quarterback.
+7499	0	goalkeeper.
+7500	1	quarterback.
+7501	0	goalkeeper.
+7502	1	quarterback.
+7503	0	goalkeeper.
+7504	1	quarterback.
+7505	1	midfielder.
+7506	1	midfielder.
+7507	1	linebacker.
+7508	1	midfielder.
+7509	1	linebacker.
+7510	1	midfielder.
+7511	1	quarterback.
+7512	0	first baseman.
+7513	1	goaltender.
+7514	1	midfielder.
+7515	1	quarterback.
+7516	1	midfielder.
+7517	1	pitcher.
+7518	1	linebacker.
+7519	1	linebacker.
+7520	1	midfielder.
+7521	1	midfielder.
+7522	1	midfielder.
+7523	1	midfielder.
+7524	1	midfielder.
+7525	1	midfielder.
+7526	1	outfielder.
+7527	1	quarterback.
+7528	1	midfielder.
+7529	1	midfielder.
+7530	1	quarterback.
+7531	1	pitcher.
+7532	1	midfielder.
+7533	1	midfielder.
+7534	1	midfielder.
+7535	0	goalkeeper.
+7536	1	midfielder.
+7537	1	pitcher.
+7538	1	catcher.
+7539	1	midfielder.
+7540	1	midfielder.
+7541	1	outfielder.
+7542	0	midfielder.
+7543	1	pitcher.
+7544	1	pitcher.
+7545	0	goalkeeper.
+7546	1	midfielder.
+7547	1	quarterback.
+7548	1	quarterback.
+7549	1	midfielder.
+7550	1	midfielder.
+7551	1	linebacker.
+7552	1	midfielder.
+7553	0	goalkeeper.
+7554	0	midfielder.
+7555	1	linebacker.
+7556	1	midfielder.
+7557	1	outfielder.
+7558	1	quarterback.
+7559	1	quarterback.
+7560	1	outfielder.
+7561	1	linebacker.
+7562	1	midfielder.
+7563	1	quarterback.
+7564	1	pitcher.
+7565	1	midfielder.
+7566	1	midfielder.
+7567	1	quarterback.
+7568	0	goalkeeper.
+7569	1	linebacker.
+7570	1	linebacker.
+7571	1	midfielder.
+7572	1	quarterback.
+7573	1	catcher.
+7574	0	goalkeeper.
+7575	0	midfielder.
+7576	1	goalkeeper.
+7577	1	quarterback.
+7578	1	midfielder.
+7579	0	goalkeeper.
+7580	1	quarterback.
+7581	1	quarterback.
+7582	1	midfielder.
+7583	0	goalkeeper.
+7584	1	linebacker.
+7585	1	pitcher.
+7586	1	outfielder.
+7587	1	midfielder.
+7588	1	midfielder.
+7589	1	outfielder.
+7590	1	midfielder.
+7591	0	goalkeeper.
+7592	1	catcher.
+7593	1	quarterback.
+7594	0	goalkeeper.
+7595	1	quarterback.
+7596	1	outfielder.
+7597	1	midfielder.
+7598	1	quarterback.
+7599	1	midfielder.
+7600	1	midfielder.
+7601	1	midfielder.
+7602	1	quarterback.
+7603	1	pitcher.
+7604	1	midfielder.
+7605	1	midfielder.
+7606	0	midfielder.
+7607	1	midfielder.
+7608	1	quarterback.
+7609	1	midfielder.
+7610	1	midfielder.
+7611	1	linebacker.
+7612	1	midfielder.
+7613	1	midfielder.
+7614	1	midfielder.
+7615	1	outfielder.
+7616	1	catcher.
+7617	1	quarterback.
+7618	1	midfielder.
+7619	1	midfielder.
+7620	1	midfielder.
+7621	0	defender.
+7622	1	midfielder.
+7623	1	midfielder.
+7624	1	midfielder.
+7625	1	midfielder.
+7626	0	goalkeeper.
+7627	0	offensive tackle.
+7628	1	quarterback.
+7629	1	midfielder.
+7630	1	midfielder.
+7631	0	linebacker.
+7632	0	goalkeeper.
+7633	0	goalkeeper.
+7634	1	linebacker.
+7635	0	goalkeeper.
+7636	1	linebacker.
+7637	0	goalkeeper.
+7638	1	midfielder.
+7639	1	quarterback.
+7640	1	linebacker.
+7641	0	goalkeeper.
+7642	0	goalkeeper.
+7643	1	quarterback.
+7644	1	pitcher.
+7645	1	linebacker.
+7646	1	linebacker.
+7647	1	midfielder.
+7648	1	midfielder.
+7649	1	midfielder.
+7650	1	quarterback.
+7651	1	midfielder.
+7652	1	catcher.
+7653	0	goalkeeper.
+7654	0	midfielder.
+7655	0	goalkeeper.
+7656	1	midfielder.
+7657	0	goalkeeper.
+7658	1	midfielder.
+7659	1	catcher.
+7660	1	linebacker.
+7661	1	quarterback.
+7662	1	catcher.
+7663	1	outfielder.
+7664	1	midfielder.
+7665	1	quarterback.
+7666	1	midfielder.
+7667	1	midfielder.
+7668	1	midfielder.
+7669	1	linebacker.
+7670	1	quarterback.
+7671	1	quarterback.
+7672	0	goalkeeper.
+7673	1	midfielder.
+7674	1	quarterback.
+7675	0	midfielder.
+7676	1	midfielder.
+7677	1	linebacker.
+7678	1	defender.
+7679	1	midfielder.
+7680	1	outfielder.
+7681	0	linebacker.
+7682	1	pitcher.
+7683	1	quarterback.
+7684	1	midfielder.
+7685	1	quarterback.
+7686	1	pitcher.
+7687	1	defender.
+7688	1	midfielder.
+7689	1	midfielder.
+7690	0	coach.
+7691	1	midfielder.
+7692	1	quarterback.
+7693	1	midfielder.
+7694	1	midfielder.
+7695	1	midfielder.
+7696	1	midfielder.
+7697	1	quarterback.
+7698	1	quarterback.
+7699	1	linebacker.
+7700	1	midfielder.
+7701	1	quarterback.
+7702	1	midfielder.
+7703	1	pitcher.
+7704	1	outfielder.
+7705	1	midfielder.
+7706	1	midfielder.
+7707	1	quarterback.
+7708	1	midfielder.
+7709	1	midfielder.
+7710	1	midfielder.
+7711	1	pitcher.
+7712	1	quarterback.
+7713	0	outfielder.
+7714	0	goalkeeper.
+7715	0	midfielder.
+7716	1	midfielder.
+7717	1	linebacker.
+7718	1	midfielder.
+7719	1	midfielder.
+7720	1	midfielder.
+7721	1	midfielder.
+7722	1	midfielder.
+7723	1	midfielder.
+7724	0	goalkeeper.
+7725	1	midfielder.
+7726	1	midfielder.
+7727	0	goalkeeper.
+7728	1	quarterback.
+7729	1	midfielder.
+7730	1	midfielder.
+7731	1	midfielder.
+7732	1	linebacker.
+7733	1	midfielder.
+7734	1	midfielder.
+7735	0	forward.
+7736	0	goalkeeper.
+7737	1	pitcher.
+7738	1	midfielder.
+7739	0	goalkeeper.
+7740	1	quarterback.
+7741	1	outfielder.
+7742	1	midfielder.
+7743	1	linebacker.
+7744	1	quarterback.
+7745	1	pitcher.
+7746	1	midfielder.
+7747	1	midfielder.
+7748	1	linebacker.
+7749	1	linebacker.
+7750	0	goalkeeper.
+7751	1	outfielder.
+7752	0	goalkeeper.
+7753	1	midfielder.
+7754	1	linebacker.
+7755	1	midfielder.
+7756	0	goalkeeper.
+7757	1	quarterback.
+7758	1	midfielder.
+7759	1	midfielder.
+7760	1	midfielder.
+7761	1	pitcher.
+7762	0	goalkeeper.
+7763	1	pitcher.
+7764	0	midfielder.
+7765	1	midfielder.
+7766	0	midfielder.
+7767	1	midfielder.
+7768	1	midfielder.
+7769	1	quarterback.
+7770	1	midfielder.
+7771	0	midfielder.
+7772	1	pitcher.
+7773	1	midfielder.
+7774	1	outfielder.
+7775	1	linebacker.
+7776	0	goalkeeper.
+7777	1	linebacker.
+7778	1	linebacker.
+7779	1	midfielder.
+7780	1	midfielder.
+7781	1	midfielder.
+7782	0	goalkeeper.
+7783	1	quarterback.
+7784	0	goalkeeper.
+7785	1	quarterback.
+7786	1	midfielder.
+7787	1	linebacker.
+7788	1	midfielder.
+7789	1	midfielder.
+7790	1	quarterback.
+7791	1	midfielder.
+7792	1	midfielder.
+7793	1	midfielder.
+7794	1	midfielder.
+7795	1	midfielder.
+7796	1	midfielder.
+7797	0	midfielder.
+7798	1	midfielder.
+7799	0	wide receiver.
+7800	1	pitcher.
+7801	0	midfielder.
+7802	1	midfielder.
+7803	0	goalkeeper.
+7804	1	quarterback.
+7805	1	midfielder.
+7806	0	midfielder.
+7807	1	midfielder.
+7808	0	defender.
+7809	1	midfielder.
+7810	1	outfielder.
+7811	1	pitcher.
+7812	1	midfielder.
+7813	0	goalkeeper.
+7814	1	outfielder.
+7815	1	midfielder.
+7816	1	midfielder.
+7817	0	goalkeeper.
+7818	1	midfielder.
+7819	1	midfielder.
+7820	0	linebacker.
+7821	0	goalkeeper.
+7822	1	midfielder.
+7823	1	midfielder.
+7824	1	midfielder.
+7825	1	outfielder.
+7826	1	pitcher.
+7827	1	midfielder.
+7828	1	outfielder.
+7829	0	goalkeeper.
+7830	1	midfielder.
+7831	1	midfielder.
+7832	1	quarterback.
+7833	1	linebacker.
+7834	0	cornerback.
+7835	1	midfielder.
+7836	1	quarterback.
+7837	1	quarterback.
+7838	1	pitcher.
+7839	0	goalkeeper.
+7840	1	midfielder.
+7841	1	midfielder.
+7842	0	midfielder.
+7843	1	linebacker.
+7844	0	goalkeeper.
+7845	1	midfielder.
+7846	0	midfielder.
+7847	1	quarterback.
+7848	1	midfielder.
+7849	1	quarterback.
+7850	1	quarterback.
+7851	1	pitcher.
+7852	1	midfielder.
+7853	1	midfielder.
+7854	1	pitcher.
+7855	1	quarterback.
+7856	0	goalkeeper.
+7857	1	quarterback.
+7858	0	forward.
+7859	1	quarterback.
+7860	1	midfielder.
+7861	1	midfielder.
+7862	1	midfielder.
+7863	1	midfielder.
+7864	1	quarterback.
+7865	1	midfielder.
+7866	1	quarterback.
+7867	1	midfielder.
+7868	1	midfielder.
+7869	1	quarterback.
+7870	1	midfielder.
+7871	1	quarterback.
+7872	1	linebacker.
+7873	1	midfielder.
+7874	1	midfielder.
+7875	1	midfielder.
+7876	1	quarterback.
+7877	1	linebacker.
+7878	1	linebacker.
+7879	1	midfielder.
+7880	1	quarterback.
+7881	1	midfielder.
+7882	0	goalkeeper.
+7883	1	linebacker.
+7884	1	quarterback.
+7885	1	quarterback.
+7886	0	coach.
+7887	0	goalkeeper.
+7888	1	quarterback.
+7889	1	pitcher.
+7890	1	quarterback.
+7891	1	midfielder.
+7892	1	linebacker.
+7893	1	linebacker.
+7894	0	forward.
+7895	1	midfielder.
+7896	1	pitcher.
+7897	1	pitcher.
+7898	1	midfielder.
+7899	0	midfielder.
+7900	1	quarterback.
+7901	1	midfielder.
+7902	1	midfielder.
+7903	1	quarterback.
+7904	1	quarterback.
+7905	1	midfielder.
+7906	1	quarterback.
+7907	1	quarterback.
+7908	1	midfielder.
+7909	1	midfielder.
+7910	0	goalkeeper.
+7911	1	quarterback.
+7912	1	quarterback.
+7913	1	midfielder.
+7914	1	midfielder.
+7915	1	quarterback.
+7916	1	midfielder.
+7917	1	linebacker.
+7918	1	midfielder.
+7919	1	pitcher.
+7920	1	quarterback.
+7921	1	quarterback.
+7922	1	midfielder.
+7923	1	midfielder.
+7924	1	quarterback.
+7925	0	pitcher.
+7926	1	midfielder.
+7927	0	goalkeeper.
+7928	1	quarterback.
+7929	0	goalkeeper.
+7930	0	defensive tackle.
+7931	1	quarterback.
+7932	1	midfielder.
+7933	1	goaltender.
+7934	1	midfielder.
+7935	1	midfielder.
+7936	1	midfielder.
+7937	1	quarterback.
+7938	1	midfielder.
+7939	1	pitcher.
+7940	1	pitcher.
+7941	1	midfielder.
+7942	1	quarterback.
+7943	1	quarterback.
+7944	1	catcher.
+7945	0	pitcher.
+7946	1	midfielder.
+7947	1	midfielder.
+7948	1	midfielder.
+7949	0	goalkeeper.
+7950	1	midfielder.
+7951	1	midfielder.
+7952	1	midfielder.
+7953	1	midfielder.
+7954	1	midfielder.
+7955	1	quarterback.
+7956	1	quarterback.
+7957	0	goalkeeper.
+7958	1	midfielder.
+7959	0	goalkeeper.
+7960	0	goalkeeper.
+7961	1	midfielder.
+7962	1	quarterback.
+7963	1	midfielder.
+7964	1	quarterback.
+7965	1	outfielder.
+7966	0	forward.
+7967	1	midfielder.
+7968	0	goalkeeper.
+7969	1	midfielder.
+7970	1	catcher.
+7971	1	midfielder.
+7972	0	goalkeeper.
+7973	1	catcher.
+7974	1	midfielder.
+7975	1	quarterback.
+7976	1	midfielder.
+7977	1	catcher.
+7978	1	catcher.
+7979	1	quarterback.
+7980	0	midfielder.
+7981	1	midfielder.
+7982	1	catcher.
+7983	0	goalkeeper.
+7984	1	midfielder.
+7985	1	pitcher.
+7986	0	goalkeeper.
+7987	1	quarterback.
+7988	1	outfielder.
+7989	1	pitcher.
+7990	1	pitcher.
+7991	1	midfielder.
+7992	1	midfielder.
+7993	1	linebacker.
+7994	1	quarterback.
+7995	0	defender.
+7996	1	midfielder.
+7997	1	pitcher.
+7998	1	linebacker.
+7999	1	linebacker.
+8000	1	quarterback.
+8001	1	linebacker.
+8002	1	defender.
+8003	1	quarterback.
+8004	1	goaltender.
+8005	1	midfielder.
+8006	1	linebacker.
+8007	1	quarterback.
+8008	1	quarterback.
+8009	1	midfielder.
+8010	1	midfielder.
+8011	1	midfielder.
+8012	1	pitcher.
+8013	1	midfielder.
+8014	1	pitcher.
+8015	1	goalkeeper.
+8016	1	quarterback.
+8017	1	midfielder.
+8018	1	midfielder.
+8019	1	catcher.
+8020	1	outfielder.
+8021	0	goalkeeper.
+8022	0	goalkeeper.
+8023	1	midfielder.
+8024	1	midfielder.
+8025	1	defender.
+8026	1	linebacker.
+8027	1	quarterback.
+8028	1	linebacker.
+8029	1	midfielder.
+8030	1	midfielder.
+8031	1	goaltender.
+8032	1	quarterback.
+8033	1	midfielder.
+8034	1	pitcher.
+8035	1	outfielder.
+8036	1	midfielder.
+8037	1	pitcher.
+8038	1	midfielder.
+8039	1	quarterback.
+8040	1	midfielder.
+8041	1	linebacker.
+8042	1	pitcher.
+8043	1	defender.
+8044	0	wide receiver.
+8045	1	quarterback.
+8046	0	forward.
+8047	1	quarterback.
+8048	0	goalkeeper.
+8049	1	goaltender.
+8050	1	pitcher.
+8051	1	midfielder.
+8052	1	quarterback.
+8053	1	midfielder.
+8054	1	quarterback.
+8055	1	outfielder.
+8056	0	goalkeeper.
+8057	1	midfielder.
+8058	1	midfielder.
+8059	1	midfielder.
+8060	1	midfielder.
+8061	1	outfielder.
+8062	0	midfielder.
+8063	1	baseball.
+8064	1	hockey.
+8065	1	hockey.
+8066	1	soccer.
+8067	1	hockey.
+8068	1	baseball.
+8069	1	basketball.
+8070	1	baseball.
+8071	1	basketball.
+8072	1	football.
+8073	1	soccer.
+8074	1	football.
+8075	1	baseball.
+8076	1	soccer.
+8077	1	baseball.
+8078	1	hockey.
+8079	1	soccer.
+8080	1	basketball.
+8081	1	basketball.
+8082	1	hockey.
+8083	1	baseball.
+8084	1	basketball.
+8085	1	baseball.
+8086	1	soccer.
+8087	1	football.
+8088	1	soccer.
+8089	1	basketball.
+8090	1	soccer.
+8091	1	soccer.
+8092	1	baseball.
+8093	1	football.
+8094	0	baseball.
+8095	1	baseball.
+8096	1	basketball.
+8097	1	soccer.
+8098	1	hockey.
+8099	1	football.
+8100	1	basketball.
+8101	1	soccer.
+8102	1	hockey.
+8103	1	basketball.
+8104	1	basketball.
+8105	1	football.
+8106	1	hockey.
+8107	1	football.
+8108	1	hockey.
+8109	1	baseball.
+8110	1	football.
+8111	1	basketball.
+8112	1	baseball.
+8113	0	ice hockey.
+8114	1	hockey.
+8115	1	baseball.
+8116	0	basketball.
+8117	1	soccer.
+8118	1	baseball.
+8119	1	football.
+8120	1	baseball.
+8121	1	basketball.
+8122	1	football.
+8123	1	basketball.
+8124	1	basketball.
+8125	0	wrestling.
+8126	1	soccer.
+8127	1	soccer.
+8128	1	hockey.
+8129	1	baseball.
+8130	1	baseball.
+8131	1	football.
+8132	1	soccer.
+8133	1	football.
+8134	1	hockey.
+8135	1	soccer.
+8136	1	baseball.
+8137	1	basketball.
+8138	1	soccer.
+8139	1	soccer.
+8140	1	hockey.
+8141	1	football.
+8142	1	football.
+8143	1	hockey.
+8144	0	football.
+8145	1	baseball.
+8146	1	football.
+8147	1	hockey.
+8148	1	baseball.
+8149	0	soccer.
+8150	1	soccer.
+8151	1	basketball.
+8152	1	baseball.
+8153	1	soccer.
+8154	1	basketball.
+8155	1	soccer.
+8156	1	hockey.
+8157	1	hockey.
+8158	1	basketball.
+8159	1	hockey.
+8160	1	soccer.
+8161	1	baseball.
+8162	1	football.
+8163	1	soccer.
+8164	1	soccer.
+8165	1	soccer.
+8166	1	baseball.
+8167	1	basketball.
+8168	1	soccer.
+8169	1	football.
+8170	1	hockey.
+8171	1	baseball.
+8172	1	soccer.
+8173	1	soccer.
+8174	1	basketball.
+8175	1	basketball.
+8176	1	football.
+8177	1	soccer.
+8178	1	football.
+8179	1	hockey.
+8180	1	football.
+8181	1	basketball.
+8182	1	basketball.
+8183	1	soccer.
+8184	1	soccer.
+8185	1	soccer.
+8186	1	soccer.
+8187	1	basketball.
+8188	1	baseball.
+8189	1	hockey.
+8190	1	football.
+8191	1	soccer.
+8192	1	hockey.
+8193	1	soccer.
+8194	0	football.
+8195	0	soccer.
+8196	1	football.
+8197	1	hockey.
+8198	1	soccer.
+8199	1	soccer.
+8200	1	football.
+8201	1	baseball.
+8202	1	baseball.
+8203	0	track and field.
+8204	1	soccer.
+8205	1	hockey.
+8206	1	baseball.
+8207	1	baseball.
+8208	1	baseball.
+8209	1	soccer.
+8210	1	basketball.
+8211	1	basketball.
+8212	1	soccer.
+8213	1	baseball.
+8214	1	soccer.
+8215	1	basketball.
+8216	1	football.
+8217	1	football.
+8218	1	football.
+8219	1	hockey.
+8220	0	basketball.
+8221	1	baseball.
+8222	1	football.
+8223	1	baseball.
+8224	1	basketball.
+8225	1	basketball.
+8226	1	soccer.
+8227	1	hockey.
+8228	0	baseball.
+8229	1	football.
+8230	1	football.
+8231	1	football.
+8232	1	soccer.
+8233	1	basketball.
+8234	1	baseball.
+8235	1	baseball.
+8236	1	football.
+8237	1	football.
+8238	1	soccer.
+8239	1	hockey.
+8240	1	baseball.
+8241	1	baseball.
+8242	1	basketball.
+8243	1	football.
+8244	1	football.
+8245	1	baseball.
+8246	1	hockey.
+8247	1	football.
+8248	1	basketball.
+8249	1	baseball.
+8250	1	basketball.
+8251	1	hockey.
+8252	1	hockey.
+8253	1	basketball.
+8254	1	basketball.
+8255	1	basketball.
+8256	1	football.
+8257	1	football.
+8258	1	basketball.
+8259	1	hockey.
+8260	1	hockey.
+8261	1	soccer.
+8262	1	hockey.
+8263	1	football.
+8264	1	soccer.
+8265	0	baseball.
+8266	1	football.
+8267	1	baseball.
+8268	1	baseball.
+8269	1	soccer.
+8270	1	hockey.
+8271	1	basketball.
+8272	1	football.
+8273	1	baseball.
+8274	1	baseball.
+8275	1	soccer.
+8276	1	hockey.
+8277	1	football.
+8278	1	soccer.
+8279	1	football.
+8280	1	hockey.
+8281	1	soccer.
+8282	1	soccer.
+8283	1	soccer.
+8284	1	basketball.
+8285	1	soccer.
+8286	1	basketball.
+8287	1	hockey.
+8288	1	soccer.
+8289	1	hockey.
+8290	1	soccer.
+8291	1	soccer.
+8292	1	hockey.
+8293	1	soccer.
+8294	1	basketball.
+8295	1	baseball.
+8296	1	football.
+8297	1	basketball.
+8298	1	hockey.
+8299	1	soccer.
+8300	1	basketball.
+8301	1	hockey.
+8302	1	basketball.
+8303	1	soccer.
+8304	1	soccer.
+8305	1	hockey.
+8306	1	soccer.
+8307	1	basketball.
+8308	1	basketball.
+8309	1	baseball.
+8310	1	basketball.
+8311	0	baseball.
+8312	1	baseball.
+8313	1	soccer.
+8314	1	soccer.
+8315	1	soccer.
+8316	1	baseball.
+8317	1	football.
+8318	1	football.
+8319	1	hockey.
+8320	1	basketball.
+8321	0	wrestling.
+8322	1	soccer.
+8323	1	basketball.
+8324	1	hockey.
+8325	1	soccer.
+8326	1	hockey.
+8327	1	soccer.
+8328	1	soccer.
+8329	1	football.
+8330	1	football.
+8331	1	basketball.
+8332	1	football.
+8333	1	football.
+8334	1	hockey.
+8335	1	football.
+8336	1	basketball.
+8337	1	football.
+8338	1	football.
+8339	0	football.
+8340	1	baseball.
+8341	1	football.
+8342	1	soccer.
+8343	1	baseball.
+8344	1	soccer.
+8345	0	wrestling.
+8346	1	soccer.
+8347	1	soccer.
+8348	1	baseball.
+8349	1	soccer.
+8350	1	soccer.
+8351	1	soccer.
+8352	1	hockey.
+8353	1	basketball.
+8354	0	football.
+8355	1	soccer.
+8356	1	football.
+8357	1	basketball.
+8358	1	baseball.
+8359	1	hockey.
+8360	1	hockey.
+8361	1	soccer.
+8362	1	basketball.
+8363	0	wrestling.
+8364	1	football.
+8365	1	baseball.
+8366	1	basketball.
+8367	1	soccer.
+8368	1	baseball.
+8369	1	basketball.
+8370	1	hockey.
+8371	1	football.
+8372	1	basketball.
+8373	1	baseball.
+8374	1	hockey.
+8375	0	basketball.
+8376	1	football.
+8377	1	soccer.
+8378	1	Tennessee State University.
+8379	1	Brown University.
+8380	1	Harvard University.
+8381	1	Yale University.
+8382	1	Wellesley College.
+8383	1	Purdue University.
+8384	1	UCLA.
+8385	0	DePaul University.
+8386	1	Harvard University.
+8387	1	Harvard University.
+8388	1	UCLA.
+8389	0	Harrow School.
+8390	1	East Carolina University.
+8391	0	Chabot College.
+8392	0	the University of Leuven.
+8393	1	the University of Michigan.
+8394	1	New York University.
+8395	0	the University of Leiden.
+8396	0	Leningrad State University.
+8397	0	ETH Zurich.
+8398	1	University of Strasbourg.
+8399	1	Kazan Imperial University.
+8400	0	the University of Los Andes.
+8401	1	Fordham University.
+8402	0	the École des Chartes.
+8403	0	Louisiana State University.
+8404	0	Columbia University.
+8405	0	Leeds School of Art.
+8406	0	the University of Bologna.
+8407	0	the University of California, Los Angeles.
+8408	0	Christ’s College, Cambridge.
+8409	0	the École des Beaux-Arts in Aix-en
+8410	0	the University of Bonn.
+8411	1	Carnegie Mellon University.
+8412	0	Oxford University.
+8413	1	the University of Virginia.
+8414	0	Harvard University.
+8415	0	Bromley Technical High School.
+8416	1	the University of Minnesota.
+8417	1	Kazan Imperial University.
+8418	0	Radcliffe College.
+8419	0	Oxford University.
+8420	1	Columbia University.
+8421	0	Wittenberg University.
+8422	0	the University of Leipzig.
+8423	0	Edinburgh University.
+8424	0	the University of Munich.
+8425	0	Copenhagen University.
+8426	1	University of Exeter.
+8427	0	Moscow State University.
+8428	1	the University of Pennsylvania.
+8429	1	Leipzig University.
+8430	1	New York University.
+8431	0	the Pontifical Gregorian University.
+8432	0	the University of Freiburg.
+8433	0	St. Petersburg University.
+8434	0	Harvard University.
+8435	0	University of Poitiers.
+8436	0	University of Rome.
+8437	0	the University of Heidelberg.
+8438	0	Charles University.
+8439	0	University of Bonn.
+8440	1	the University of Bonn.
+8441	0	Oxford University.
+8442	0	Harvard University.
+8443	0	Warsaw Conservatory.
+8444	0	Trinity College, Cambridge.
+8445	0	the University of Pest.
+8446	1	Yale University.
+8447	0	Cambridge University.
+8448	1	the University of Vienna.
+8449	0	Harvard University.
+8450	0	the Academy of Fine Arts in Munich.
+8451	0	Charles University.
+8452	0	the University of Göttingen.
+8453	0	Tokyo Imperial University.
+8454	0	Trinity College.
+8455	1	Uppsala University.
+8456	0	École Normale Supérieure.
+8457	0	Trinity College, Cambridge.
+8458	1	University of Paris.
+8459	0	University of Calcutta.
+8460	1	the University of Halle.
+8461	1	the University of Jena.
+8462	0	Trinity College, Cambridge.
+8463	1	University College London.
+8464	0	University of Algiers.
+8465	0	Uppsala University.
+8466	1	Raichu.
+8467	1	Gloom.
+8468	1	Venomoth.
+8469	1	Dugtrio.
+8470	1	Persian.
+8471	1	Golduck.
+8472	1	Primeape.
+8473	1	Arcanine.
+8474	1	Poliwhirl.
+8475	1	Kadabra.
+8476	1	Machoke.
+8477	1	Metapod.
+8478	1	Kakuna.
+8479	1	Pidgeotto.
+8480	1	Raticate.
+8481	1	Fearow.
+8482	1	Arbok.
+8483	1	Sandslash.
+8484	1	Nidorina.
+8485	1	Nidorino.
+8486	1	Golbat.
+8487	1	Weepinbell.
+8488	1	Tentacruel.
+8489	1	Graveler.
+8490	1	Rapidash.
+8491	1	Slowbro.
+8492	1	Magneton.
+8493	1	Dodrio.
+8494	1	Dewgong.
+8495	1	Muk.
+8496	1	Cloyster.
+8497	1	Haunter.
+8498	1	Hypno.
+8499	1	Kingler.
+8500	1	Electrode.
+8501	1	Exeggutor.
+8502	1	Marowak.
+8503	1	Weezing.
+8504	1	Rhydon.
+8505	1	Seadra.
+8506	1	Seaking.
+8507	1	1758.
+8508	1	1767.
+8509	1	1767.
+8510	1	1782.
+8511	1	1773.
+8512	1	1913.
+8513	1	1917.
+8514	1	1946.
+8515	1	1946.
+8516	1	1961.
+8517	1	1924.
+8518	1	1911.
+8519	1	1924.
+8520	1	1942.
+8521	1	1882.
+8522	1	1816.
+8523	1	1824.
+8524	1	1828.
+8525	1	1836.
+8526	1	1840.
+8527	1	1968.
+8528	1	1960.
+8529	1	1968.
+8530	1	1992.
+8531	1	2000.
+8532	1	2008.
+8533	1	1976.
+8534	1	1980.
+8535	1	1988.
+8536	1	2020.
+8537	1	1932.
+8538	1	Apple.
+8539	1	Nintendo.
+8540	1	Honda.
+8541	0	Lancia.
+8542	1	Microsoft.
+8543	1	Sony.
+8544	1	Apple.
+8545	1	Nintendo.
+8546	0	Universal.
+8547	0	United States.
+8548	1	Nissan.
+8549	0	Russia.
+8550	0	General Motors.
+8551	1	Iran.
+8552	0	BorgWarner.
+8553	1	Douglas.
+8554	1	Amazon.
+8555	0	United States.
+8556	0	Autobianchi.
+8557	1	BMW.
+8558	1	BMW.
+8559	1	Nissan.
+8560	1	Honda.
+8561	1	Sony.
+8562	0	Sony.
+8563	0	Ferrari.
+8564	0	Lancia.
+8565	1	Microsoft.
+8566	0	George Lucas.
+8567	1	Sony.
+8568	0	American Motors.
+8569	1	Honda.
+8570	0	Lancia.
+8571	1	Honda.
+8572	0	Alfa Romeo.
+8573	1	Honda.
+8574	1	Toyota.
+8575	1	Microsoft.
+8576	0	Auto Avio Costruzioni.
+8577	1	Apple.
+8578	0	Chrysler.
+8579	1	Ferrari.
+8580	1	Apple.
+8581	1	Apple.
+8582	0	United States.
+8583	0	United States.
+8584	1	Apple.
+8585	0	Alfa Romeo.
+8586	0	France.
+8587	1	Chrysler.
+8588	1	Intel.
+8589	0	Alfa Romeo.
+8590	0	United States.
+8591	1	Nintendo.
+8592	1	BMW.
+8593	1	Apple.
+8594	0	United States.
+8595	0	Lancia.
+8596	0	Grumman.
+8597	1	Renault.
+8598	0	Lancia.
+8599	1	Honda.
+8600	0	Rolls-Royce.
+8601	1	Apple.
+8602	1	Chrysler.
+8603	0	Chrysler.
+8604	0	General Motors.
+8605	1	Boeing.
+8606	1	Nissan.
+8607	0	Argentina.
+8608	1	Sony.
+8609	1	Microsoft.
+8610	1	Microsoft.
+8611	0	Alfa Romeo.
+8612	1	Boeing.
+8613	0	Pratt & Miller.
+8614	0	Iran.
+8615	0	United States.
+8616	0	Lancia.
+8617	1	Honda.
+8618	0	Lancia.
+8619	0	United States.
+8620	1	Nokia.
+8621	0	Alpine.
+8622	1	Apple.
+8623	1	Apple.
+8624	1	Honda.
+8625	1	Microsoft.
+8626	1	Boeing.
+8627	1	Boeing.
+8628	0	Alfa Romeo.
+8629	0	Lockheed Martin.
+8630	1	Apple.
+8631	1	Sony.
+8632	1	Chrysler.
+8633	0	Autobianchi.
+8634	0	United States.
+8635	0	United States.
+8636	1	Google.
+8637	1	Google.
+8638	0	Iran.
+8639	1	Sears.
+8640	1	Intel.
+8641	0	Apple.
+8642	1	Toyota.
+8643	1	Apple.
+8644	1	Iran.
+8645	1	Apple.
+8646	0	North Korea.
+8647	0	Jeep.
+8648	1	Nintendo.
+8649	1	Nintendo.
+8650	0	Lancia.
+8651	1	Nintendo.
+8652	0	McDonnell Douglas.
+8653	1	Iran.
+8654	1	Microsoft.
+8655	0	Lancia.
+8656	1	Boeing.
+8657	1	Iran.
+8658	1	Apple.
+8659	1	Apple.
+8660	1	Nissan.
+8661	0	DeltaWing.
+8662	1	Apple.
+8663	0	Alfa Romeo.
+8664	1	Sony.
+8665	1	Honda.
+8666	1	Intel.
+8667	1	Microsoft.
+8668	1	Boeing.
+8669	1	Nintendo.
+8670	0	Renault.
+8671	1	Apple.
+8672	0	Alfa Romeo.
+8673	0	Jeep.
+8674	0	Alpine.
+8675	1	Nintendo.
+8676	1	Sony.
+8677	1	Apple.
+8678	1	Iran.
+8679	0	SEAT.
+8680	1	Sony.
+8681	1	Microsoft.
+8682	1	Nintendo.
+8683	0	Alfa Romeo.
+8684	1	Renault.
+8685	1	Microsoft.
+8686	0	Alfa Romeo.
+8687	1	Nintendo.
+8688	1	Honda.
+8689	1	Honda.
+8690	1	BMW.
+8691	0	United States.
+8692	1	Toyota.
+8693	1	Apple.
+8694	1	Sony.
+8695	1	Nissan.
+8696	1	Microsoft.
+8697	1	Intel.
+8698	1	Samsung.
+8699	1	Google.
+8700	1	Square.
+8701	1	Apple.
+8702	1	Apple.
+8703	1	Nokia.
+8704	1	Microsoft.
+8705	1	Microsoft.
+8706	1	Microsoft.
+8707	1	Microsoft.
+8708	0	Microsoft.
+8709	1	Microsoft.
+8710	1	Microsoft.
+8711	1	Microsoft.
+8712	0	Muhammad Ali.
+8713	0	Microsoft.
+8714	1	Apple.
+8715	1	Microsoft.
+8716	0	IBM.
+8717	1	Sega.
+8718	1	Square.
+8719	1	Microsoft.
+8720	1	Apple.
+8721	1	Intel.
+8722	1	Microsoft.
+8723	1	Apple.
+8724	1	Google.
+8725	1	Apple.
+8726	1	IBM.
+8727	1	Sega.
+8728	1	Microsoft.
+8729	1	Microsoft.
+8730	1	Microsoft.
+8731	1	Microsoft.
+8732	0	Intel.
+8733	1	Microsoft.
+8734	1	Microsoft.
+8735	1	Apple.
+8736	1	Apple.
+8737	1	Microsoft.
+8738	1	Google.
+8739	1	Apple.
+8740	1	Apple.
+8741	1	Sony.
+8742	1	Apple.
+8743	1	Google.
+8744	1	Microsoft.
+8745	1	Apple.
+8746	1	Microsoft.
+8747	1	Nintendo.
+8748	1	Apple.
+8749	1	Microsoft.
+8750	1	Microsoft.
+8751	1	Microsoft.
+8752	1	Microsoft.
+8753	1	Adobe.
+8754	1	Intel.
+8755	1	IBM.
+8756	1	Apple.
+8757	1	Microsoft.
+8758	1	Google.
+8759	1	Microsoft.
+8760	1	Sega.
+8761	1	IBM.
+8762	1	Apple.
+8763	1	Apple.
+8764	1	Apple.
+8765	1	Sega.
+8766	1	Microsoft.
+8767	1	Nintendo.
+8768	0	ASCII Corporation.
+8769	1	Samsung.
+8770	0	LLVM.
+8771	1	Microsoft.
+8772	1	Apple.
+8773	1	Apple.
+8774	1	Microsoft.
+8775	1	Sega.
+8776	1	Apple.
+8777	1	Microsoft.
+8778	1	Google.
+8779	1	Apple.
+8780	1	Apple.
+8781	1	Google.
+8782	1	Sony.
+8783	1	Microsoft.
+8784	1	Microsoft.
+8785	1	IBM.
+8786	1	Apple.
+8787	1	Sega.
+8788	1	IBM.
+8789	1	Microsoft.
+8790	0	Apache Software Foundation.
+8791	1	Apple.
+8792	1	Apple.
+8793	1	Intel.
+8794	1	Microsoft.
+8795	1	Apple.
+8796	1	Microsoft.
+8797	1	Sega.
+8798	1	Apple.
+8799	1	Microsoft.
+8800	0	Sysinternals.
+8801	1	Apple.
+8802	1	Microsoft.
+8803	0	MIT.
+8804	1	Apple.
+8805	1	Boeing.
+8806	1	Microsoft.
+8807	1	Apple.
+8808	1	Apple.
+8809	1	Intel.
+8810	1	Microsoft.
+8811	1	Microsoft.
+8812	1	Microsoft.
+8813	1	Nintendo.
+8814	0	Skype.
+8815	1	Nintendo.
+8816	1	Apple.
+8817	0	Oracle.
+8818	0	Fonzie.
+8819	1	Intel.
+8820	1	Sega.
+8821	1	Google.
+8822	0	Microsoft.
+8823	1	Microsoft.
+8824	1	Boeing.
+8825	0	Taito.
+8826	1	Microsoft.
+8827	0	Mitsubishi.
+8828	1	Microsoft.
+8829	1	Microsoft.
+8830	1	Apple.
+8831	1	Apple.
+8832	1	Intel.
+8833	1	IBM.
+8834	1	Adobe.
+8835	1	Nintendo.
+8836	1	Apple.
+8837	0	Microsoft.
+8838	1	Microsoft.
+8839	1	IBM.
+8840	1	Microsoft.
+8841	1	Apple.
+8842	1	Microsoft.
+8843	1	Apple.
+8844	1	Microsoft.
+8845	1	Microsoft.
+8846	1	Apple.
+8847	1	Microsoft.
+8848	1	Nintendo.
+8849	1	Microsoft.
+8850	1	Apple.
+8851	1	Microsoft.
+8852	1	Microsoft.
+8853	1	Apple.
+8854	1	Microsoft.
+8855	1	Apple.
+8856	1	Sega.
+8857	1	Intel.
+8858	1	Apple.
+8859	1	Google.
+8860	1	Microsoft.
+8861	1	Apple.
+8862	1	Microsoft.
+8863	1	Square.
+8864	1	Microsoft.
+8865	0	Intel.
+8866	1	Google.
+8867	1	Google.
+8868	1	Microsoft.
+8869	1	Apple.
+8870	1	Atari.
+8871	1	Apple.
+8872	0	Lotus.
+8873	1	Apple.
+8874	1	Sega.
+8875	1	Microsoft.
+8876	1	Intel.
+8877	1	Apple.
+8878	0	Hewlett-Packard.
+8879	1	IBM.
+8880	1	IBM.
+8881	0	Microsoft.
+8882	1	Microsoft.
+8883	0	Intel.
+8884	1	Nintendo.
+8885	1	IBM.
+8886	1	Adobe.
+8887	0	W3C.
+8888	1	Square.
+8889	1	Square.
+8890	1	Apple.
+8891	1	Microsoft.
+8892	1	Apple.
+8893	1	Sega.
+8894	0	Microsoft.
+8895	1	IBM.
+8896	1	Apple.
+8897	1	Sony.
+8898	1	Microsoft.
+8899	1	IBM.
+8900	1	Microsoft.
+8901	1	Microsoft.
+8902	1	Apple.
+8903	1	Microsoft.
+8904	0	Idea Factory.
+8905	1	Apple.
+8906	1	Sega.
+8907	1	Microsoft.
+8908	1	Amazon.
+8909	1	Microsoft.
+8910	0	China.
+8911	1	Nintendo.
+8912	1	Apple.
+8913	1	Microsoft.
+8914	1	Apple.
+8915	1	IBM.
+8916	0	Microsoft.
+8917	1	Yahoo!
+8918	1	Microsoft.
+8919	1	Microsoft.
+8920	1	Apple.
+8921	1	Microsoft.
+8922	1	Apple.
+8923	1	Apple.
+8924	1	Intel.
+8925	1	Sega.
+8926	1	Sega.
+8927	1	Sony.
+8928	1	Square.
+8929	1	Google.
+8930	1	Google.
+8931	1	Apple.
+8932	1	Microsoft.
+8933	1	Intel.
+8934	1	Intel.
+8935	1	Apple.
+8936	1	Microsoft.
+8937	1	Nintendo.
+8938	1	Google.
+8939	0	Amazon.
+8940	0	Accolade.
+8941	1	Microsoft.
+8942	0	Microsoft.
+8943	1	Microsoft.
+8944	1	Microsoft.
+8945	0	NASA.
+8946	1	Sony.
+8947	1	Apple.
+8948	0	Mojang.
+8949	0	American Airlines.
+8950	1	Microsoft.
+8951	1	Nintendo.
+8952	1	Apple.
+8953	1	Microsoft.
+8954	1	Apple.
+8955	1	Nintendo.
+8956	1	Microsoft.
+8957	1	Microsoft.
+8958	1	Square.
+8959	1	Microsoft.
+8960	0	Lenovo.
+8961	1	Sega.
+8962	1	Apple.
+8963	1	Apple.
+8964	1	Microsoft.
+8965	0	India.
+8966	1	Microsoft.
+8967	1	Microsoft.
+8968	1	Sega.
+8969	1	Atari.
+8970	1	IBM.
+8971	1	Apple.
+8972	1	Square.
+8973	1	Sega.
+8974	1	Apple.
+8975	1	Apple.
+8976	1	Intel.
+8977	1	Apple.
+8978	1	Sega.
+8979	1	Sega.
+8980	1	Google.
+8981	1	Microsoft.
+8982	1	Apple.
+8983	0	Ocean Hunter.
+8984	1	Adobe.
+8985	1	Microsoft.
+8986	1	Apple.
+8987	1	Apple.
+8988	1	IBM.
+8989	1	Microsoft.
+8990	1	Apple.
+8991	1	Apple.
+8992	1	Apple.
+8993	1	Sony.
+8994	1	Google.
+8995	1	Intel.
+8996	1	Microsoft.
+8997	1	Microsoft.
+8998	0	Ford.
+8999	1	Microsoft.
+9000	1	Apple.
+9001	1	Apple.
+9002	1	Intel.
+9003	0	W3C.
+9004	1	Apple.
+9005	1	Microsoft.
+9006	1	Apple.
+9007	1	Microsoft.
+9008	1	Nintendo.
+9009	0	Sun Microsystems.
+9010	0	Apple.
+9011	1	Square Enix.
+9012	1	Sega.
+9013	1	Apple.
+9014	1	Apple.
+9015	1	Google.
+9016	1	IBM.
+9017	0	Microsoft.
+9018	1	Google.
+9019	1	Apple.
+9020	0	SPSS.
+9021	1	Microsoft.
+9022	0	Audi.
+9023	1	Microsoft.
+9024	1	Microsoft.
+9025	1	Adobe.
+9026	1	IBM.
+9027	1	Microsoft.
+9028	1	Apple.
+9029	1	Auriga.
+9030	1	Canis Minor.
+9031	1	Aquila.
+9032	1	Taurus.
+9033	1	Scorpius.
+9034	1	Piscis Austrinus.
+9035	1	Cygnus.
+9036	1	Gemini.
+9037	1	Ursa Major.
+9038	1	Ursa Major.
+9039	1	Ursa Major.
+9040	1	Corona Borealis.
+9041	1	Libra.
+9042	1	Crux.
+9043	0	Norma.
+9044	1	Scorpius.
+9045	1	Sagittarius.
+9046	0	Argo Navis.
+9047	1	Cassiopeia.
+9048	1	Perseus.
+9049	1	Orion.
+9050	1	Orion.
+9051	1	Libra.
+9052	1	Perseus.
+9053	1	Orion.
+9054	1	Libra.
+9055	1	Leo.
+9056	1	Perseus.
+9057	1	Orion.
+9058	1	Libra.
+9059	1	Leo.
+9060	1	Orion.
+9061	0	Eridanus.
+9062	1	Orion.
+9063	1	Leo.
+9064	1	Orion.
+9065	1	Perseus.
+9066	1	Orion.
+9067	1	Orion.
+9068	1	Perseus.
+9069	1	Leo.
+9070	1	Libra.
+9071	1	Leo.
+9072	1	Perseus.
+9073	1	Perseus.
+9074	1	Leo.
+9075	1	Perseus.
+9076	0	Aquarius.
+9077	1	Leo.
+9078	1	Orion.
+9079	1	Leo.
+9080	1	Leo.
+9081	1	Leo.
+9082	1	Libra.
+9083	1	Perseus.
+9084	1	Leo.
+9085	1	Leo.
+9086	0	Aquarius.
+9087	1	Perseus.
+9088	1	Libra.
+9089	0	Canis Major.
+9090	1	Orion.
+9091	1	Libra.
+9092	0	Cetus.
+9093	1	Orion.
+9094	1	Perseus.
+9095	1	Leo.
+9096	1	Orion.
+9097	1	Libra.
+9098	1	Leo.
+9099	1	Orion.
+9100	1	Leo.
+9101	1	Perseus.
+9102	1	Leo.
+9103	1	Orion.
+9104	1	Orion.
+9105	1	Libra.
+9106	1	Perseus.
+9107	1	Perseus.
+9108	1	Leo.
+9109	1	Leo.
+9110	0	Eridanus.
+9111	1	Leo.
+9112	1	Leo.
+9113	0	Canis Major.
+9114	1	Orion.
+9115	1	Libra.
+9116	1	Orion.
+9117	1	Leo.
+9118	1	Libra.
+9119	1	Leo.
+9120	1	Orion.
+9121	0	Eridanus.
+9122	1	Perseus.
+9123	1	Libra.
+9124	1	Libra.
+9125	1	Perseus.
+9126	1	Perseus.
+9127	1	Orion.
+9128	1	Orion.
+9129	1	Orion.
+9130	1	Leo.
+9131	0	Eridanus.
+9132	1	Perseus.
+9133	1	Perseus.
+9134	1	Perseus.
+9135	1	Libra.
+9136	1	Pegasus.
+9137	1	Virgo.
+9138	1	Virgo.
+9139	1	Pisces.
+9140	1	Virgo.
+9141	1	Pisces.
+9142	1	Pisces.
+9143	1	Pegasus.
+9144	1	Virgo.
+9145	1	Pegasus.
+9146	1	Virgo.
+9147	1	Pegasus.
+9148	1	Sagittarius.
+9149	1	Pegasus.
+9150	0	Hydra.
+9151	1	Pisces.
+9152	1	Virgo.
+9153	1	Virgo.
+9154	1	Pegasus.
+9155	0	Centaurus.
+9156	1	Virgo.
+9157	1	Virgo.
+9158	1	Pegasus.
+9159	1	Virgo.
+9160	1	Pegasus.
+9161	1	Pisces.
+9162	1	Pisces.
+9163	1	Pegasus.
+9164	1	Pegasus.
+9165	0	Hydra.
+9166	0	Cygnus.
+9167	1	Virgo.
+9168	1	Virgo.
+9169	1	Pisces.
+9170	1	Pisces.
+9171	1	Pegasus.
+9172	1	Pegasus.
+9173	0	Ursa Major.
+9174	1	Sagittarius.
+9175	1	Pisces.
+9176	1	Pegasus.
+9177	1	Virgo.
+9178	1	Virgo.
+9179	1	Pegasus.
+9180	1	Virgo.
+9181	1	Virgo.
+9182	1	Pegasus.
+9183	1	Sagittarius.
+9184	1	Pegasus.
+9185	1	Pegasus.
+9186	0	Pegasus.
+9187	1	Virgo.
+9188	1	Virgo.
+9189	1	Pegasus.
+9190	1	Pisces.
+9191	1	Pegasus.
+9192	1	Sagittarius.
+9193	1	Virgo.
+9194	1	Pegasus.
+9195	1	Pisces.
+9196	1	Pisces.
+9197	0	Libra.
+9198	1	Sagittarius.
+9199	1	Pisces.
+9200	1	Pegasus.
+9201	1	Pisces.
+9202	1	Pisces.
+9203	0	Pegasus.
+9204	1	Virgo.
+9205	1	Pegasus.
+9206	0	Andromeda.
+9207	0	Draco.
+9208	1	Pegasus.
+9209	1	Virgo.
+9210	1	Virgo.
+9211	0	Cygnus.
+9212	0	Cygnus.
+9213	1	Sagittarius.
+9214	1	Sagittarius.
+9215	1	Pisces.
+9216	1	Pisces.
+9217	1	Virgo.
+9218	1	Virgo.
+9219	1	Pegasus.
+9220	1	Pisces.
+9221	1	Virgo.
+9222	1	Virgo.
+9223	1	Virgo.
+9224	1	Virgo.
+9225	0	Canis Minor.
+9226	0	Eridanus.
+9227	1	Gemini.
+9228	1	Hercules.
+9229	1	Hercules.
+9230	1	Hercules.
+9231	1	Hercules.
+9232	1	Hercules.
+9233	1	Hercules.
+9234	1	Hercules.
+9235	1	Indus.
+9236	1	Hercules.
+9237	0	Leo.
+9238	1	Hercules.
+9239	1	Gemini.
+9240	1	Hercules.
+9241	1	Gemini.
+9242	0	Hydra.
+9243	1	Indus.
+9244	1	Gemini.
+9245	1	Hydra.
+9246	0	Eridanus.
+9247	1	Gemini.
+9248	1	Gemini.
+9249	1	Hercules.
+9250	0	Hydra.
+9251	1	Hydra.
+9252	1	Hydra.
+9253	1	Gemini.
+9254	1	Hydra.
+9255	1	Hercules.
+9256	1	Hercules.
+9257	1	Hydra.
+9258	1	Gemini.
+9259	1	Hercules.
+9260	1	Hercules.
+9261	1	Hercules.
+9262	1	Gemini.
+9263	1	Indus.
+9264	1	Hydra.
+9265	1	Gemini.
+9266	1	Gemini.
+9267	1	Hydra.
+9268	1	Hercules.
+9269	1	Hydra.
+9270	1	Gemini.
+9271	1	Hercules.
+9272	0	Cygnus.
+9273	1	Gemini.
+9274	1	Gemini.
+9275	0	Cygnus.
+9276	1	Hercules.
+9277	1	Gemini.
+9278	1	Gemini.
+9279	1	Hercules.
+9280	0	Ursa Major.
+9281	1	Hercules.
+9282	1	Hydra.
+9283	1	Gemini.
+9284	1	Gemini.
+9285	1	Hercules.
+9286	0	Hercules.
+9287	1	Hydra.
+9288	1	Hydra.
+9289	1	Gemini.
+9290	0	Canes Venatici.
+9291	1	Hercules.
+9292	1	Hydra.
+9293	1	Gemini.
+9294	1	Hercules.
+9295	0	Ursa Major.
+9296	1	Hercules.
+9297	1	Gemini.
+9298	0	Canis Major.
+9299	1	Gemini.
+9300	1	Gemini.
+9301	1	Hercules.
+9302	1	Hydra.
+9303	1	Andromeda.
+9304	1	Cassiopeia.
+9305	1	Cancer.
+9306	1	Cassiopeia.
+9307	1	Andromeda.
+9308	1	Cassiopeia.
+9309	0	Sagittarius.
+9310	1	Aquarius.
+9311	1	Andromeda.
+9312	1	Aquarius.
+9313	1	Cancer.
+9314	1	Andromeda.
+9315	1	Andromeda.
+9316	0	Cetus.
+9317	1	Andromeda.
+9318	1	Andromeda.
+9319	1	Andromeda.
+9320	1	Aquarius.
+9321	1	Andromeda.
+9322	1	Cassiopeia.
+9323	1	Cassiopeia.
+9324	1	Andromeda.
+9325	1	Cassiopeia.
+9326	1	Andromeda.
+9327	1	Andromeda.
+9328	1	Cancer.
+9329	1	Andromeda.
+9330	0	Cetus.
+9331	1	Cancer.
+9332	1	Cassiopeia.
+9333	1	Cancer.
+9334	0	Eridanus.
+9335	1	Andromeda.
+9336	1	Aquarius.
+9337	1	Andromeda.
+9338	0	Orion.
+9339	1	Aquarius.
+9340	0	Perseus.
+9341	1	Aquarius.
+9342	1	Cancer.
+9343	1	Cancer.
+9344	0	Cygnus.
+9345	0	Eridanus.
+9346	1	Andromeda.
+9347	1	Andromeda.
+9348	1	Cancer.
+9349	1	Aquarius.
+9350	1	Andromeda.
+9351	0	Canis Major.
+9352	1	Andromeda.
+9353	1	Andromeda.
+9354	1	Cassiopeia.
+9355	1	Andromeda.
+9356	1	Andromeda.
+9357	1	Cassiopeia.
+9358	1	Aquarius.
+9359	1	Aquarius.
+9360	0	Ursa Major.
+9361	1	Andromeda.
+9362	1	Cancer.
+9363	1	Cancer.
+9364	1	Andromeda.
+9365	1	Andromeda.
+9366	1	Andromeda.
+9367	1	Cassiopeia.
+9368	1	Andromeda.
+9369	0	Cygnus.
+9370	1	Cassiopeia.
+9371	1	Aquarius.
+9372	1	Cancer.
+9373	1	Andromeda.
+9374	1	Aquarius.
+9375	1	Aquarius.
+9376	0	Draco.
+9377	1	Aquarius.
+9378	0	Cygnus.
+9379	1	Andromeda.
+9380	1	Andromeda.
+9381	1	Aquarius.
+9382	1	Aquarius.
+9383	1	Andromeda.
+9384	1	Andromeda.
+9385	1	Cassiopeia.
+9386	1	Aquarius.
+9387	1	Aquarius.
+9388	1	The Green Goblin.
+9389	1	Reverse-Flash.
+9390	1	Sinestro.
+9391	1	Red Skull.
+9392	1	The Mandarin.
+9393	1	Loki.
+9394	1	Killmonger.
+9395	0	Dormammu.
+9396	1	Black Manta.
+9397	0	Trickshot.
+9398	0	Bullseye.
+9399	1	The Abomination.
+9400	0	Magneto.
+9401	1	Sabretooth.
+9402	1	Yellowjacket.
+9403	0	The Wasp.
+9404	0	Doctor Sivana.
+9405	0	Cable.
+9406	0	The Riddler.
+9407	0	The Joker.
+9408	1	Trigon.
+9409	1	Blackfire.
+9410	0	… well, he doesn’t have one.
+9411	0	Livewire.
+9412	0	Red Guardian.
+9413	0	Thanos.
+9414	1	Jigsaw.
+9415	1	Diamondback.
+9416	1	Mephisto.
+9417	1	Kilgrave.
+9418	0	The Hood.
+9419	0	Nighthawk.
+9420	0	The Parasite.
+9421	0	Black Canary.
+9422	0	Magneto.
+9423	0	The Sub-Mariner.
+9424	1	Doctor Doom.
+9425	0	The Wizard.
+9426	0	The Hulk.
+9427	0	The Red Skull.
+9428	1	Black Adam.
+9429	0	The Scarab.
+9430	0	Circe.
+9431	0	The Devil.
+9432	0	Anton Arcane.
+9433	0	The Joker.
+9434	0	Batman.
+9435	0	The Comedian.
+9436	0	Mr. Knight.
+9437	0	Hath-Set.
+9438	0	The Abomination.
+9439	1	The Joker.
+9440	0	The Enchantress.
+9441	0	The Terrible Trio.
+9442	0	Quicksilver.
+9443	1	Ultron.
+9444	0	Supergirl.
+9445	0	Wolverine.
+9446	0	the Juggernaut.
+9447	1	Juggernaut.
+9448	1	Professor X.
+9449	0	Nebula.
+9450	0	Rocket Raccoon.
+9451	1	The Collector.
+9452	0	Thanos.
+9453	0	Loki.
+9454	0	The Beyonder.
+9455	0	Rasputin.
+9456	1	Judge Death.
+9457	1	Shredder.
+9458	1	Queen Beryl.
+9459	1	Dr. Tenma.
+9460	0	Vegeta.
+9461	0	Violator.
+9462	0	Spider-Man.
+9463	1	Bullseye.
+9464	0	Drusilla.
+9465	0	ED-209.
+9466	0	Nergal.
+9467	0	The Terror.
+9468	0	Dracula.
+9469	1	Red Mist.
+9470	0	Ares.
+9471	0	the Hydra.
+9472	1	Mojo Jojo.
+9473	0	The Enchantress.
+9474	0	… Moon Boy?
+9475	0	Hoggish Greedly.
+9476	0	The Black Cloak.
+9477	0	Jei.
+9478	1	Dr. Drakken.
+9479	1	Vilgax.
+9480	0	The Phantom.
+9481	1	Peter Parker.
+9482	1	Tony Stark.
+9483	1	Steve Rogers.
+9484	1	Barry Allen.
+9485	1	Hal Jordan.
+9486	1	Oliver Queen.
+9487	1	Arthur Curry.
+9488	1	Matt Murdock.
+9489	1	Scott Summers.
+9490	1	Ororo Munroe.
+9491	1	Reed Richards.
+9492	0	Susan Storm.
+9493	1	Johnny Storm.
+9494	1	Ben Grimm.
+9495	1	Wally West.
+9496	1	Dick Grayson.
+9497	1	Billy Batson.
+9498	1	Tim Drake.
+9499	1	Jason Todd.
+9500	1	Selina Kyle.
+9501	1	Jean Grey.
+9502	1	Logan.
+9503	0	Linda Danvers.
+9504	1	Natasha Romanoff.
+9505	1	Clint Barton.
+9506	0	Billy Batson.
+9507	1	Jennifer Walters.
+9508	1	Jessica Drew.
+9509	0	Carol Danvers.
+9510	1	Sam Wilson.
+9511	1	T'Challa.
+9512	1	Stephen Strange.
+9513	1	Hank Pym.
+9514	1	Janet Van Dyne.
+9515	0	Dan Garrett.
+9516	0	Barbara Gordon.
+9517	0	... well, that's a secret.
+9518	1	Barbara Gordon.
+9519	1	Luke Cage.
+9520	1	Danny Rand.
+9521	0	Jewel.
+9522	1	Koriand'r.
+9523	1	Victor Stone.
+9524	1	Rachel Roth.
+9525	1	Garfield Logan.
+9526	1	Kate Kane.
+9527	1	Roy Harper.
+9528	1	Remy LeBeau.
+9529	1	Bobby Drake.
+9530	1	Kitty Pryde.
+9531	1	John Constantine.
+9532	1	Michael Jon Carter.
+9533	0	Helena Wayne.
+9534	1	Zatanna Zatara.
+9535	0	John Jones.
+9536	1	Dinah Lance.
+9537	1	Angelica Jones.
+9538	1	Norrin Radd.
+9539	1	Kurt Wagner.
+9540	1	Charles Xavier.
+9541	1	Hank McCoy.
+9542	1	Piotr Rasputin.
+9543	1	Scott Free.
+9544	0	Barda Free.
+9545	1	Ronnie Raymond.
+9546	1	Billy Cranston.
+9547	1	Ted Grant.
+9548	1	Carter Hall.
+9549	0	Shayera Hol.
+9550	1	Jefferson Pierce.
+9551	1	Rose Wilson.
+9552	0	Donna Troy.
+9553	1	Tim Hunter.
+9554	1	Bucky Barnes.
+9555	1	Brian Braddock.
+9556	0	... well, she doesn't have one.
+9557	1	Laura Kinney.
+9558	0	May Parker.
+9559	0	Dick Grayson.
+9560	0	...?
+9561	0	Johnny Blaze.
+9562	1	Ray Palmer.
+9563	1	Arthur Douglas.
+9564	1	Groot.
+9565	1	Rocket Raccoon.
+9566	1	Gamora.
+9567	1	Peter Quill.

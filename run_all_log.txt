@@ -1,0 +1,116 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261204164500
+Username: <host>\<user>
+RunAs User: <host>\<user>
+Configuration Name: 
+Machine: <host> (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File .\run_all.ps1
+Process ID: 26216
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+==== Checking tools
+
+>> TerminatingError(py.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Traceback (most recent call last):"
+
+>> TerminatingError(py.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Traceback (most recent call last):"
+
+>> TerminatingError(py.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Traceback (most recent call last):"
+
+>> TerminatingError(python.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Traceback (most recent call last):"
+**********************
+Windows PowerShell transcript end
+End time: 20261204164501
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261204164524
+Username: <host>\<user>
+RunAs User: <host>\<user>
+Configuration Name: 
+Machine: <host> (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File .\run_all.ps1
+Process ID: 25764
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+==== Checking tools
+
+>> TerminatingError(py.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Traceback (most recent call last):"
+
+>> TerminatingError(py.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Traceback (most recent call last):"
+
+>> TerminatingError(py.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Traceback (most recent call last):"
+
+>> TerminatingError(python.exe): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Traceback (most recent call last):"
+**********************
+Windows PowerShell transcript end
+End time: 20261204164525
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261204164831
+Username: <host>\<user>
+RunAs User: <host>\<user>
+Configuration Name: 
+Machine: <host> (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File .\run_all.ps1
+Process ID: 18776
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+==== Checking tools
+Python: C:\Claude\claude_lab\.venv\Scripts\python.exe
+Python with numpy: C:\Claude\claude_lab\.venv\Scripts\python.exe
+
+==== Verifying model files (SHA-256)
+llama OK
+qwen OK
+
+==== Fact check: llama
+PS>TerminatingError(Invoke-WebRequest): "{"error":{"message":"Loading model","type":"unavailable_error","code":503}}"
+PS>TerminatingError(Invoke-WebRequest): "{"error":{"message":"Loading model","type":"unavailable_error","code":503}}"
+
+
+==== Fact check: qwen
+PS>TerminatingError(Invoke-WebRequest): "{"error":{"message":"Loading model","type":"unavailable_error","code":503}}"
+PS>TerminatingError(Invoke-WebRequest): "{"error":{"message":"Loading model","type":"unavailable_error","code":503}}"
+
+
+==== Extracting activations: llama
+
+
+==== Extracting activations: qwen
+
+
+==== Analysis
+
+
+
+==== Done. Results are in .\results\ (llama_to_qwen.md and qwen_to_llama.md).
+**********************
+Windows PowerShell transcript end
+End time: 20261204175508
+**********************

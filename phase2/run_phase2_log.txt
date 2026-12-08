@@ -1,0 +1,44 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261204183118
+Username: <host>\<user>
+RunAs User: <host>\<user>
+Configuration Name: 
+Machine: <host> (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File .\run_phase2.ps1
+Process ID: 14772
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+==== llama -> qwen : depth sweep
+
+
+
+
+==== llama -> qwen : test
+
+
+
+
+==== qwen -> llama : depth sweep
+
+
+
+
+==== qwen -> llama : test
+
+
+
+
+==== Done. Results: ..\results\llama_to_qwen_phase2.md and qwen_to_llama_phase2.md
+**********************
+Windows PowerShell transcript end
+End time: 20261204190157
+**********************

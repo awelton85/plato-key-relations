@@ -1,0 +1,38 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261204194906
+Username: <host>\<user>
+RunAs User: <host>\<user>
+Configuration Name: 
+Machine: <host> (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File .\run_phase3.ps1
+Process ID: 30808
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+==== llama -> qwen : preparing jobs (fits one rotation per layer, a few minutes)
+
+
+==== llama -> qwen : running patched prompts
+
+
+
+==== qwen -> llama : preparing jobs (fits one rotation per layer, a few minutes)
+
+
+==== qwen -> llama : running patched prompts
+
+
+
+==== Done. Results: ..\results\llama_to_qwen_phase3.md and qwen_to_llama_phase3.md
+**********************
+Windows PowerShell transcript end
+End time: 20261204205310
+**********************

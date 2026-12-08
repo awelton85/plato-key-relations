@@ -1,0 +1,142 @@
+[
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "name",
+  "fit": "self",
+  "rate": 0.514018691588785,
+  "n": 214,
+  "lo": 0.44739901442512,
+  "hi": 0.5801439342127893
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "name",
+  "fit": "rot",
+  "rate": 0.27102803738317754,
+  "n": 214,
+  "lo": 0.2159013127482577,
+  "hi": 0.33423052616588905
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "name",
+  "fit": "ridge",
+  "rate": 0.29439252336448596,
+  "n": 214,
+  "lo": 0.23738544628785818,
+  "hi": 0.35865130702280423
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "name",
+  "fit": "ridge_norm",
+  "rate": 0.308411214953271,
+  "n": 214,
+  "lo": 0.2503666111572386,
+  "hi": 0.3732130907913332
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "category",
+  "fit": "self",
+  "rate": 0.9432624113475178,
+  "n": 846,
+  "lo": 0.9255762873613631,
+  "hi": 0.9569411135284029
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "category",
+  "fit": "rot",
+  "rate": 0.8900709219858156,
+  "n": 846,
+  "lo": 0.8672030735109848,
+  "hi": 0.9094122392720092
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "category",
+  "fit": "ridge",
+  "rate": 0.8853427895981087,
+  "n": 846,
+  "lo": 0.8621090064621109,
+  "hi": 0.905092787378059
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "category",
+  "fit": "ridge_norm",
+  "rate": 0.8782505910165485,
+  "n": 846,
+  "lo": 0.854489203994634,
+  "hi": 0.8985923114312996
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "name",
+  "fit": "rot",
+  "rate": 0.15841584158415842,
+  "n": 101,
+  "lo": 0.0999267161245613,
+  "hi": 0.24193758201663454
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "name",
+  "fit": "ridge",
+  "rate": 0.13861386138613863,
+  "n": 101,
+  "lo": 0.08439911478812395,
+  "hi": 0.21931238904241657
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "name",
+  "fit": "ridge_norm",
+  "rate": 0.16831683168316833,
+  "n": 101,
+  "lo": 0.10782685390786728,
+  "hi": 0.2531138413886562
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "category",
+  "fit": "rot",
+  "rate": 0.6262626262626263,
+  "n": 99,
+  "lo": 0.5279226260765785,
+  "hi": 0.7151696634249464
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "category",
+  "fit": "ridge",
+  "rate": 0.6464646464646465,
+  "n": 99,
+  "lo": 0.5484341356971444,
+  "hi": 0.7335529201246244
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "category",
+  "fit": "ridge_norm",
+  "rate": 0.6868686868686869,
+  "n": 99,
+  "lo": 0.5899831082357886,
+  "hi": 0.769793480226468
+ }
+]

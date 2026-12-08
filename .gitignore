@@ -1,0 +1,8 @@
+acts/
+*.f32
+*.npy
+*_jobs.tsv
+server_*.log*
+build/
+texts_extract.txt
+__pycache__/

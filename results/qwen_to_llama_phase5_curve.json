@@ -1,0 +1,222 @@
+[
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "name",
+  "fit": "self",
+  "rate": 0.514018691588785,
+  "n": 214,
+  "lo": 0.44739901442512,
+  "hi": 0.5801439342127893
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "name",
+  "fit": "n1000",
+  "rate": 0.1542056074766355,
+  "n": 214,
+  "lo": 0.1119587194923755,
+  "hi": 0.2086485474391931
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "name",
+  "fit": "n2000",
+  "rate": 0.22429906542056074,
+  "n": 214,
+  "lo": 0.17355610300068236,
+  "hi": 0.28476590712043315
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "name",
+  "fit": "n3158",
+  "rate": 0.2570093457943925,
+  "n": 214,
+  "lo": 0.20310655153335824,
+  "hi": 0.3194823387428791
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "name",
+  "fit": "n5000",
+  "rate": 0.29439252336448596,
+  "n": 214,
+  "lo": 0.23738544628785818,
+  "hi": 0.35865130702280423
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "name",
+  "fit": "n8066",
+  "rate": 0.27102803738317754,
+  "n": 214,
+  "lo": 0.2159013127482577,
+  "hi": 0.33423052616588905
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "category",
+  "fit": "self",
+  "rate": 0.9432624113475178,
+  "n": 846,
+  "lo": 0.9255762873613631,
+  "hi": 0.9569411135284029
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "category",
+  "fit": "n1000",
+  "rate": 0.8451536643026005,
+  "n": 846,
+  "lo": 0.819221108797902,
+  "hi": 0.8679657740282625
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "category",
+  "fit": "n2000",
+  "rate": 0.8652482269503546,
+  "n": 846,
+  "lo": 0.8405803706755592,
+  "hi": 0.8866139676576079
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "category",
+  "fit": "n3158",
+  "rate": 0.8723404255319149,
+  "n": 846,
+  "lo": 0.8481576800757692,
+  "hi": 0.8931569366716342
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "category",
+  "fit": "n5000",
+  "rate": 0.8794326241134752,
+  "n": 846,
+  "lo": 0.8557574647251589,
+  "hi": 0.8996774304364807
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "shared",
+  "answers": "category",
+  "fit": "n8066",
+  "rate": 0.8900709219858156,
+  "n": 846,
+  "lo": 0.8672030735109848,
+  "hi": 0.9094122392720092
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "name",
+  "fit": "n1000",
+  "rate": 0.1188118811881188,
+  "n": 101,
+  "lo": 0.06928651062322312,
+  "hi": 0.1962721988966621
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "name",
+  "fit": "n2000",
+  "rate": 0.16831683168316833,
+  "n": 101,
+  "lo": 0.10782685390786728,
+  "hi": 0.2531138413886562
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "name",
+  "fit": "n3158",
+  "rate": 0.12871287128712872,
+  "n": 101,
+  "lo": 0.07678641606600466,
+  "hi": 0.2078486906092082
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "name",
+  "fit": "n5000",
+  "rate": 0.12871287128712872,
+  "n": 101,
+  "lo": 0.07678641606600466,
+  "hi": 0.2078486906092082
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "name",
+  "fit": "n8066",
+  "rate": 0.15841584158415842,
+  "n": 101,
+  "lo": 0.0999267161245613,
+  "hi": 0.24193758201663454
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "category",
+  "fit": "n1000",
+  "rate": 0.6161616161616161,
+  "n": 99,
+  "lo": 0.5177298522759499,
+  "hi": 0.7059150540654526
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "category",
+  "fit": "n2000",
+  "rate": 0.6363636363636364,
+  "n": 99,
+  "lo": 0.5381571567598795,
+  "hi": 0.7243825159017672
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "category",
+  "fit": "n3158",
+  "rate": 0.5959595959595959,
+  "n": 99,
+  "lo": 0.4974671538075806,
+  "hi": 0.6872829862135781
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "category",
+  "fit": "n5000",
+  "rate": 0.6060606060606061,
+  "n": 99,
+  "lo": 0.5075782136685492,
+  "hi": 0.6966193095127315
+ },
+ {
+  "direction": "qwen_to_llama",
+  "group": "dark",
+  "answers": "category",
+  "fit": "n8066",
+  "rate": 0.6262626262626263,
+  "n": 99,
+  "lo": 0.5279226260765785,
+  "hi": 0.7151696634249464
+ }
+]
